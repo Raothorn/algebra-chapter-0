@@ -1,0 +1,36 @@
+% !TeX root = ../main.tex
+
+\section{Sets and functions}
+
+\subsection{Exercises}
+
+% This is a formatting example, not an exercise copied from the book.
+% Replace the optional heading with the book's reference, e.g. [I.1.1].
+\begin{exercise}[Formatting example]
+Let $A$ be a set. Show that the identity function $\id_A\colon A\to A$
+is injective.
+\end{exercise}
+
+\begin{solution}
+Let $a,b\in A$ and suppose that $\id_A(a)=\id_A(b)$. By definition,
+\[
+    a=\id_A(a)=\id_A(b)=b.
+\]
+Hence $\id_A$ is injective.
+\end{solution}
+
+\subsection{Scratch work}
+
+Use this space for definitions, calculations, and questions. For example,
+\[
+    \set{n\in\Z\mid n^2\geq 0}=\Z.
+\]
+
+Commutative diagrams are available with \texttt{tikz-cd}:
+\[
+\begin{tikzcd}
+    A \arrow[r, "f"] \arrow[dr, swap, "g\circ f"]
+      & B \arrow[d, "g"] \\
+      & C
+\end{tikzcd}
+\]

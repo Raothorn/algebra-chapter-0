@@ -1,0 +1,16 @@
+/build/
+
+# Also ignore generated files if LaTeX is run outside the build directory.
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+/main.pdf
+
+# Editor temporary files.
+*.swp
+*.swo
+*~
