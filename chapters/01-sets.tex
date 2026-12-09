@@ -19,18 +19,58 @@ Let $a,b\in A$ and suppose that $\id_A(a)=\id_A(b)$. By definition,
 Hence $\id_A$ is injective.
 \end{solution}
 
-\subsection{Scratch work}
+\begin{exercise}[1.2]
+    Prove that if $\sim$ is an equivelence relation on $\mathbf{S}$, than the cooresponding family 
+    $\partition$ is a partition of S, i.e. its elements are non-empty, disjoint, and their union is $\mathbf{S}$.
+\end{exercise}
 
-Use this space for definitions, calculations, and questions. For example,
-\[
-    \set{n\in\Z\mid n^2\geq 0}=\Z.
-\]
+\begin{solution}
+    First we show that the elements are non-empty. Recall the definition of a partition $\partition$ of $\mathbf{S}$.
+    \[
+        \partition := (\forall a \in \mathbf{S}) \set{b \in \mathbf{S} \mid b \sim a}
+    \]
 
-Commutative diagrams are available with \texttt{tikz-cd}:
-\[
-\begin{tikzcd}
-    A \arrow[r, "f"] \arrow[dr, swap, "g\circ f"]
-      & B \arrow[d, "g"] \\
-      & C
-\end{tikzcd}
-\]
+    By reflexivity:
+    \[
+        a \sim a \implies a \in \eqclass{a} \implies \eqclass{a} \neq \varnothing
+    \]
+
+    Next, let us show that the elements of $\partition$ are disjoint. Suppose not. Then 
+    \begin{align*}
+        &\exists \eqclass{a},\eqclass{b} \in \partition:\quad
+        \eqclass{a}\ne\eqclass{b} \text{ and }
+        \eqclass{a}\cap\eqclass{b}\ne\varnothing. \\
+        &\implies \quad \exists c \in S:
+        c \in \eqclass{a} \land c \in \eqclass{b} \\
+        &\implies \quad c \sim b \land c \sim a \\
+        &\implies \quad a \sim b \textit{ (by transitivity and symmetry)}\\
+        &\implies \quad \eqclass{a} = \eqclass{b}.
+    \end{align*}
+
+    which is a contradiction. \medskip
+
+    Finally, we show that the union of the equivalence classes is $\mathbf{S}$. Since elements of each $[a]$ is chosen from $\mathbf{S}$,
+    we know that the union is a subset of $\mathbf{S}$. And for any element $x \in \mathbf{S}$, there is a non-empty equivalence class containing that element,
+    as we showed in the first part of this proof. So every element in S is contained in the union, i.e. S is a subset of the union.
+    \[
+        S \subset \bigcup \partition  \text{ and }  \bigcup \partition \subset S \implies S = \bigcup \partition
+    \]
+    
+\end{solution}
+
+\begin{exercise}[1.3]
+    Given a partition $\mathscr{P}$ on a set $\mathbf{S}$, show how to define a relation $\sim$ on $\mathbf{S}$ such that $\mathscr{P}$ is the 
+    cooresponding quotient $\mathbf{S}/{\sim}$.
+\end{exercise}
+\begin{solution}
+    We must define $\sim$ in such a way that if $a$ and $b$ are in the same subset within $\mathscr{P}$, $a \sim b$.
+    \[
+        a \sim b \iff \exists \mathbf{T} \in \mathscr{P},\quad  a, b \in \mathbf{T} 
+    \]
+
+    We now show that $\sim$ is indeed an equivalence relation. $\sim$ is reflexive, because for any $a \in S$, since $\mathscr{P}$ is a partition of $\mathbf{S}$,
+    there will be an element of $\mathscr{P}$ containing $a$, which by definition implies $a \sim a$. It is symetric because the given definition does not
+    depend on the order of $a$ and $b$. 
+
+    It is also transitive. Let $\mathbf{T}, \mathbf{U}$
+\end{solution}
