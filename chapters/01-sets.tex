@@ -50,7 +50,7 @@ Hence $\id_A$ is injective.
     which is a contradiction. \medskip
 
     Finally, we show that the union of the equivalence classes is $\mathbf{S}$. Since elements of each $[a]$ is chosen from $\mathbf{S}$,
-    we know that the union is a subset of $\mathbf{S}$. And for any element $x \in \mathbf{S}$, there is a non-empty equivalence class containing that element,
+    we know that the union is a subset of $\mathbf{S}$. And for any element $x \in \mathbf{S}$, there is a non-empty member of $\partition$ containing that element,
     as we showed in the first part of this proof. So every element in S is contained in the union, i.e. S is a subset of the union.
     \[
         S \subset \bigcup \partition  \text{ and }  \bigcup \partition \subset S \implies S = \bigcup \partition
@@ -72,5 +72,67 @@ Hence $\id_A$ is injective.
     there will be an element of $\mathscr{P}$ containing $a$, which by definition implies $a \sim a$. It is symetric because the given definition does not
     depend on the order of $a$ and $b$. 
 
-    It is also transitive. Let $\mathbf{T}, \mathbf{U}$
+    It is also transitive. Take arbitrary $a, b, c$ in $\mathbf{S}$ where $a \sim b$ and $b \sim c$. Then $b \in \eqclass{a} \land c \in \eqclass{b} 
+    \implies a \in \eqclass{b} \land c \in \eqclass {b} \textit{ (by symmetry)}.$ By definition, since $a$ and $c$ are in the same set within $\mathscr{P}$, $a \sim c$
+    . 
+\end{solution}
+
+\begin{exercise}[1.4]
+How many different equivalence relations may be defined on the set $\set{1, 2, 3}$?
+\end{exercise}
+\begin{solution}
+    As many as there are partitions of $\set {1, 2, 3}$. There is $\set{\set{1}, \set{2}, \set{3}}$, three of the form $\set{\set{a}, \set{b,c}}$ (one for each possible $a$),
+    and finally there is $\set{\set{1, 2, 3}}$, so $5$ partitions total.
+\end{solution}
+
+\begin{exercise}[1.5]
+    Give an example of a relation that is reflexive and symmetric but not transitive.
+    What happens if you attempt to use this relation to define a partition on the set?
+    (Hint: Thinking about the second question will help you answer the first one.)
+\end{exercise}
+\begin{remark}
+Define a relation on $\N$ by
+\[
+  a \sim b \iff a=b \text{ or } ab=0.
+\]
+
+This relation is reflexive, since $a=a$ for every $a \in \N$. It is symmetric, since $a=b$ implies $b=a$, and $ab=0$
+implies $ba=0$. However, it is not transitive: $1 \sim 0$ and $0 \sim 2$, but $1 \not\sim 2$.
+If we attempt to define a partition using the sets
+\[
+  [a] := \{b \in \N : a \sim b\},
+\]
+
+we obtain $[0]=\N$ and $[1]=\{0,1\}$. These sets overlap but are not equal, so they cannot be blocks of a partition.
+Thus, reflexivity and symmetry alone do not guarantee that the relation defines a partition.
+\end{remark}
+
+\begin{exercise}
+Define a relation $\sim$ on the set $\mathbb{R}$ of real numbers by setting
+\[
+  a \sim b \iff b-a \in \mathbb{Z}.
+\]
+Prove that this is an equivalence relation, and find a `compelling'
+description for $\R/\sim$. Do the same for the relation $\sim$ on the plane
+$\R \times \R$ defined by declaring
+\[
+  (a_1,a_2) \sim (b_1,b_2)
+  \iff b_1-a_1 \in \Z
+  \text{ and } b_2-a_2 \in \Z.
+\]
+\end{exercise}
+
+\begin{solution}
+    First, we prove that $\sim$ is an equivalence relation. It is reflexive, because for any $x \in \R, x - x = 0 \in \Z$. It is symmetric, because $(\forall a, b \in \R)\quad a - b = -(b - a)$,
+    and the negation of an integer is also an integer. It is also transative. Take $a, b, c \in \R$ such that $a - b = x \in \Z$ and $b - c = y \in \Z$. Since $x$ and $y$ are integers, it follows
+    that $x + y$ is an integer.
+
+    \begin{align*}
+        x + y\in \Z  &\implies (a - b) + (b - c) \in \Z\\
+                     &\implies (a - c) \in \Z
+    \end{align*}
+    So $a \sim c$.
+    
+    $\R/\sim$ is composed of equivalence classes which share the same fractional part.
+    %TODO do the same for the plane.
 \end{solution}
