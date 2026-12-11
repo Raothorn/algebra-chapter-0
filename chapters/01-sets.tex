@@ -7,132 +7,158 @@
 % This is a formatting example, not an exercise copied from the book.
 % Replace the optional heading with the book's reference, e.g. [I.1.1].
 \begin{exercise}[Formatting example]
-Let $A$ be a set. Show that the identity function $\id_A\colon A\to A$
-is injective.
+    Let $A$ be a set. Show that the identity function $\id_A\colon A\to A$
+    is injective.
 \end{exercise}
 
 \begin{solution}
-Let $a,b\in A$ and suppose that $\id_A(a)=\id_A(b)$. By definition,
-\[
-    a=\id_A(a)=\id_A(b)=b.
-\]
-Hence $\id_A$ is injective.
+    Let $a,b\in A$ and suppose that $\id_A(a)=\id_A(b)$. By definition,
+    \[
+        a=\id_A(a)=\id_A(b)=b.
+    \]
+    Hence $\id_A$ is injective.
 \end{solution}
 
 \begin{exercise}[1.2]
-    Prove that if $\sim$ is an equivelence relation on $\mathbf{S}$, than the cooresponding family 
-    $\partition$ is a partition of S, i.e. its elements are non-empty, disjoint, and their union is $\mathbf{S}$.
+    Prove that if $\sim$ is an equivalence relation on $\mathbf{S}$, then the
+    corresponding family $\partition$ is a partition of $\mathbf{S}$, i.e. its
+    elements are non-empty, disjoint, and their union is $\mathbf{S}$.
 \end{exercise}
 
 \begin{solution}
-    First we show that the elements are non-empty. Recall the definition of a partition $\partition$ of $\mathbf{S}$.
+    First we show that the elements are non-empty. Recall the definition of a
+    partition $\partition$ of $\mathbf{S}$.
     \[
-        \partition := (\forall a \in \mathbf{S}) \set{b \in \mathbf{S} \mid b \sim a}
+        \partition := (\forall a \in \mathbf{S})
+        \set{b \in \mathbf{S} \mid b \sim a}.
+    \]
+    By reflexivity,
+    \[
+        a \sim a \implies a \in \eqclass{a}
+        \implies \eqclass{a} \neq \varnothing.
     \]
 
-    By reflexivity:
-    \[
-        a \sim a \implies a \in \eqclass{a} \implies \eqclass{a} \neq \varnothing
-    \]
-
-    Next, let us show that the elements of $\partition$ are disjoint. Suppose not. Then 
+    Next, let us show that the elements of $\partition$ are disjoint.
+    Suppose not. Then
     \begin{align*}
         &\exists \eqclass{a},\eqclass{b} \in \partition:\quad
-        \eqclass{a}\ne\eqclass{b} \text{ and }
-        \eqclass{a}\cap\eqclass{b}\ne\varnothing. \\
-        &\implies \quad \exists c \in S:
+        \eqclass{a} \ne \eqclass{b} \text{ and }
+        \eqclass{a} \cap \eqclass{b} \ne \varnothing \\
+        &\implies \exists c \in \mathbf{S}:\quad
         c \in \eqclass{a} \land c \in \eqclass{b} \\
-        &\implies \quad c \sim b \land c \sim a \\
-        &\implies \quad a \sim b \textit{ (by transitivity and symmetry)}\\
-        &\implies \quad \eqclass{a} = \eqclass{b}.
+        &\implies c \sim b \land c \sim a \\
+        &\implies a \sim b \quad \text{(by transitivity and symmetry)} \\
+        &\implies \eqclass{a} = \eqclass{b},
     \end{align*}
+    which is a contradiction.
 
-    which is a contradiction. \medskip
-
-    Finally, we show that the union of the equivalence classes is $\mathbf{S}$. Since elements of each $[a]$ is chosen from $\mathbf{S}$,
-    we know that the union is a subset of $\mathbf{S}$. And for any element $x \in \mathbf{S}$, there is a non-empty member of $\partition$ containing that element,
-    as we showed in the first part of this proof. So every element in S is contained in the union, i.e. S is a subset of the union.
+    Finally, we show that the union of the equivalence classes is $\mathbf{S}$.
+    Since the elements of each $[a]$ are chosen from $\mathbf{S}$, we know that
+    the union is a subset of $\mathbf{S}$. And for any element $x \in \mathbf{S}$,
+    there is a non-empty member of $\partition$ containing that element, as we
+    showed in the first part of this proof. So every element in $\mathbf{S}$ is
+    contained in the union, i.e. $\mathbf{S}$ is a subset of the union.
     \[
-        S \subset \bigcup \partition  \text{ and }  \bigcup \partition \subset S \implies S = \bigcup \partition
+        \mathbf{S} \subset \bigcup \partition
+        \text{ and } \bigcup \partition \subset \mathbf{S}
+        \implies \mathbf{S} = \bigcup \partition.
     \]
-    
 \end{solution}
 
 \begin{exercise}[1.3]
-    Given a partition $\mathscr{P}$ on a set $\mathbf{S}$, show how to define a relation $\sim$ on $\mathbf{S}$ such that $\mathscr{P}$ is the 
-    cooresponding quotient $\mathbf{S}/{\sim}$.
+    Given a partition $\mathscr{P}$ on a set $\mathbf{S}$, show how to define a
+    relation $\sim$ on $\mathbf{S}$ such that $\mathscr{P}$ is the corresponding
+    quotient $\mathbf{S}/{\sim}$.
 \end{exercise}
+
 \begin{solution}
-    We must define $\sim$ in such a way that if $a$ and $b$ are in the same subset within $\mathscr{P}$, $a \sim b$.
+    We must define $\sim$ in such a way that if $a$ and $b$ are in the same
+    subset within $\mathscr{P}$, $a \sim b$.
     \[
-        a \sim b \iff \exists \mathbf{T} \in \mathscr{P},\quad  a, b \in \mathbf{T} 
+        a \sim b \iff \exists \mathbf{T} \in \mathscr{P},\quad
+        a,b \in \mathbf{T}.
     \]
+    We now show that $\sim$ is indeed an equivalence relation. It is reflexive,
+    because for any $a \in \mathbf{S}$, since $\mathscr{P}$ is a partition of
+    $\mathbf{S}$, there will be an element of $\mathscr{P}$ containing $a$,
+    which by definition implies $a \sim a$. It is symmetric because the given
+    definition does not depend on the order of $a$ and $b$.
 
-    We now show that $\sim$ is indeed an equivalence relation. $\sim$ is reflexive, because for any $a \in S$, since $\mathscr{P}$ is a partition of $\mathbf{S}$,
-    there will be an element of $\mathscr{P}$ containing $a$, which by definition implies $a \sim a$. It is symetric because the given definition does not
-    depend on the order of $a$ and $b$. 
-
-    It is also transitive. Take arbitrary $a, b, c$ in $\mathbf{S}$ where $a \sim b$ and $b \sim c$. Then $b \in \eqclass{a} \land c \in \eqclass{b} 
-    \implies a \in \eqclass{b} \land c \in \eqclass {b} \textit{ (by symmetry)}.$ By definition, since $a$ and $c$ are in the same set within $\mathscr{P}$, $a \sim c$
-    . 
+    It is also transitive. Take arbitrary $a,b,c$ in $\mathbf{S}$ where
+    $a \sim b$ and $b \sim c$. Then
+    \[
+        b \in \eqclass{a} \land c \in \eqclass{b}
+        \implies a \in \eqclass{b} \land c \in \eqclass{b}
+        \quad \text{(by symmetry)}.
+    \]
+    By definition, since $a$ and $c$ are in the same set within $\mathscr{P}$,
+    $a \sim c$.
 \end{solution}
 
 \begin{exercise}[1.4]
-How many different equivalence relations may be defined on the set $\set{1, 2, 3}$?
+    How many different equivalence relations may be defined on the set
+    $\set{1,2,3}$?
 \end{exercise}
+
 \begin{solution}
-    As many as there are partitions of $\set {1, 2, 3}$. There is $\set{\set{1}, \set{2}, \set{3}}$, three of the form $\set{\set{a}, \set{b,c}}$ (one for each possible $a$),
-    and finally there is $\set{\set{1, 2, 3}}$, so $5$ partitions total.
+    As many as there are partitions of $\set{1,2,3}$. There is
+    $\set{\set{1},\set{2},\set{3}}$, three of the form
+    $\set{\set{a},\set{b,c}}$ (one for each possible $a$), and finally there is
+    $\set{\set{1,2,3}}$, so $5$ partitions total.
 \end{solution}
 
 \begin{exercise}[1.5]
-    Give an example of a relation that is reflexive and symmetric but not transitive.
-    What happens if you attempt to use this relation to define a partition on the set?
-    (Hint: Thinking about the second question will help you answer the first one.)
-\end{exercise}
-\begin{remark}
-Define a relation on $\N$ by
-\[
-  a \sim b \iff a=b \text{ or } ab=0.
-\]
-
-This relation is reflexive, since $a=a$ for every $a \in \N$. It is symmetric, since $a=b$ implies $b=a$, and $ab=0$
-implies $ba=0$. However, it is not transitive: $1 \sim 0$ and $0 \sim 2$, but $1 \not\sim 2$.
-If we attempt to define a partition using the sets
-\[
-  [a] := \{b \in \N : a \sim b\},
-\]
-
-we obtain $[0]=\N$ and $[1]=\{0,1\}$. These sets overlap but are not equal, so they cannot be blocks of a partition.
-Thus, reflexivity and symmetry alone do not guarantee that the relation defines a partition.
-\end{remark}
-
-\begin{exercise}
-Define a relation $\sim$ on the set $\mathbb{R}$ of real numbers by setting
-\[
-  a \sim b \iff b-a \in \mathbb{Z}.
-\]
-Prove that this is an equivalence relation, and find a `compelling'
-description for $\R/\sim$. Do the same for the relation $\sim$ on the plane
-$\R \times \R$ defined by declaring
-\[
-  (a_1,a_2) \sim (b_1,b_2)
-  \iff b_1-a_1 \in \Z
-  \text{ and } b_2-a_2 \in \Z.
-\]
+    Give an example of a relation that is reflexive and symmetric but not
+    transitive. What happens if you attempt to use this relation to define a
+    partition on the set? (Hint: Thinking about the second question will help
+    you answer the first one.)
 \end{exercise}
 
 \begin{solution}
-    First, we prove that $\sim$ is an equivalence relation. It is reflexive, because for any $x \in \R, x - x = 0 \in \Z$. It is symmetric, because $(\forall a, b \in \R)\quad a - b = -(b - a)$,
-    and the negation of an integer is also an integer. It is also transative. Take $a, b, c \in \R$ such that $a - b = x \in \Z$ and $b - c = y \in \Z$. Since $x$ and $y$ are integers, it follows
-    that $x + y$ is an integer.
+    Define a relation on $\N$ by
+    \[
+        a \sim b \iff a=b \text{ or } ab=0.
+    \]
+    This relation is reflexive, since $a=a$ for every $a \in \N$. It is
+    symmetric, since $a=b$ implies $b=a$, and $ab=0$ implies $ba=0$. However,
+    it is not transitive: $1 \sim 0$ and $0 \sim 2$, but $1 \not\sim 2$.
+    If we attempt to define a partition using the sets
+    \[
+        [a] := \{b \in \N : a \sim b\},
+    \]
+    we obtain $[0]=\N$ and $[1]=\{0,1\}$. These sets overlap but are not equal,
+    so they cannot be blocks of a partition. Thus, reflexivity and symmetry
+    alone do not guarantee that the relation defines a partition.
+\end{solution}
 
+\begin{exercise}[1.6]
+    Define a relation $\sim$ on the set $\R$ of real numbers by setting
+    \[
+        a \sim b \iff b-a \in \Z.
+    \]
+    Prove that this is an equivalence relation, and find a `compelling'
+    description for $\R/{\sim}$. Do the same for the relation $\sim$ on the
+    plane $\R \times \R$ defined by declaring
+    \[
+        (a_1,a_2) \sim (b_1,b_2)
+        \iff b_1-a_1 \in \Z \text{ and } b_2-a_2 \in \Z.
+    \]
+\end{exercise}
+
+\begin{solution}
+    First, we prove that $\sim$ is an equivalence relation. It is reflexive,
+    because for any $x \in \R$, $x-x=0 \in \Z$. It is symmetric, because
+    $(\forall a,b \in \R)\quad a-b=-(b-a)$, and the negation of an integer is
+    also an integer. It is also transitive. Take $a,b,c \in \R$ such that
+    $a-b=x \in \Z$ and $b-c=y \in \Z$. Since $x$ and $y$ are integers, it
+    follows that $x+y$ is an integer.
     \begin{align*}
-        x + y\in \Z  &\implies (a - b) + (b - c) \in \Z\\
-                     &\implies (a - c) \in \Z
+        x+y \in \Z &\implies (a-b)+(b-c) \in \Z \\
+                    &\implies (a-c) \in \Z.
     \end{align*}
     So $a \sim c$.
-    
-    $\R/\sim$ is composed of equivalence classes which share the same fractional part.
-    %TODO do the same for the plane.
+
+    $\R/{\sim}$ is composed of equivalence classes which share the same
+    fractional part.
+    % TODO: Do the same for the plane.
 \end{solution}
