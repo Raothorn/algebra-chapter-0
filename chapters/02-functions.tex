@@ -1,0 +1,150 @@
+% !TeX root = ../main.tex
+
+\section{Functions between sets}
+
+\subsection{Exercises}
+
+    
+\begin{exercise}[2.1]
+   How many different bijections are there between a set $S$ with $n$ elements
+   and itself? 
+\end{exercise}
+
+\begin{solution}
+    As many as there are permutations of the elements of $S$, in other words
+    $n!$. To show this more clearly, let us first take the set of bijections
+    between $S$ and the first $n$ natural numbers $T = \set{0, 1... n - 1}$. Any
+    bijection  amounts to \textit{relabeling} the elements of $S$ with the
+    indices in $T$. There are clearly $n!$ such labelings.
+
+    Fix one bijection $\phi:S\to T$. For each bijection
+    $\psi:S\to T$, the composite $\phi^{-1}\circ\psi:S\to S$
+    is a bijection by Exercise 2.3.
+
+    Distinct choices of $\psi$ give distinct composites:
+    if $\phi^{-1}\circ\psi_1=\phi^{-1}\circ\psi_2$,
+    composing on the left with $\phi$ gives $\psi_1=\psi_2$.
+    Moreover, every bijection $h:S\to S$ arises this way,
+    by taking $\psi=\phi\circ h$.
+
+    Thus there are exactly as many bijections from $S$ to itself
+    as there are labelings of $S$ by $T$, namely $n!$.
+\end{solution}
+
+\begin{exercise}[2.2]
+    Assume $A \neq \emptyset$, and let $f: A \to B$ be a function. 
+    Then $f$ has a right-inverse iff it is surjective.
+\end{exercise}
+
+\begin{solution}
+    We show both $\implies$ and $\impliedby$.
+
+    ($\implies$) Assume $f$ has a right inverse, Then there is a function $g: B
+    \to A$ such that $f \circ g = \id_B$. We need to show that $f$ is
+    surjective. Suppose not. Then $\exists b \in B, b \notin \im_f$. Now take
+    $f(g(b)) = \id_B(b) = b$. But this implies that $b \in \im_f$, which is a
+    contradiction.
+
+    ($\impliedby$) Assume f is surjective. Then for any $b \in B$, we can set \[
+    g(b) = a \text{ if } b = f(a) \text{ for some } a \in A \] And since f is
+    surjective, this completely defines g (we assume there is a way to choose
+    between different choices for a).
+\end{solution}
+
+\begin{exercise}[2.3]
+    Prove that the inverse of a bijection is a bijection and that the
+    composition of two bijections is a bijection.
+\end{exercise}
+\begin{solution}
+    Let $f:A\to B$ be a bijection, with inverse $f^{-1}:B\to A$
+    defined in the standard way. We first show that $f^{-1}$ is
+    injective.
+
+    Let $b_1,b_2\in B$ with $b_1\neq b_2$, and set
+    $a_1=f^{-1}(b_1)$ and $a_2=f^{-1}(b_2)$. By the definition
+    of the inverse, $f(a_1)=b_1$ and $f(a_2)=b_2$.
+    If $a_1=a_2$, then
+    \[
+        b_1=f(a_1)=f(a_2)=b_2,
+    \]
+    a contradiction. Thus $a_1\neq a_2$, which means
+    $f^{-1}(b_1)\neq f^{-1}(b_2)$. Therefore $f^{-1}$ is injective. 
+
+\end{solution}
+
+\begin{exercise}[2.5]
+    
+\end{exercise}
+
+\begin{solution}
+    First we propose a definition of an epimorphism.
+
+    A function $f: A \to B$ is \textit{epimorphic} if the following holds 
+    for all sets $Z$ and all functions $\alpha', \alpha'': B \to Z$
+    \[
+        \alpha' \circ f = \alpha'' \circ f \implies \alpha' = \alpha''
+    \]
+
+    Now with this proposed definition, we prove the following:
+    A function is surjective if and only if it is epimorphic.
+
+    ($\implies$) Assume f is surjective. Let $\alpha', \alpha'': B \to Z$ be
+    arbitrary functions, and that $\alpha' \circ f = \alpha'' \circ f$. Since
+    $f$ is surjective, a right inverse $g$ exists.
+
+    \[
+        \alpha' \circ (f \circ g) = (\alpha' \circ f) \circ g
+        = (\alpha'' \circ f) \circ g = \alpha'' \circ (f \circ g)
+    \]
+    Since $g$ is a right inverse of $f$, this says 
+    \[
+        \alpha' \circ \id_B = \alpha'' \circ \id_B
+    \]
+    and therefore
+    \[
+        \alpha' = \alpha''
+    \]
+    as needed to conclude that $f$ is an epimorphism. 
+
+    ($\impliedby$)  We are trying to show that since $f$ is epimorphic, it is
+    surjective. Let us prove the contrapositive, that is if $f$ is not
+    surjective, it is not epimorphic.
+
+    Assume $f$ is not surjective. Then $\exists b \in B$ such that $b \notin
+    \im_f$. We will construct functions $\alpha', \alpha'': B \to Z$ that
+    demonstrate $f$ is not epimorphic.
+
+    Take the particular $Z = A \amalg \set{p', p''}$ where $p',p''$ are
+    distinct, arbitrary elements chosen from the same universe as $A$. We use a
+    disjoint union here so that even if $p', p'' \in A$, they are treated as
+    distinct elements.
+
+    We now set
+    \[
+        \alpha'(b) =
+        \begin{cases}
+            a   & \text{if } b = f(a) \text{ for some } a \in A, \\
+            p' & \text{otherwise},
+        \end{cases}
+        \quad \text{and} \quad
+        \alpha''(b) =
+        \begin{cases}
+            \alpha'(b)   & \text{if } \alpha'(b) \neq p' \\ 
+            p'' & \text{otherwise}.
+        \end{cases}
+    \]
+
+    And it is important to note that by definition, whatever method $\alpha'$
+    uses to select a particular $a \in A$, $\alpha''$ uses this same method. It
+    is evident that $\alpha' \circ f = \alpha'' \circ f$, because both $\alpha'$
+    and $\alpha''$ send the same elements in $\im_f \subset B$ back to the same
+    elements in $A$. But since $f$ is not surjective, there are elements in $B$
+    which are sent to $p'$ by $\alpha'$ and to $p''$ by $\alpha''$, thus
+    $\alpha' \neq \alpha''$. And therefore
+
+    \[
+        \alpha' \circ f = \alpha'' \circ f \nRightarrow \alpha' = \alpha''
+    \]
+    so $f$ is not an epimorphism
+    
+\end{solution}
