@@ -60,20 +60,52 @@
     defined in the standard way. We first show that $f^{-1}$ is
     injective.
 
-    Let $b_1,b_2\in B$ with $b_1\neq b_2$, and set
-    $a_1=f^{-1}(b_1)$ and $a_2=f^{-1}(b_2)$. By the definition
-    of the inverse, $f(a_1)=b_1$ and $f(a_2)=b_2$.
-    If $a_1=a_2$, then
+    Let $b_1,b_2\in B$ with $b_1\neq b_2$, and set $a_1=f^{-1}(b_1)$ and
+    $a_2=f^{-1}(b_2)$. By the definition of the inverse, $f(a_1)=b_1$ and
+    $f(a_2)=b_2$. If $a_1=a_2$, then
+
     \[
         b_1=f(a_1)=f(a_2)=b_2,
     \]
-    a contradiction. Thus $a_1\neq a_2$, which means
-    $f^{-1}(b_1)\neq f^{-1}(b_2)$. Therefore $f^{-1}$ is injective. 
+
+    a contradiction. Thus $a_1\neq a_2$, which means $f^{-1}(b_1)\neq
+    f^{-1}(b_2)$. Therefore $f^{-1}$ is injective. 
+
+    It is surjective because $\forall a \in A$, $f^{-1}(f(a)) = a$.
 
 \end{solution}
 
-\begin{exercise}[2.5]
+\begin{exercise}[2.4]
+    Prove that 'isomorphism' is an equivalence relation on any set of sets.        
+\end{exercise}
+
+\begin{solution}
+    First, isomorphism ($\sim=$) is reflexive, because a bijection exists between any set
+    A and itself, namely $\id_A$. It is symmetric, because if a bijection $f: A
+    \to B$ exists, than its inverse $f^{-1}: B \to A$ is also a bijection,
+    therefore $A \sim= B \implies B \sim= A$. It is transitive, because if $A
+    \sim= B \text{ and } B \sim= C$, then bijections $f:A \to B, g: B \to C$
+    exist, and its composition $g \circ f: A \to C$ is also a bijection, and
+    thus $A \sim= C$.
     
+\end{solution}
+
+\begin{exercise}[2.4]
+    Explain how any function $f:A \to B$ determines a section of $\pi_A$.
+\end{exercise}
+
+\begin{solution}
+    Recall that $\pi_A: A \times B \to A$ is defined by $\pi_A((a,b)) = a$, and
+    that a section is a right inverse of a surjection. For any $f: A \to B$ we
+    can define such a section $\phi_A : A \to A \times B$ as $\phi_A(a) = (a,
+    f(a))$. And  $\phi_A$ is a right inverse of $\pi_A$, because $\forall a \in A$
+    \[
+        \pi_A(\phi_A(a)) = \pi_A(a, f(a)) = a
+    \]
+\end{solution}
+
+\begin{exercise}[2.5]
+     
 \end{exercise}
 
 \begin{solution}
@@ -127,7 +159,7 @@
             p' & \text{otherwise},
         \end{cases}
         \quad \text{and} \quad
-        \alpha''(b) =
+        \alpha''(b) 
         \begin{cases}
             \alpha'(b)   & \text{if } \alpha'(b) \neq p' \\ 
             p'' & \text{otherwise}.
