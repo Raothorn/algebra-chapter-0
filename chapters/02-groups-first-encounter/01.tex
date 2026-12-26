@@ -1,0 +1,363 @@
+% !TeX root = ../../main.tex
+
+\subsection{Definition of group}
+
+% Source: Aluffi, Chapter II, Exercise 1.1; book page(s) 48.
+\begin{exercise}[1.1]
+$\triangleright$ Write a careful proof that every group is the group of isomorphisms of a
+groupoid. In particular, every group is the group of automorphisms of some object
+in some category. $[\mathsection 2.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.2; book page(s) 48.
+\begin{exercise}[1.2]
+$\triangleright$ Consider the `sets of numbers' listed in $\mathsection 1.1,\allowbreak $ and decide which are made into
+groups by conventional operations such as $+$ and $\cdot .$ Even if the answer is negative
+(for example, $(\mathbb{R},\allowbreak \cdot )$ is not a group), see if variations on the definition of these sets
+lead to groups (for example, $(\mathbb{R}^{\ast },\allowbreak \cdot )$ \textit{is} a group; cf. $\mathsection 1.4).[\mathsection 1.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.3; book page(s) 48.
+\begin{exercise}[1.3]
+Prove that $(gh)^{-1}=h^{-1}g^{-1}$ for all elements $g,\allowbreak h$ of a group $G.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.4; book page(s) 48.
+\begin{exercise}[1.4]
+Suppose that $g^{2}=e$ for all elements $g$ of a group $G;$ prove that $G$ is commutative.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.5; book page(s) 48.
+\begin{exercise}[1.5]
+The `multiplication table' of a group is an array compiling the results of all
+multiplications $g\bullet h:$
+\[
+\bookbox{124.940}{96.560}{43.600}{%
+  \bookrun{cmsy10}{9.9626}{9.821}{82.960}{\char15{}}%
+  \bookrun{cmmi10}{9.9626}{35.260}{82.960}{e}%
+  \bookrun{cmsy10}{9.9626}{54.160}{82.960}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{58.600}{82.960}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{63.041}{82.960}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{84.640}{82.960}{h}%
+  \bookrun{cmsy10}{9.9626}{107.620}{82.960}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{112.061}{82.960}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{116.501}{82.960}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{10.000}{62.260}{e}%
+  \bookrun{cmmi10}{9.9626}{35.260}{62.260}{e}%
+  \bookrun{cmsy10}{9.9626}{54.160}{62.260}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{58.600}{62.260}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{63.041}{62.260}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{84.640}{62.260}{h}%
+  \bookrun{cmsy10}{9.9626}{107.620}{62.260}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{112.061}{62.260}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{116.501}{62.260}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.680}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{10.120}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{14.561}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{30.940}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{35.380}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{39.821}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{54.160}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{58.601}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{63.041}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{80.920}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{85.361}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{89.801}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{107.620}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{112.061}{43.600}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{116.501}{43.600}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{9.760}{24.880}{g}%
+  \bookrun{cmmi10}{9.9626}{35.020}{24.880}{g}%
+  \bookrun{cmsy10}{9.9626}{54.160}{24.880}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{58.600}{24.880}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{63.041}{24.880}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{77.380}{24.880}{g}%
+  \bookrun{cmsy10}{9.9626}{84.701}{24.880}{\char15{}}%
+  \bookrun{cmmi10}{9.9626}{91.901}{24.880}{h}%
+  \bookrun{cmsy10}{9.9626}{107.620}{24.880}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{112.061}{24.880}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{116.501}{24.880}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.680}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{10.120}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{14.561}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{30.940}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{35.380}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{39.821}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{54.160}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{58.601}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{63.041}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{80.920}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{85.361}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{89.801}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{107.620}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{112.061}{6.160}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{116.501}{6.160}{\char1{}}%
+  \bookpath{draw=none,fill=black!87.20}{(23.740,95.860) rectangle (24.160,77.500);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.720,95.860) rectangle (26.140,77.500);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.000,95.860) rectangle (49.420,77.500);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.220,95.860) rectangle (72.640,77.500);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.460,95.860) rectangle (102.880,77.500);}%
+  \bookpath{draw=none,fill=black!87.20}{(0.700,77.500) rectangle (124.240,77.080);}%
+  \bookpath{draw=none,fill=black!87.20}{(0.700,75.520) rectangle (124.240,75.100);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.740,75.160) rectangle (24.160,56.800);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.720,75.160) rectangle (26.140,56.800);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.000,75.160) rectangle (49.420,56.800);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.220,75.160) rectangle (72.640,56.800);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.460,75.160) rectangle (102.880,56.800);}%
+  \bookpath{draw=none,fill=black!87.20}{(0.700,56.800) rectangle (124.240,56.380);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.740,56.440) rectangle (24.160,38.080);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.720,56.440) rectangle (26.140,38.080);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.000,56.440) rectangle (49.420,38.080);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.220,56.440) rectangle (72.640,38.080);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.460,56.440) rectangle (102.880,38.080);}%
+  \bookpath{draw=none,fill=black!87.20}{(0.700,38.080) rectangle (124.240,37.660);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.740,37.720) rectangle (24.160,19.360);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.720,37.720) rectangle (26.140,19.360);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.000,37.720) rectangle (49.420,19.360);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.220,37.720) rectangle (72.640,19.360);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.460,37.720) rectangle (102.880,19.360);}%
+  \bookpath{draw=none,fill=black!87.20}{(0.700,19.420) rectangle (124.240,19.000);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.740,19.060) rectangle (24.160,0.700);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.720,19.060) rectangle (26.140,0.700);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.000,19.060) rectangle (49.420,0.700);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.220,19.060) rectangle (72.640,0.700);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.460,19.060) rectangle (102.880,0.700);}%
+}
+\]
+
+(Here $e$ is the identity element. Of course the table depends on the order in which
+the elements are listed in the top row and leftmost column.) Prove that every row
+and every column of the multiplication table of a group contains all elements of the
+group exactly once (like Sudoku diagrams!).
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.6; book page(s) 49.
+\begin{exercise}[1.6]
+$\neg$ Prove that there is only \textit{one} possible multiplication table for $G$ if $G$ has
+exactly $1,\allowbreak 2,\allowbreak $ or $3$ elements. Analyze the possible multiplication tables for groups
+with exactly $4$ elements, and show that there are \textit{two} distinct tables, up to reordering the elements of $G.$ Use these tables to prove that all groups with $\leq 4$
+elements are commutative.
+(You are welcome to analyze groups with $5$ elements using the same technique,
+but you will soon know enough about groups to be able to avoid such brute-force
+approaches.) $[2.19]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.7; book page(s) 49.
+\begin{exercise}[1.7]
+Prove Corollary $1.11.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.8; book page(s) 49.
+\begin{exercise}[1.8]
+\[
+\bookbox{360.011}{26.133}{17.503}{%
+  \bookrun{cmsy10}{9.9626}{22.960}{17.463}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{32.380}{17.463}{Let}%
+  \bookrun{cmmi10}{9.9626}{49.660}{17.463}{G}%
+  \bookrun{cmr10}{9.9626}{60.280}{17.463}{be}%
+  \bookrun{cmr10}{9.9626}{73.300}{17.463}{a}%
+  \bookrun{cmr10}{9.9626}{81.040}{17.463}{\char12{}nite}%
+  \bookrun{cmr10}{9.9626}{105.956}{17.463}{abelian}%
+  \bookrun{cmr10}{9.9626}{140.001}{17.463}{group}%
+  \bookrun{cmr10}{9.9626}{167.751}{17.463}{with}%
+  \bookrun{cmr10}{9.9626}{189.873}{17.463}{exactly}%
+  \bookrun{cmr10}{9.9626}{223.544}{17.463}{one}%
+  \bookrun{cmr10}{9.9626}{241.322}{17.463}{elemen}%
+  \bookrun{cmr10}{9.9626}{270.911}{17.463}{t}%
+  \bookrun{cmmi10}{9.9626}{277.542}{17.463}{f}%
+  \bookrun{cmr10}{9.9626}{286.242}{17.463}{of}%
+  \bookrun{cmr10}{9.9626}{297.046}{17.463}{order}%
+  \bookrun{cmr10}{9.9626}{322.548}{17.463}{\char50{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{334.548}{17.463}{Pro}%
+  \bookrun{cmr10}{9.9626}{349.907}{17.463}{v}%
+  \bookrun{cmr10}{9.9626}{354.887}{17.463}{e}%
+  \bookrun{cmex10}{9.9626}{22.240}{12.723}{\char81{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.223}{that}%
+  \bookrun{cmmi10}{9.9626}{49.539}{5.223}{g}%
+  \bookrun{cmr10}{9.9626}{57.399}{5.223}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{67.899}{5.223}{f}%
+  \bookrun{cmr10}{9.9626}{73.839}{5.223}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{81.098}{5.223}{\char91{}\char52{}\char46{}\char49{}\char54{}\char93{}}%
+  \bookrun{cmmi7}{6.9739}{31.659}{2.283}{g}%
+  \bookrun{cmsy7}{6.9739}{35.799}{2.283}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{41.140}{2.283}{G}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.9; book page(s) 49.
+\begin{exercise}[1.9]
+Let $G$ be a finite group, of order $n,\allowbreak $ and let $m$ be the number of elements $g\in G$
+of order exactly $2.$ Prove that $n-m$ is odd. Deduce that if $n$ is even, then
+$G$ necessarily contains elements of order $2.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.10; book page(s) 49.
+\begin{exercise}[1.10]
+Suppose the order of $g$ is odd. What can you say about the order of $g^{2}?$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.11; book page(s) 49.
+\begin{exercise}[1.11]
+Prove that for all $g,\allowbreak h$ in a group $G,\allowbreak \mid gh\mid =\mid hg\mid .$ (Hint: Prove that $\mid aga^{-1}\mid =$
+$\mid g\mid$ for all $a,\allowbreak g$ in $G.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.12; book page(s) 49.
+\begin{exercise}[1.12]
+\[
+\bookbox{227.358}{39.610}{30.959}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{30.940}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{8.980}{30.940}{In}%
+  \bookrun{cmr10}{9.9626}{21.459}{30.940}{the}%
+  \bookrun{cmr10}{9.9626}{38.600}{30.940}{group}%
+  \bookrun{cmr10}{9.9626}{66.875}{30.940}{of}%
+  \bookrun{cmr10}{9.9626}{78.219}{30.940}{in}%
+  \bookrun{cmr10}{9.9626}{86.202}{30.940}{v}%
+  \bookrun{cmr10}{9.9626}{91.182}{30.940}{ertible}%
+  \bookrun{cmr10}{9.9626}{122.247}{30.940}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{129.461}{30.940}{\char2{}}%
+  \bookrun{cmr10}{9.9626}{139.420}{30.940}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{147.700}{30.940}{matrices\char44{}}%
+  \bookrun{cmr10}{9.9626}{190.388}{30.940}{consider}%
+  \bookrun{cmex10}{9.9626}{94.719}{23.080}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{129.759}{23.079}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{172.118}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{214.898}{23.078}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{102.039}{15.160}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{116.978}{15.160}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{124.718}{15.160}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{187.239}{15.159}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{209.919}{15.159}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{76.359}{9.040}{g}%
+  \bookrun{cmr10}{9.9626}{84.219}{9.040}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{138.759}{9.039}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{153.099}{9.039}{h}%
+  \bookrun{cmr10}{9.9626}{161.619}{9.039}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{223.898}{9.038}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{102.039}{2.980}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{124.778}{2.980}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{179.499}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{187.239}{2.979}{\char49{}}%
+  \bookrun{cmsy10}{9.9626}{202.179}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{209.919}{2.979}{\char49{}}%
+}
+\]
+
+Verify that $\mid g\mid =4,\allowbreak \mid h\mid =3,\allowbreak $ and $\mid gh\mid =\infty .[\mathsection 1.6]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.13; book page(s) 49.
+\begin{exercise}[1.13]
+$\triangleright$ Give an example showing that $\mid gh\mid$ is not necessarily equal to lcm($\mid g\mid ,\allowbreak \mid h\mid ),\allowbreak $
+even if $g$ and $h$ commute. $[\mathsection 1.6,\allowbreak 1.14]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.14; book page(s) 49.
+\begin{exercise}[1.14]
+$\triangleright$ As a counterpoint to Exercise $1.13,\allowbreak $ prove that if $g$ and $h$ commute \textit{and}
+$gcd(\mid g\mid ,\allowbreak \mid h\mid )=1,\allowbreak $ then $\mid gh\mid =\mid g\mid \mid h\mid .$ (Hint: Let $N=\mid gh\mid ;$ then $g^{N}=(h^{-1})^{N}.$ What
+can you say about this element?) $[\mathsection 1.6,\allowbreak 1.15,\allowbreak \mathsection$IV.2.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 1.15; book page(s) 49.
+\begin{exercise}[1.15]
+$\neg$ Let $G$ be a commutative group, and let $g\in G$ be an element of maximal
+\textit{finite} order, that is, such that if $h\in G$ has finite order, then $\mid h\mid \leq \mid g\mid .$ Prove that
+in fact if $h$ has finite order in $G,\allowbreak $ then $\mid h\mid$ \textit{divides} $\mid g\mid .$ (Hint: Argue by contradiction.
+If $\mid h\mid$ is finite but does not divide $\mid g\mid ,\allowbreak $ then there is a prime integer $p$ such that $\mid g\mid =$
+\[
+\bookbox{360.061}{24.970}{15.199}{%
+  \bookrun{cmmi7}{6.9739}{5.740}{18.879}{m}%
+  \bookrun{cmmi7}{6.9739}{53.500}{18.879}{n}%
+  \bookrun{cmmi10}{9.9626}{0.700}{15.219}{p}%
+  \bookrun{cmmi10}{9.9626}{13.240}{15.219}{r}%
+  \bookrun{cmr10}{9.9626}{18.040}{15.219}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{23.920}{15.219}{\char106{}}%
+  \bookrun{cmmi10}{9.9626}{26.680}{15.219}{h}%
+  \bookrun{cmsy10}{9.9626}{32.440}{15.219}{\char106{}}%
+  \bookrun{cmr10}{9.9626}{37.961}{15.219}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{48.460}{15.219}{p}%
+  \bookrun{cmmi10}{9.9626}{58.900}{15.219}{s}%
+  \bookrun{cmr10}{9.9626}{63.581}{15.219}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{69.461}{15.219}{with}%
+  \bookrun{cmmi10}{9.9626}{91.841}{15.219}{r}%
+  \bookrun{cmr10}{9.9626}{99.701}{15.219}{and}%
+  \bookrun{cmmi10}{9.9626}{118.782}{15.219}{s}%
+  \bookrun{cmr10}{9.9626}{126.522}{15.219}{relativ}%
+  \bookrun{cmr10}{9.9626}{154.205}{15.219}{ely}%
+  \bookrun{cmr10}{9.9626}{169.688}{15.219}{prime}%
+  \bookrun{cmr10}{9.9626}{197.682}{15.219}{to}%
+  \bookrun{cmmi10}{9.9626}{209.562}{15.219}{p}%
+  \bookrun{cmr10}{9.9626}{217.661}{15.219}{and}%
+  \bookrun{cmmi10}{9.9626}{236.742}{15.219}{m}%
+  \bookrun{cmmi10}{9.9626}{248.255}{15.219}{\char60{}}%
+  \bookrun{cmmi10}{9.9626}{258.761}{15.219}{n}%
+  \bookrun{cmr10}{9.9626}{264.762}{15.219}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{271.842}{15.219}{Use}%
+  \bookrun{cmr10}{9.9626}{290.770}{15.219}{Exercise}%
+  \bookrun{cmr10}{9.9626}{329.740}{15.219}{\char49{}\char46{}\char49{}\char52{}}%
+  \bookrun{cmr10}{9.9626}{350.511}{15.219}{to}%
+  \bookrun{cmmi5}{4.9813}{104.860}{9.579}{m}%
+  \bookrun{cmmi7}{6.9739}{100.780}{6.579}{p}%
+  \bookrun{cmmi7}{6.9739}{117.760}{6.579}{s}%
+  \bookrun{cmr10}{9.9626}{0.701}{2.979}{compute}%
+  \bookrun{cmr10}{9.9626}{41.074}{2.979}{the}%
+  \bookrun{cmr10}{9.9626}{58.245}{2.979}{order}%
+  \bookrun{cmr10}{9.9626}{84.278}{2.979}{of}%
+  \bookrun{cmmi10}{9.9626}{95.681}{2.979}{g}%
+  \bookrun{cmmi10}{9.9626}{112.000}{2.979}{h}%
+  \bookrun{cmr10}{9.9626}{121.960}{2.979}{\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{133.060}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{135.820}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{140.261}{2.979}{\char50{}\char46{}\char49{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{159.040}{2.979}{\char52{}\char46{}\char49{}\char49{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{182.860}{2.979}{IV\char46{}\char54{}\char46{}\char49{}\char53{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

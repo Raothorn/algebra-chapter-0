@@ -1,0 +1,523 @@
+% !TeX root = ../../main.tex
+
+\subsection{Homomorphisms of free modules, I}
+
+% Source: Aluffi, Chapter VI, Exercise 2.1; book page(s) 324.
+\begin{exercise}[2.1]
+\[
+\bookbox{291.353}{42.009}{33.359}{%
+  \bookrun{cmr10}{9.9626}{0.700}{33.339}{Pro}%
+  \bookrun{cmr10}{9.9626}{16.042}{33.339}{v}%
+  \bookrun{cmr10}{9.9626}{21.023}{33.339}{e}%
+  \bookrun{cmr10}{9.9626}{28.763}{33.339}{that}%
+  \bookrun{cmr10}{9.9626}{50.366}{33.339}{the}%
+  \bookrun{cmr10}{9.9626}{67.531}{33.339}{subset}%
+  \bookrun{cmr10}{9.9626}{98.103}{33.339}{of}%
+  \bookrun{cmsy10}{9.9626}{109.421}{33.339}{M}%
+  \bookrun{cmr10}{9.9626}{125.860}{33.339}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{129.760}{33.339}{R}%
+  \bookrun{cmr10}{9.9626}{137.380}{33.339}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{144.580}{33.339}{consisting}%
+  \bookrun{cmr10}{9.9626}{190.728}{33.339}{of}%
+  \bookrun{cmr10}{9.9626}{202.069}{33.339}{matrices}%
+  \bookrun{cmr10}{9.9626}{241.921}{33.339}{of}%
+  \bookrun{cmr10}{9.9626}{253.266}{33.339}{the}%
+  \bookrun{cmr10}{9.9626}{270.409}{33.339}{form}%
+  \bookrun{cmr7}{6.9739}{121.360}{31.839}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{139.900}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{167.140}{23.078}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{147.219}{15.159}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{162.159}{15.159}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{147.339}{2.979}{r}%
+  \bookrun{cmr10}{9.9626}{162.159}{2.979}{\char49{}}%
+}
+\]
+
+is a group under matrix multiplication and is isomorphic to $(R,\allowbreak +).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.2; book page(s) 324.
+\begin{exercise}[2.2]
+$\triangleright$ Prove that matrix multiplication is associative. $[\mathsection 2.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.3; book page(s) 325.
+\begin{exercise}[2.3]
+\[
+\bookbox{359.995}{25.714}{3.803}{%
+  \bookrun{cmmi7}{6.9739}{194.919}{19.623}{n}%
+  \bookrun{cmmi7}{6.9739}{212.379}{19.623}{n}%
+  \bookrun{cmmi10}{9.9626}{22.899}{15.963}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{30.579}{15.963}{Pro}%
+  \bookrun{cmr10}{9.9626}{45.941}{15.963}{v}%
+  \bookrun{cmr10}{9.9626}{50.921}{15.963}{e}%
+  \bookrun{cmr10}{9.9626}{58.062}{15.963}{that}%
+  \bookrun{cmr10}{9.9626}{79.025}{15.963}{both}%
+  \bookrun{cmsy10}{9.9626}{101.919}{15.963}{M}%
+  \bookrun{cmr10}{9.9626}{119.259}{15.963}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{123.159}{15.963}{R}%
+  \bookrun{cmr10}{9.9626}{130.780}{15.963}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{137.380}{15.963}{and}%
+  \bookrun{cmr10}{9.9626}{156.101}{15.963}{Hom}%
+  \bookrun{cmr10}{9.9626}{183.399}{15.963}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{187.299}{15.963}{R}%
+  \bookrun{cmmi10}{9.9626}{200.319}{15.963}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{204.759}{15.963}{R}%
+  \bookrun{cmr10}{9.9626}{217.839}{15.963}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{224.379}{15.963}{are}%
+  \bookrun{cmmi10}{9.9626}{240.399}{15.963}{R}%
+  \bookrun{cmr10}{9.9626}{248.020}{15.963}{\char45{}algebras}%
+  \bookrun{cmr10}{9.9626}{289.557}{15.963}{in}%
+  \bookrun{cmr10}{9.9626}{300.536}{15.963}{a}%
+  \bookrun{cmr10}{9.9626}{308.217}{15.963}{natural}%
+  \bookrun{cmr10}{9.9626}{342.464}{15.963}{w}%
+  \bookrun{cmr10}{9.9626}{349.364}{15.963}{a}%
+  \bookrun{cmr10}{9.9626}{354.045}{15.963}{y}%
+  \bookrun{cmmi7}{6.9739}{113.859}{14.463}{n}%
+  \bookrun{cmmi7}{6.9739}{176.859}{14.463}{R}%
+  \bookrun{cmmi7}{6.9739}{117.759}{7.383}{n}%
+  \bookrun{cmmi7}{6.9739}{135.219}{7.383}{n}%
+  \bookrun{cmsy10}{9.9626}{147.879}{6.423}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{and}%
+  \bookrun{cmr10}{9.9626}{20.398}{3.783}{the}%
+  \bookrun{cmr10}{9.9626}{37.931}{3.783}{bijection}%
+  \bookrun{cmr10}{9.9626}{78.923}{3.783}{Hom}%
+  \bookrun{cmr10}{9.9626}{106.239}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{110.139}{3.783}{R}%
+  \bookrun{cmmi10}{9.9626}{123.159}{3.783}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{127.599}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{140.679}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{159.039}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{176.379}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{180.279}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{187.900}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{195.459}{3.783}{of}%
+  \bookrun{cmr10}{9.9626}{207.159}{3.783}{Corollary}%
+  \bookrun{cmr10}{9.9626}{251.697}{3.783}{\char50{}\char46{}\char50{}}%
+  \bookrun{cmr10}{9.9626}{268.068}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{278.448}{3.783}{an}%
+  \bookrun{cmr10}{9.9626}{292.668}{3.783}{isomorphism}%
+  \bookrun{cmr10}{9.9626}{351.268}{3.783}{of}%
+  \bookrun{cmr10}{9.9626}{147.879}{3.303}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{99.699}{2.283}{R}%
+  \bookrun{cmmi7}{6.9739}{170.979}{2.283}{n}%
+}
+\]
+$R$-algebras. (Cf. Exercise III.5.9.) In particular, if the matrix $M$ corresponds to
+the homomorphism $\varphi :R^{n}\rightarrow R^{n},\allowbreak $ then $M$ is invertible in $\mathcal{M}_{n}(R)$ if and only if $\varphi$
+is an isomorphism. (Note that $R$ is commutative by default.) $[\mathsection 2.1,\allowbreak \mathsection 3.2,\allowbreak \mathsection 6.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.4; book page(s) 325.
+\begin{exercise}[2.4]
+Prove Corollary $2.2.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.5; book page(s) 325.
+\begin{exercise}[2.5]
+$\triangleright$ Give a formal argument proving Proposition $2.7.[\mathsection 2.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.6; book page(s) 325.
+\begin{exercise}[2.6]
+$\neg$ A matrix with entries in a field is in \textit{row} \textit{echelon} \textit{form} if
+
+$\bullet$ its nonzero rows are all above the zero rows and
+$\bullet$ the leftmost nonzero entry of each row is $1,\allowbreak $ and it is strictly to the right of the
+leftmost nonzero entry of the row above it.
+
+The matrix is further in \textit{reduced} row echelon form if
+
+$\bullet$ the leftmost nonzero entry of each row is the only nonzero entry in its column.
+
+The leftmost nonzero entries in a matrix in row echelon form are called \textit{pivots.}
+Prove that any matrix with entries in a field can be brought into reduced
+echelon form by a sequence of elementary operations on \textit{rows.} (This is what is
+more properly called \textit{Gaussian} \textit{elimination.}$)[2.7,\allowbreak 2.9]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.7; book page(s) 325.
+\begin{exercise}[2.7]
+\[
+\bookbox{360.054}{24.630}{3.803}{%
+  \bookrun{cmsy10}{9.9626}{23.500}{15.960}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{33.521}{15.960}{Let}%
+  \bookrun{cmmi10}{9.9626}{51.460}{15.960}{M}%
+  \bookrun{cmr10}{9.9626}{65.561}{15.960}{be}%
+  \bookrun{cmr10}{9.9626}{79.180}{15.960}{a}%
+  \bookrun{cmr10}{9.9626}{87.581}{15.960}{matrix}%
+  \bookrun{cmr10}{9.9626}{120.026}{15.960}{with}%
+  \bookrun{cmr10}{9.9626}{142.743}{15.960}{en}%
+  \bookrun{cmr10}{9.9626}{152.403}{15.960}{tries}%
+  \bookrun{cmr10}{9.9626}{174.721}{15.960}{in}%
+  \bookrun{cmr10}{9.9626}{186.366}{15.960}{a}%
+  \bookrun{cmr10}{9.9626}{194.766}{15.960}{\char12{}eld}%
+  \bookrun{cmr10}{9.9626}{216.361}{15.960}{and}%
+  \bookrun{cmr10}{9.9626}{235.817}{15.960}{in}%
+  \bookrun{cmr10}{9.9626}{247.523}{15.960}{reduced}%
+  \bookrun{cmr10}{9.9626}{284.724}{15.960}{ro}%
+  \bookrun{cmr10}{9.9626}{293.306}{15.960}{w}%
+  \bookrun{cmr10}{9.9626}{303.866}{15.960}{ec}%
+  \bookrun{cmr10}{9.9626}{312.447}{15.960}{helon}%
+  \bookrun{cmr10}{9.9626}{339.090}{15.960}{form}%
+  \bookrun{cmex10}{9.9626}{301.179}{11.220}{\char80{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.780}{\char40{}Exercise}%
+  \bookrun{cmr10}{9.9626}{44.197}{3.780}{\char50{}\char46{}\char54{}\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{69.322}{3.780}{Pro}%
+  \bookrun{cmr10}{9.9626}{84.693}{3.780}{v}%
+  \bookrun{cmr10}{9.9626}{89.673}{3.780}{e}%
+  \bookrun{cmr10}{9.9626}{97.893}{3.780}{that}%
+  \bookrun{cmr10}{9.9626}{119.944}{3.780}{if}%
+  \bookrun{cmr10}{9.9626}{129.544}{3.780}{a}%
+  \bookrun{cmr10}{9.9626}{138.245}{3.780}{ro}%
+  \bookrun{cmr10}{9.9626}{146.830}{3.780}{w}%
+  \bookrun{cmr10}{9.9626}{157.810}{3.780}{v}%
+  \bookrun{cmr10}{9.9626}{162.790}{3.780}{ector}%
+  \bookrun{cmbx10}{9.9626}{188.140}{3.780}{r}%
+  \bookrun{cmr10}{9.9626}{196.660}{3.780}{is}%
+  \bookrun{cmr10}{9.9626}{207.101}{3.780}{a}%
+  \bookrun{cmr10}{9.9626}{215.861}{3.780}{linear}%
+  \bookrun{cmr10}{9.9626}{244.000}{3.780}{com}%
+  \bookrun{cmr10}{9.9626}{261.402}{3.780}{bination}%
+  \bookrun{cmmi10}{9.9626}{313.298}{3.780}{a}%
+  \bookrun{cmbx10}{9.9626}{321.937}{3.783}{r}%
+  \bookrun{cmr10}{9.9626}{333.697}{3.783}{of}%
+  \bookrun{cmr10}{9.9626}{345.524}{3.783}{the}%
+  \bookrun{cmmi7}{6.9739}{318.577}{2.283}{i}%
+  \bookrun{cmmi7}{6.9739}{326.677}{2.283}{i}%
+}
+\]
+nonzero rows of $M,\allowbreak $ then $a_{i}$ equals the component of \textbf{r} at the position corresponding
+to the pivot on the $i$-th row of $M.$ Deduce that the nonzero rows of $M$ are linearly
+independent. $[2.9]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.8; book page(s) 325.
+\begin{exercise}[2.8]
+$\neg$ Two matrices $M,\allowbreak N$ are \textit{row-equivalent} if $M=PN$ for an invertible matrix $P.$ Prove that this is indeed an equivalence relation, and that two matrices
+with entries in a field are row-equivalent if and only if one may be obtained from
+the other by a sequence of elementary operations on rows. $[2.9,\allowbreak 2.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.9; book page(s) 325.
+\begin{exercise}[2.9]
+$\neg$ Let $k$ be a field, and consider row-equivalence (Exercise $2.8)$ on the set of $m\times$
+$n$ matrices $\mathcal{M}_{m,\allowbreak n}(k).$ Prove that each equivalence class contains exactly one matrix
+in reduced row echelon form (Exercise $2.6).$ (Hint: To prove uniqueness, argue by
+contradiction. Let $M,\allowbreak N$ be different row-equivalent reduced row echelon matrices;
+assume that they have the minimum number of columns with this property. If the
+leftmost column at which $M$ and $N$ differ is the $k$-th column, use the minimality
+to prove that $M,\allowbreak N$ may be assumed to be of the form
+\[
+\bookbox{154.402}{38.770}{13.060}{%
+  \bookrun{cmex10}{9.9626}{0.700}{30.099}{\char32{}}%
+  \bookrun{cmex10}{9.9626}{53.022}{30.100}{\char33{}}%
+  \bookrun{cmex10}{9.9626}{92.982}{24.100}{\char16{}}%
+  \bookrun{cmex10}{9.9626}{143.322}{24.100}{\char17{}}%
+  \bookrun{cmmi10}{9.9626}{13.600}{20.139}{I}%
+  \bookrun{cmsy10}{9.9626}{43.062}{20.140}{\char3{}}%
+  \bookrun{cmmi7}{6.9739}{17.982}{18.640}{k}%
+  \bookrun{cmsy7}{6.9739}{22.422}{18.640}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{28.663}{18.640}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{72.522}{13.060}{or}%
+  \bookrun{cmmi10}{9.9626}{150.942}{13.061}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{103.962}{12.640}{I}%
+  \bookrun{cmsy10}{9.9626}{133.362}{12.640}{\char3{}}%
+  \bookrun{cmmi7}{6.9739}{108.342}{11.140}{k}%
+  \bookrun{cmsy7}{6.9739}{112.782}{11.140}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{119.023}{11.140}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{20.862}{5.080}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{43.062}{5.080}{\char3{}}%
+  \bookpath{draw=none,fill=black!87.20}{(37.842,30.460) rectangle (38.262,15.760);}%
+  \bookpath{draw=none,fill=black!87.20}{(128.202,22.900) rectangle (128.622,8.200);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.622,15.760) rectangle (53.022,15.340);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.842,15.400) rectangle (38.262,0.700);}%
+}
+\]
+
+Use Exercise $2.7$ to obtain a contradiction.)
+The unique matrix in reduced row echelon form that is row-equivalent to a
+given matrix $M$ is called the \textit{reduced} \textit{echelon} \textit{form} of $M.[2.11]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.10; book page(s) 326.
+\begin{exercise}[2.10]
+$\triangleright$ The \textit{row} \textit{space} of a matrix $M$ is the span of its rows; the \textit{column} \textit{space}
+of $M$ is the span of its column. Prove that row-equivalent matrices have the same
+row space and isomorphic column spaces. $[2.12,\allowbreak \mathsection 3.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.11; book page(s) 326.
+\begin{exercise}[2.11]
+Let $k$ be a field and $M\in \mathcal{M}_{m,\allowbreak n}(k).$ Prove that the dimension of the space
+spanned by the rows of $M$ equals the number of nonzero rows in the reduced echelon
+form of $M$ (cf. Exercise $2.9).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.12; book page(s) 326.
+\begin{exercise}[2.12]
+$\neg$ Let $k$ be a field, and consider row-equivalence on $\mathcal{M}_{m,\allowbreak n}(k)$ (Exercise $2.8).$
+By Exercise $2.10,\allowbreak $ row-equivalent matrices have the same row space. Prove that,
+conversely, there is exactly one row-equivalence class in $\mathcal{M}_{m,\allowbreak n}(k)$ for each subspace
+of $k^{n}$ of dimension $\leq m.[2.13,\allowbreak 2.14]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.13; book page(s) 326.
+\begin{exercise}[2.13]
+$\neg$ The set of subspaces of given dimension in a fixed vector space is called
+a \textit{Grassmannian.} In Exercise $2.12$ you have constructed a bijection between the
+Grassmannian of $r$-dimensional subspaces of $k^{n}$ and the set of reduced row echelon
+matrices with $n$ columns and $r$ nonzero rows.
+For $r=1,\allowbreak $ the Grassmannian is called the \textit{projective} \textit{space.} For a vector space $V,\allowbreak $
+the corresponding projective space $\mathbb{P}V$ is the set of `lines' (1-dimensional subspaces)
+\[
+\bookbox{360.042}{38.478}{27.979}{%
+  \bookrun{cmmi7}{6.9739}{176.920}{32.199}{n}%
+  \bookrun{cmsy7}{6.9739}{181.841}{32.199}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{188.081}{32.199}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{71.140}{31.539}{n}%
+  \bookrun{cmr10}{9.9626}{0.700}{27.938}{in}%
+  \bookrun{cmmi10}{9.9626}{11.860}{27.938}{V}%
+  \bookrun{cmr10}{9.9626}{19.900}{27.938}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{26.920}{27.938}{F}%
+  \bookrun{cmr10}{9.9626}{32.559}{27.938}{or}%
+  \bookrun{cmmi10}{9.9626}{44.380}{27.938}{V}%
+  \bookrun{cmr10}{9.9626}{55.180}{27.938}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{65.680}{27.938}{k}%
+  \bookrun{cmr10}{9.9626}{76.600}{27.939}{\char44{}}%
+  \bookrun{msbm10}{9.9626}{82.361}{27.939}{P}%
+  \bookrun{cmmi10}{9.9626}{88.421}{27.939}{V}%
+  \bookrun{cmr10}{9.9626}{99.341}{27.939}{ma}%
+  \bookrun{cmr10}{9.9626}{112.325}{27.939}{y}%
+  \bookrun{cmr10}{9.9626}{120.545}{27.939}{be}%
+  \bookrun{cmr10}{9.9626}{133.685}{27.939}{denoted}%
+  \bookrun{msbm10}{9.9626}{170.861}{27.939}{P}%
+  \bookrun{cmr10}{9.9626}{192.520}{27.939}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{198.281}{27.939}{and}%
+  \bookrun{cmr10}{9.9626}{217.241}{27.939}{the}%
+  \bookrun{cmr10}{9.9626}{233.922}{27.939}{\char12{}eld}%
+  \bookrun{cmmi10}{9.9626}{255.100}{27.939}{k}%
+  \bookrun{cmr10}{9.9626}{263.501}{27.939}{ma}%
+  \bookrun{cmr10}{9.9626}{276.466}{27.939}{y}%
+  \bookrun{cmr10}{9.9626}{284.626}{27.939}{be}%
+  \bookrun{cmr10}{9.9626}{297.766}{27.939}{omitted}%
+  \bookrun{cmr10}{9.9626}{334.419}{27.939}{if}%
+  \bookrun{cmr10}{9.9626}{343.118}{27.939}{it}%
+  \bookrun{cmr10}{9.9626}{352.657}{27.939}{is}%
+  \bookrun{cmmi7}{6.9739}{176.920}{24.939}{k}%
+  \bookrun{cmmi7}{6.9739}{159.160}{19.419}{n}%
+  \bookrun{cmsy7}{6.9739}{164.081}{19.419}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{170.322}{19.419}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{302.440}{18.759}{n}%
+  \bookrun{cmsy7}{6.9739}{307.361}{18.759}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{313.602}{18.759}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{334.780}{18.759}{n}%
+  \bookrun{cmsy7}{6.9739}{339.701}{18.759}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{345.941}{18.759}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{15.159}{clear}%
+  \bookrun{cmr10}{9.9626}{24.573}{15.159}{from}%
+  \bookrun{cmr10}{9.9626}{48.222}{15.159}{the}%
+  \bookrun{cmr10}{9.9626}{65.518}{15.159}{con}%
+  \bookrun{cmr10}{9.9626}{80.155}{15.159}{text\char46{}}%
+  \bookrun{cmr10}{9.9626}{104.993}{15.159}{Sho}%
+  \bookrun{cmr10}{9.9626}{120.744}{15.159}{w}%
+  \bookrun{cmr10}{9.9626}{131.424}{15.159}{that}%
+  \bookrun{msbm10}{9.9626}{153.102}{15.159}{P}%
+  \bookrun{cmr10}{9.9626}{178.180}{15.159}{ma}%
+  \bookrun{cmr10}{9.9626}{191.141}{15.159}{y}%
+  \bookrun{cmr10}{9.9626}{199.901}{15.159}{be}%
+  \bookrun{cmr10}{9.9626}{213.521}{15.159}{written}%
+  \bookrun{cmr10}{9.9626}{248.445}{15.159}{as}%
+  \bookrun{cmr10}{9.9626}{260.805}{15.159}{a}%
+  \bookrun{cmr10}{9.9626}{269.145}{15.159}{union}%
+  \bookrun{cmmi10}{9.9626}{296.981}{15.159}{k}%
+  \bookrun{cmsy10}{9.9626}{320.380}{15.159}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{329.321}{15.159}{k}%
+  \bookrun{cmsy10}{9.9626}{352.660}{15.159}{\char91{}}%
+  \bookrun{cmmi7}{6.9739}{159.161}{12.159}{k}%
+  \bookrun{cmr7}{6.9739}{28.840}{6.579}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{49.840}{6.579}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{0.702}{2.978}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.142}{2.978}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.582}{2.978}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{14.502}{2.978}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{23.381}{2.978}{k}%
+  \bookrun{cmsy10}{9.9626}{35.560}{2.979}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{44.380}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{54.400}{2.979}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{60.461}{2.979}{and}%
+  \bookrun{cmr10}{9.9626}{79.854}{2.979}{describe}%
+  \bookrun{cmr10}{9.9626}{118.394}{2.979}{eac}%
+  \bookrun{cmr10}{9.9626}{131.947}{2.979}{h}%
+  \bookrun{cmr10}{9.9626}{140.827}{2.979}{of}%
+  \bookrun{cmr10}{9.9626}{152.172}{2.979}{these}%
+  \bookrun{cmr10}{9.9626}{177.672}{2.979}{subsets}%
+  \bookrun{cmr10}{9.9626}{212.184}{2.979}{\char96{}geometrically\char39{}\char46{}}%
+}
+\]
+Thus, $\mathbb{P}^{n-1}$ is the union of $n$ `cells'\bookbox{12.620}{12.723}{3.019}{%
+  \bookrun{cmr7}{6.9739}{0.700}{6.639}{\char49{}\char53{}}%
+  \bookrun{cmr10}{9.9626}{9.160}{2.979}{\char44{}}%
+} the largest one having dimension $n-1$
+(accounting for the choice of notation). Similarly, all Grassmannians may be written
+as unions of cells. These are called \textit{Schubert} \textit{cells.}
+Prove that the Grassmannian of $(n-$ 1)-dimensional subspaces of $k^{n}$ admits a
+cell decomposition entirely analogous to that of $\mathbb{P}^{n-1}_{k}.$ (This phenomenon will be
+explained in Exercise VIII.5.17.) [VII.2.20, VIII.4.7, VIII.5.17]
+
+% Source footnote 15.
+\[
+\bookbox{322.294}{10.658}{0.000}{%
+  \bookrun{cmr6}{5.9776}{0.700}{5.336}{\char49{}\char53{}}%
+  \bookrun{cmmi6}{5.9776}{275.140}{5.336}{\char96{}}%
+  \bookrun{cmr8}{7.9701}{8.560}{2.516}{Here\char44{}}%
+  \bookrun{cmr8}{7.9701}{30.817}{2.516}{a}%
+  \bookrun{cmr8}{7.9701}{37.897}{2.516}{\char96{}cell\char39{}}%
+  \bookrun{cmr8}{7.9701}{57.630}{2.516}{is}%
+  \bookrun{cmr8}{7.9701}{66.161}{2.516}{simply}%
+  \bookrun{cmr8}{7.9701}{93.214}{2.516}{a}%
+  \bookrun{cmr8}{7.9701}{100.295}{2.516}{subset}%
+  \bookrun{cmr8}{7.9701}{126.278}{2.516}{endow}%
+  \bookrun{cmr8}{7.9701}{149.388}{2.516}{ed}%
+  \bookrun{cmr8}{7.9701}{160.669}{2.516}{with}%
+  \bookrun{cmr8}{7.9701}{180.000}{2.516}{a}%
+  \bookrun{cmr8}{7.9701}{187.020}{2.516}{natural}%
+  \bookrun{cmr8}{7.9701}{216.725}{2.516}{bijection}%
+  \bookrun{cmr8}{7.9701}{251.265}{2.516}{with}%
+  \bookrun{cmmi8}{7.9701}{270.534}{2.516}{k}%
+  \bookrun{cmr8}{7.9701}{281.560}{2.516}{for}%
+  \bookrun{cmr8}{7.9701}{294.535}{2.516}{some}%
+  \bookrun{cmmi8}{7.9701}{315.762}{2.516}{\char96{}}%
+  \bookrun{cmr8}{7.9701}{319.243}{2.516}{\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.14; book page(s) 326.
+\begin{exercise}[2.14]
+$\triangleright$ Show that the Grassmannian Gr\bookbox{28.424}{12.176}{3.743}{%
+  \bookrun{cmr10}{9.9626}{5.560}{3.783}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{14.440}{3.783}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{18.880}{3.783}{\char52{}\char41{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+} of 2-dimensional subspaces of $k^{4}$ is
+the union of $6$ Schubert cells: $k^{4}\cup k^{3}\cup k^{2}\cup k^{2}\cup k^{1}\cup k^{0}.$ (Use Exercise $2.12;$ list
+all the possible reduced echelon forms.) [VIII.4.8]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.15; book page(s) 326.
+\begin{exercise}[2.15]
+$\triangleright$ Prove that a square matrix with entries in a field is invertible if and only
+if it is equivalent to the identity, if and only if it is row-equivalent to the identity,
+if and only if its reduced echelon form is the identity. $[\mathsection 2.3,\allowbreak 3.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.16; book page(s) 326.
+\begin{exercise}[2.16]
+Prove Proposition $2.10.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.17; book page(s) 326.
+\begin{exercise}[2.17]
+Prove Proposition $2.11.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.18; book page(s) 326.
+\begin{exercise}[2.18]
+\[
+\bookbox{219.282}{42.724}{32.999}{%
+  \bookrun{cmr7}{6.9739}{61.178}{36.639}{\char51{}}%
+  \bookrun{cmr7}{6.9739}{87.758}{36.639}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{33.039}{Suppose}%
+  \bookrun{cmmi10}{9.9626}{39.760}{33.039}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{48.941}{33.039}{\char58{}}%
+  \bookrun{msbm10}{9.9626}{54.521}{33.039}{Z}%
+  \bookrun{cmsy10}{9.9626}{68.378}{33.039}{\char33{}}%
+  \bookrun{msbm10}{9.9626}{81.098}{33.039}{Z}%
+  \bookrun{cmr10}{9.9626}{95.558}{33.039}{is}%
+  \bookrun{cmr10}{9.9626}{105.582}{33.039}{represen}%
+  \bookrun{cmr10}{9.9626}{141.353}{33.039}{ted}%
+  \bookrun{cmr10}{9.9626}{158.472}{33.039}{b}%
+  \bookrun{cmr10}{9.9626}{163.692}{33.039}{y}%
+  \bookrun{cmr10}{9.9626}{172.332}{33.039}{the}%
+  \bookrun{cmr10}{9.9626}{189.506}{33.039}{matrix}%
+  \bookrun{cmex10}{9.9626}{115.358}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{180.278}{23.078}{\char19{}}%
+  \bookrun{cmsy10}{9.9626}{125.198}{15.159}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{132.938}{15.159}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{150.398}{15.159}{\char49{}\char50{}}%
+  \bookrun{cmr10}{9.9626}{170.318}{15.159}{\char49{}\char56{}}%
+  \bookrun{cmsy10}{9.9626}{122.738}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{130.478}{2.979}{\char49{}\char53{}}%
+  \bookrun{cmr10}{9.9626}{150.398}{2.979}{\char51{}\char54{}}%
+  \bookrun{cmr10}{9.9626}{170.318}{2.979}{\char53{}\char52{}}%
+}
+\]
+
+with respect to the standard bases. Find bases of $\mathbb{Z}^{3},\allowbreak \mathbb{Z}^{2}$ with respect to which $\alpha$
+is given by a matrix of the form obtained in Proposition $2.11.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 2.19; book page(s) 327.
+\begin{exercise}[2.19]
+$\triangleright$ Prove Corollary IV.6.5 again as a corollary of Proposition $2.11.$ In fact,
+prove the more general fact that every \textit{finitely} \textit{generated} abelian group is a direct
+sum of cyclic groups. $[\mathsection$II.6.3, $\mathsection$IV.6.1, $\mathsection$IV.6.3, $\mathsection 2.4,\allowbreak \mathsection 4.1,\allowbreak \mathsection 4.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

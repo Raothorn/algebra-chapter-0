@@ -1,0 +1,521 @@
+% !TeX root = ../../main.tex
+
+\subsection{Cones and homotopies}
+
+% Source: Aluffi, Chapter IX, Exercise 4.1; book page(s) 614.
+\begin{exercise}[4.1]
+$\triangleright$ Verify that the cone of a morphism of complexes is a complex. $[\mathsection 4.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.2; book page(s) 614.
+\begin{exercise}[4.2]
+Let $L^{\bullet }=\cdot \cdot \cdot \rightarrow 0\rightarrow L\rightarrow 0\rightarrow \cdot \cdot \cdot$ and $M^{\bullet }=\cdot \cdot \cdot \rightarrow 0\rightarrow M\rightarrow 0\rightarrow \cdot \cdot \cdot$ be two
+complexes concentrated in degree $0.$ Giving a morphism $\alpha ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet }$ is then the
+same as giving a morphism $\alpha :L\rightarrow M.$ Describe the mapping cone in this case
+and its cohomology.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.3; book page(s) 614.
+\begin{exercise}[4.3]
+Let $\alpha ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet }$ be a morphism of bounded complexes. Note that the mapping cone $MC(\alpha )^{\bullet }$ of $\alpha$ is also bounded; thus, the three complexes $L^{\bullet },\allowbreak M^{\bullet },\allowbreak MC(\alpha )^{\bullet }$
+have a well-defined universal Euler characteristic (see Exercise $3.15).$ Prove that
+\[
+\bookbox{135.560}{12.858}{2.939}{%
+  \bookrun{cmsy7}{6.9739}{43.660}{6.579}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{86.140}{6.579}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{123.700}{6.579}{\char15{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char31{}}%
+  \bookrun{cmr10}{9.9626}{6.940}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{10.840}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{21.580}{2.979}{C}%
+  \bookrun{cmr10}{9.9626}{29.440}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{33.340}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{39.760}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{48.100}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{54.760}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{65.261}{2.979}{\char31{}}%
+  \bookrun{cmr10}{9.9626}{71.500}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{75.401}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{90.700}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{96.820}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{106.780}{2.979}{\char31{}}%
+  \bookrun{cmr10}{9.9626}{113.019}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{116.920}{2.979}{L}%
+  \bookrun{cmr10}{9.9626}{128.200}{2.979}{\char41{}\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.4; book page(s) 614.
+\begin{exercise}[4.4]
+$\triangleright$ Prove that the homotopy relation between morphisms of complexes and
+the relation of homotopy equivalence between complexes are equivalence relations.
+\[
+\bookbox{39.560}{11.649}{2.979}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char52{}\char46{}\char51{}\char44{}}%
+  \bookrun{cmsy10}{9.9626}{26.679}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{31.120}{2.979}{\char54{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.5; book page(s) 614.
+\begin{exercise}[4.5]
+$\triangleright$ Let $\alpha ^{\bullet }_{k},\allowbreak \beta ^{\bullet }_{k}:L^{\bullet }_{k}\rightarrow M^{\bullet }_{k},\allowbreak k=0,\allowbreak 1,\allowbreak $ be morphisms of cochain complexes.
+Assume that $\alpha _{0}\sim \beta _{0},\allowbreak \alpha _{1}\sim \beta _{1}.$ Prove that $\alpha _{0}\oplus \alpha _{1}\sim \beta _{0}\oplus \beta _{1}$ as morphisms
+$L^{\bullet }_{0}\oplus L^{\bullet }_{1}\rightarrow M^{\bullet }_{0}\oplus M^{\bullet }_{1}.[\mathsection 4.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.6; book page(s) 614.
+\begin{exercise}[4.6]
+$\triangleright$ Let $\alpha ^{\bullet },\allowbreak \alpha ^{\bullet }_{0},\allowbreak \alpha ^{\bullet }_{1}:L^{\bullet }\rightarrow M^{\bullet }$ and $\beta ^{\bullet },\allowbreak \beta ^{\bullet }_{0},\allowbreak \beta ^{\bullet }_{1}:M^{\bullet }\rightarrow N^{\bullet }$ be morphisms of
+cochain complexes.
+(i) Assume that $\alpha ^{\bullet }\sim 0$ or $\beta ^{\bullet }\sim 0.$ Prove that $\beta ^{\bullet }_{\circ }\alpha ^{\bullet }\sim 0.$
+(ii) Assume that $\alpha ^{\bullet }_{0}\sim \alpha ^{\bullet }_{1}$ and $\beta ^{\bullet }_{0}\sim \beta ^{\bullet }_{1}.$ Prove that \bookbox{75.199}{14.689}{4.709}{%
+  \bookrun{cmsy7}{6.9739}{6.880}{8.409}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{25.000}{8.409}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{49.060}{8.409}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{67.180}{8.409}{\char15{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{4.749}{\char12{}}%
+  \bookrun{cmsy6}{5.9776}{13.120}{4.749}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{18.580}{4.749}{\char11{}}%
+  \bookrun{cmsy10}{9.9626}{32.380}{4.749}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{42.879}{4.749}{\char12{}}%
+  \bookrun{cmsy6}{5.9776}{55.300}{4.749}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{60.760}{4.749}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{71.740}{4.749}{\char46{}}%
+  \bookrun{cmr7}{6.9739}{6.340}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{24.940}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{48.520}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{67.120}{2.289}{\char49{}}%
+}
+(Hint: Use (i), while thinking about ideals.)
+\[
+\bookbox{93.799}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char52{}\char46{}\char51{}\char44{}}%
+  \bookrun{cmsy10}{9.9626}{26.679}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{31.120}{2.979}{\char53{}\char46{}\char50{}\char44{}}%
+  \bookrun{cmsy10}{9.9626}{49.960}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{54.400}{2.979}{\char53{}\char46{}\char52{}\char44{}}%
+  \bookrun{cmsy10}{9.9626}{73.180}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{77.620}{2.979}{\char53{}\char46{}\char53{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.7; book page(s) 615.
+\begin{exercise}[4.7]
+Prove that the equivalence class of morphisms of complexes $L^{\bullet }\rightarrow M^{\bullet }$ homotopic to a given morphism is parametrized by the set of collections of morphisms
+$h^{i}:L^{i}\rightarrow M^{i-1},\allowbreak $ modulo the morphisms of complexes $L[1]^{\bullet }\rightarrow M^{\bullet }.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.8; book page(s) 615.
+\begin{exercise}[4.8]
+$\triangleright$ Let $\alpha ^{\bullet }$ be a morphism of complexes, homotopic to the identity. Prove
+directly (without appealing to Corollary $4.2)$ that the mapping cone of $\alpha ^{\bullet }$ is exact.
+\[
+\bookbox{24.079}{11.649}{3.019}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char52{}\char46{}\char51{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.9; book page(s) 615.
+\begin{exercise}[4.9]
+$\neg$ Let $\alpha ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet }$ be a morphism of cochain complexes. The \textit{mapping}
+\textit{cylinder} $MCyl(\alpha )^{\bullet }$ is the cochain complex with objects $L^{i}\oplus L^{i+1}\oplus M^{i}$ in degree $i$
+and differential \bookbox{42.985}{15.348}{5.489}{%
+  \bookrun{cmsy7}{6.9739}{5.859}{9.069}{\char15{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{5.469}{d}%
+  \bookrun{cmsy5}{4.9813}{38.619}{4.269}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{5.859}{2.289}{M}%
+  \bookrun{cmmi7}{6.9739}{14.200}{2.289}{C}%
+  \bookrun{cmmi7}{6.9739}{20.380}{2.289}{yl}%
+  \bookrun{cmr7}{6.9739}{27.221}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{30.341}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{35.502}{2.289}{\char41{}}%
+} defined by
+\[
+\bookbox{281.959}{15.582}{5.223}{%
+  \bookrun{cmmi7}{6.9739}{160.599}{9.483}{i}%
+  \bookrun{cmr7}{6.9739}{163.420}{9.483}{\char43{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{5.859}{9.303}{i}%
+  \bookrun{cmsy7}{6.9739}{59.979}{9.303}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{102.159}{9.303}{i}%
+  \bookrun{cmsy7}{6.9739}{140.499}{9.303}{\char48{}}%
+  \bookrun{cmsy7}{6.9739}{182.079}{9.303}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{199.659}{9.303}{i}%
+  \bookrun{cmr7}{6.9739}{202.480}{9.303}{\char43{}\char49{}}%
+  \bookrun{cmsy7}{6.9739}{221.019}{9.303}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{245.019}{9.303}{i}%
+  \bookrun{cmmi10}{9.9626}{0.700}{5.223}{d}%
+  \bookrun{cmr10}{9.9626}{43.359}{5.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{47.260}{5.223}{\char96{}\char59{}}%
+  \bookrun{cmmi10}{9.9626}{55.841}{5.223}{\char96{}}%
+  \bookrun{cmmi10}{9.9626}{62.739}{5.223}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{67.180}{5.223}{m}%
+  \bookrun{cmr10}{9.9626}{75.940}{5.223}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{82.540}{5.223}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{93.100}{5.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{97.000}{5.223}{d}%
+  \bookrun{cmr10}{9.9626}{112.239}{5.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{116.140}{5.223}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{120.280}{5.223}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{126.400}{5.223}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{136.360}{5.223}{\char96{}}%
+  \bookrun{cmmi10}{9.9626}{143.259}{5.223}{\char59{}}%
+  \bookrun{cmsy10}{9.9626}{147.700}{5.223}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{155.440}{5.223}{d}%
+  \bookrun{cmr10}{9.9626}{174.039}{5.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{177.940}{5.223}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{184.899}{5.223}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{188.800}{5.223}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{193.240}{5.223}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{212.979}{5.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{216.880}{5.223}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{223.839}{5.223}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{229.900}{5.223}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{239.859}{5.223}{d}%
+  \bookrun{cmr10}{9.9626}{258.039}{5.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{261.940}{5.223}{m}%
+  \bookrun{cmr10}{9.9626}{270.700}{5.223}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{278.500}{5.223}{\char58{}}%
+  \bookrun{cmsy5}{4.9813}{107.619}{4.743}{\char15{}}%
+  \bookrun{cmsy5}{4.9813}{253.359}{4.743}{\char15{}}%
+  \bookrun{cmsy5}{4.9813}{38.619}{4.503}{\char15{}}%
+  \bookrun{cmsy5}{4.9813}{166.059}{4.263}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{102.159}{2.763}{L}%
+  \bookrun{cmmi7}{6.9739}{245.019}{2.763}{M}%
+  \bookrun{cmmi7}{6.9739}{5.859}{2.523}{M}%
+  \bookrun{cmmi7}{6.9739}{14.200}{2.523}{C}%
+  \bookrun{cmmi7}{6.9739}{20.380}{2.523}{yl}%
+  \bookrun{cmr7}{6.9739}{27.221}{2.523}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{30.341}{2.523}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{35.502}{2.523}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{160.599}{2.283}{L}%
+}
+\]
+Verify that \bookbox{112.099}{16.060}{5.710}{%
+  \bookrun{cmmi7}{6.9739}{5.859}{9.970}{i}%
+  \bookrun{cmr7}{6.9739}{8.679}{9.970}{\char43{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{55.659}{9.310}{i}%
+  \bookrun{cmmi10}{9.9626}{0.700}{5.709}{d}%
+  \bookrun{cmsy6}{5.9776}{44.979}{5.710}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{50.499}{5.710}{d}%
+  \bookrun{cmr10}{9.9626}{95.919}{5.710}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{106.418}{5.710}{\char48{}}%
+  \bookrun{cmsy5}{4.9813}{88.419}{4.510}{\char15{}}%
+  \bookrun{cmsy5}{4.9813}{38.619}{4.330}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{55.659}{2.470}{M}%
+  \bookrun{cmmi7}{6.9739}{63.999}{2.470}{C}%
+  \bookrun{cmmi7}{6.9739}{70.180}{2.470}{yl}%
+  \bookrun{cmr7}{6.9739}{77.020}{2.470}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{80.140}{2.470}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{85.301}{2.470}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{5.859}{2.289}{M}%
+  \bookrun{cmmi7}{6.9739}{14.199}{2.289}{C}%
+  \bookrun{cmmi7}{6.9739}{20.380}{2.289}{yl}%
+  \bookrun{cmr7}{6.9739}{27.220}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{30.340}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{35.501}{2.289}{\char41{}}%
+} and hence that $MCyl(\alpha )^{\bullet }$ is indeed a cochain
+complex. $[4.10,\allowbreak 4.11,\allowbreak 4.12,\allowbreak 4.13]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.10; book page(s) 615.
+\begin{exercise}[4.10]
+Topologically speaking, the mapping cylinder of a continuous map $f:X\rightarrow Y$
+is obtained by considering $X\times [0,\allowbreak 1]$ and gluing $X\times 1$ to $Y$ by means of $f;$ studying
+(co)chains of this object leads to the algebraic mapping cylinder of Exercise $4.9.$
+As we learn in topology, two continuous maps $X\rightarrow Y$ are homotopic if they
+may be realized as the restrictions to $X\times 0,\allowbreak X\times 1$ of a continuous map from the
+cylinder $X\times [0,\allowbreak 1]$ to $Y.$ Note that this cylinder is the mapping cylinder of $\mathrm{id}_{X}.$
+Prove that two cochain maps $\alpha ^{\bullet },\allowbreak \beta ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet }$ are homotopic in the sense
+of Definition $4.8$ if and only if they extend to a cochain morphism $(-\alpha ^{\bullet },\allowbreak h^{\bullet },\allowbreak \beta ^{\bullet }):$
+$MCyl$(id\bookbox{49.040}{13.662}{3.783}{%
+  \bookrun{cmsy7}{6.9739}{40.960}{7.383}{\char15{}}%
+  \bookrun{cmsy5}{4.9813}{6.160}{4.263}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.840}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{17.500}{3.783}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{30.220}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{45.580}{3.783}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{L}%
+}
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.11; book page(s) 615.
+\begin{exercise}[4.11]
+$\neg$ In topology, the mapping cone may be obtained by contracting $X\times 0$ to a
+point in the mapping cylinder (cf. Exercise $4.9$ and the description of the mapping
+cone given in $\mathsection 4.1).$
+In the algebraic version, this contraction amounts to mod-ing out the first
+component of $MCyl(\alpha )^{\bullet }.$ For a cochain morphism $\alpha ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet },\allowbreak $ prove that there
+is an exact sequence of cochain complexes
+\[
+\bookbox{297.318}{31.157}{21.258}{%
+  \bookrun{cmsy7}{6.9739}{108.158}{24.878}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{183.998}{24.878}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{251.318}{24.878}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{98.319}{23.737}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{98.319}{23.737}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{139.718}{23.738}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{139.718}{23.738}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{215.438}{23.738}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{215.438}{23.738}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{282.818}{23.738}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{282.818}{23.738}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{66.399}{21.218}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{101.378}{21.218}{L}%
+  \bookrun{cmmi10}{9.9626}{142.778}{21.218}{M}%
+  \bookrun{cmmi10}{9.9626}{153.518}{21.218}{C}%
+  \bookrun{cmmi10}{9.9626}{161.379}{21.218}{y}%
+  \bookrun{cmmi10}{9.9626}{166.599}{21.218}{l}%
+  \bookrun{cmr10}{9.9626}{169.779}{21.218}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{173.679}{21.218}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{180.099}{21.218}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{218.498}{21.218}{M}%
+  \bookrun{cmmi10}{9.9626}{229.238}{21.218}{C}%
+  \bookrun{cmr10}{9.9626}{237.099}{21.218}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{240.999}{21.218}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{247.419}{21.218}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{285.878}{21.218}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{293.858}{21.218}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char52{}\char46{}\char49{}\char52{}\char93{}}%
+  \bookpath{draw=none,fill=black!87.20}{(74.438,23.978) rectangle (98.378,23.558);}%
+  \bookpath{draw=none,fill=black!87.20}{(115.778,23.978) rectangle (139.718,23.558);}%
+  \bookpath{draw=none,fill=black!87.20}{(191.558,23.558) -- (215.498,23.558)  -- (215.498,23.978)  -- (191.558,23.978);}%
+  \bookpath{draw=none,fill=black!87.20}{(258.878,23.978) rectangle (282.818,23.558);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.12; book page(s) 615.
+\begin{exercise}[4.12]
+$\neg$ With notation as in Exercise $4.9$ (in particular, for a cochain morphism
+$\alpha ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet }),\allowbreak $ prove that there is an exact sequence of cochain complexes
+\[
+\bookbox{247.640}{13.722}{3.763}{%
+  \bookrun{cmsy7}{6.9739}{46.420}{7.443}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{122.260}{7.443}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{201.580}{7.443}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.620}{6.303}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{6.303}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{77.980}{6.303}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{77.980}{6.303}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{153.700}{6.303}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{153.700}{6.303}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{233.080}{6.303}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{233.080}{6.303}{\char47{}}%
+  \bookrun{cmsy5}{4.9813}{193.000}{4.323}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.680}{3.783}{M}%
+  \bookrun{cmmi10}{9.9626}{81.040}{3.783}{M}%
+  \bookrun{cmmi10}{9.9626}{91.780}{3.783}{C}%
+  \bookrun{cmmi10}{9.9626}{99.640}{3.783}{y}%
+  \bookrun{cmmi10}{9.9626}{104.861}{3.783}{l}%
+  \bookrun{cmr10}{9.9626}{108.041}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{111.941}{3.783}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{118.361}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{156.760}{3.783}{M}%
+  \bookrun{cmmi10}{9.9626}{167.500}{3.783}{C}%
+  \bookrun{cmr10}{9.9626}{175.360}{3.783}{\char40{}id}%
+  \bookrun{cmr10}{9.9626}{197.680}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{236.140}{3.783}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{244.180}{3.783}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{187.540}{2.283}{L}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,6.483) rectangle (32.680,6.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.040,6.483) rectangle (77.980,6.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(129.820,6.063) -- (153.760,6.063)  -- (153.760,6.483)  -- (129.820,6.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(209.140,6.483) rectangle (233.080,6.063);}%
+}
+\]
+Deduce that there is a quasi-isomorphism $M^{\bullet }\rightarrow MCyl(\alpha )^{\bullet }.[4.13,\allowbreak 4.14]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.13; book page(s) 615, 616.
+\begin{exercise}[4.13]
+$\neg$ Still with notation as in Exercise $4.9,\allowbreak $ define maps $\rho ^{\bullet }:M^{\bullet }\rightarrow MCyl(\alpha )^{\bullet }$
+and $\sigma ^{\bullet }:MCyl(\alpha )^{\bullet }\rightarrow M^{\bullet }$ by
+\[
+\bookbox{105.859}{30.129}{3.019}{%
+  \bookrun{cmmi7}{6.9739}{26.738}{24.039}{i}%
+  \bookrun{cmmi10}{9.9626}{21.578}{19.899}{\char26{}}%
+  \bookrun{cmr10}{9.9626}{30.038}{19.899}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{33.938}{19.899}{m}%
+  \bookrun{cmr10}{9.9626}{42.698}{19.899}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{49.311}{19.899}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{59.798}{19.899}{\char40{}\char48{}}%
+  \bookrun{cmmi10}{9.9626}{68.679}{19.899}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{73.119}{19.899}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{78.099}{19.899}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{82.540}{19.899}{m}%
+  \bookrun{cmr10}{9.9626}{91.300}{19.899}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{95.200}{19.899}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{6.758}{7.059}{i}%
+  \bookrun{cmsy7}{6.9739}{26.678}{7.059}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{87.158}{7.059}{i}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{10.058}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{13.958}{2.979}{\char96{}\char59{}}%
+  \bookrun{cmmi10}{9.9626}{22.539}{2.979}{\char96{}}%
+  \bookrun{cmmi10}{9.9626}{29.498}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{33.938}{2.979}{m}%
+  \bookrun{cmr10}{9.9626}{42.698}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{49.299}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{59.798}{2.979}{m}%
+  \bookrun{cmsy10}{9.9626}{70.778}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{80.737}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{90.458}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{94.358}{2.979}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{98.499}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{102.399}{2.979}{\char58{}}%
+}
+\]
+Prove that $\rho ^{\bullet },\allowbreak \sigma ^{\bullet }$ are both cochain morphisms. Note that $\sigma ^{\bullet }\rho ^{\bullet }=\mathrm{id}^{\bullet }_{M},\allowbreak $ and prove
+that $\rho ^{\bullet }\sigma ^{\bullet }$ is homotopic to \bookbox{49.943}{12.473}{4.109}{%
+  \bookrun{cmsy5}{4.9813}{41.743}{4.269}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.089}{id}%
+  \bookrun{cmr10}{9.9626}{46.483}{4.089}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{8.983}{2.289}{M}%
+  \bookrun{cmmi7}{6.9739}{17.324}{2.289}{C}%
+  \bookrun{cmmi7}{6.9739}{23.504}{2.289}{yl}%
+  \bookrun{cmr7}{6.9739}{30.345}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{33.465}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{38.626}{2.289}{\char41{}}%
+} (Hint: $(\ell ,\allowbreak \ell ^{\prime },\allowbreak m)\mapstochar \rightarrow (0,\allowbreak \ell ,\allowbreak 0).)$
+
+Conclude that $M^{\bullet }$ and $MCyl(\alpha )^{\bullet }$ are homotopy equivalent. This strengthens
+the conclusion of Exercise $4.12.[4.14]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.14; book page(s) 616.
+\begin{exercise}[4.14]
+Combine Exercises $4.11,\allowbreak 4.12,\allowbreak $ and $4.13$ to conclude that, up to homotopy
+equivalence, a cochain morphism $\alpha ^{\bullet }:L^{\bullet }\rightarrow M^{\bullet }$ may be replaced with a monomor-
+\[
+\bookbox{360.078}{25.578}{3.439}{%
+  \bookrun{cmsy7}{6.9739}{37.599}{19.299}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{101.319}{19.299}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{268.359}{19.299}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{283.299}{19.299}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{15.639}{phism}%
+  \bookrun{cmmi10}{9.9626}{30.820}{15.639}{L}%
+  \bookrun{cmsy10}{9.9626}{46.119}{15.639}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{60.100}{15.639}{M}%
+  \bookrun{cmmi10}{9.9626}{70.839}{15.639}{C}%
+  \bookrun{cmmi10}{9.9626}{78.700}{15.639}{y}%
+  \bookrun{cmmi10}{9.9626}{83.920}{15.639}{l}%
+  \bookrun{cmr10}{9.9626}{87.100}{15.639}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{91.001}{15.639}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{97.420}{15.639}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{109.899}{15.639}{that}%
+  \bookrun{cmr10}{9.9626}{132.195}{15.639}{induces}%
+  \bookrun{cmr10}{9.9626}{168.369}{15.639}{the}%
+  \bookrun{cmr10}{9.9626}{186.224}{15.639}{same}%
+  \bookrun{cmr10}{9.9626}{211.985}{15.639}{morphism}%
+  \bookrun{cmmi10}{9.9626}{259.300}{15.639}{H}%
+  \bookrun{cmr10}{9.9626}{272.979}{15.639}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{276.879}{15.639}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{287.859}{15.639}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{295.779}{15.639}{in}%
+  \bookrun{cmr10}{9.9626}{308.139}{15.639}{cohomology}%
+  \bookrun{cmsy7}{6.9739}{122.319}{7.059}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{141.579}{7.059}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{176.499}{7.059}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{226.179}{7.059}{\char15{}}%
+  \bookrun{cmsy10}{9.9626}{154.839}{6.099}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{\char40{}up}%
+  \bookrun{cmr10}{9.9626}{20.189}{3.459}{to}%
+  \bookrun{cmr10}{9.9626}{33.570}{3.459}{the}%
+  \bookrun{cmr10}{9.9626}{52.006}{3.459}{iden}%
+  \bookrun{cmr10}{9.9626}{69.960}{3.459}{ti\char12{}cation}%
+  \bookrun{cmmi10}{9.9626}{113.260}{3.459}{H}%
+  \bookrun{cmr10}{9.9626}{126.939}{3.459}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{130.839}{3.459}{M}%
+  \bookrun{cmr10}{9.9626}{146.139}{3.459}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{167.439}{3.459}{H}%
+  \bookrun{cmr10}{9.9626}{181.059}{3.459}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{184.959}{3.459}{M}%
+  \bookrun{cmmi10}{9.9626}{195.699}{3.459}{C}%
+  \bookrun{cmmi10}{9.9626}{203.560}{3.459}{y}%
+  \bookrun{cmmi10}{9.9626}{208.780}{3.459}{l}%
+  \bookrun{cmr10}{9.9626}{211.960}{3.459}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{215.860}{3.459}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{222.280}{3.459}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{230.679}{3.459}{\char41{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{242.949}{3.459}{and}%
+  \bookrun{cmr10}{9.9626}{263.607}{3.459}{whose}%
+  \bookrun{cmr10}{9.9626}{294.255}{3.459}{cok}%
+  \bookrun{cmr10}{9.9626}{308.648}{3.459}{ernel}%
+  \bookrun{cmr10}{9.9626}{334.268}{3.459}{is}%
+  \bookrun{cmr10}{9.9626}{345.552}{3.459}{the}%
+  \bookrun{cmr10}{9.9626}{154.839}{2.979}{\char61{}}%
+}
+\]
+mapping cone $MC(\alpha )^{\bullet }.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.15; book page(s) 616.
+\begin{exercise}[4.15]
+$\triangleright$ Prove that, in general, additive functors do not preserve quasi-isomorphisms. (Hint: Example $4.6.)$ Prove that \textit{exact} functors do. (Hint: Use the
+mapping cone.) $[\mathsection 4.3,\allowbreak \mathsection 6]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 4.16; book page(s) 616.
+\begin{exercise}[4.16]
+$\triangleright$ Prove Theorem $4.14.[\mathsection 4.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

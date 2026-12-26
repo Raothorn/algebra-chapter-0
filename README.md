@@ -1,8 +1,15 @@
 # Algebra: Chapter 0
 
-LaTeX workspace for working through a math book, with exercises, solutions,
-proofs, and scratch notes. The included exercise is only a formatting example;
-replace it with your own work.
+LaTeX workspace for Paolo Aluffi's *Algebra: Chapter 0*. It contains all
+**1,121 exercise statements in 63 sections across Chapters I–IX**, with the book's
+exercise numbering, supplied hints, cross-references, and exercise footnotes.
+Statements were transcribed from the user-supplied AMS PDF (2009, with subsequent
+corrections). Chapter prose and worked examples are not included.
+
+The 11 existing solution bodies are preserved. New exercises have commented-out
+solution environments ready to use; no new solutions have been added. The existing
+section-of-`pi_A` solution is correctly filed under I.2.6 rather than the duplicate
+I.2.4 heading.
 
 ## Install the tools
 
@@ -48,45 +55,52 @@ the full log is in `build/main.log`. All generated files are ignored by Git.
 
 ## Where to write
 
+Each book chapter has a wrapper in `chapters/`, and each section has its own file.
+See [EXERCISES.md](EXERCISES.md) for the full section-to-file mapping and counts.
+
 | File | Purpose |
 | --- | --- |
-| `main.tex` | Title, contents, and list of chapter files |
+| `main.tex` | Title, contents, and the nine chapter inputs |
 | `preamble.tex` | Packages, theorem environments, and reusable notation |
-| `chapters/01-sets.tex` | First chapter's exercises and scratch work |
-| `.latexmkrc` | PDF engine, build directory, and editor synchronization |
-| `Makefile` | Short build, watch, and cleanup commands |
+| `chapters/01-sets.tex` | I.1: Naive set theory, including your existing solutions |
+| `chapters/02-functions.tex` | I.2: Functions between sets, including your existing solutions |
+| `chapters/<chapter>/<section>.tex` | Remaining exercise sections |
+| `book-layout.tex` | Editable text and vector layout helpers for complex notation |
+| `exercise-index.json` | Every exercise's chapter, section, source pages, and TeX file |
+| `Makefile` | Build, watch, and cleanup commands |
 
-Add exercises to the chapter file using this template. The optional heading is
-the book's reference; it is not generated from this document's section numbers.
+Find the exercise you want in its section file and uncomment the solution block
+immediately after it:
 
 ```latex
-\begin{exercise}[I.1.1]
-Write or summarize the problem here.
+\begin{exercise}[3.2]
+If $A$ is a finite set, how large is $\End_{\mathsf{Set}}(A)$?
 \end{exercise}
 
 \begin{solution}
-Write your solution here. Inline mathematics goes in $...$.
-\[
-    f\colon A\to B
-\]
+Write your solution here.
 \end{solution}
 ```
 
-Use `proof` instead of `solution` when you want the heading "Proof".
-`theorem`, `lemma`, `proposition`, `corollary`, `definition`, and `remark`
-environments are also available. The numbered environments share a counter
-within each section.
+The optional exercise heading is the book's section-and-problem reference;
+chapter headings distinguish repeated numbers such as I.1.1 and II.1.1.
+Existing filenames for the first two sections remain unchanged.
 
-For another chapter, create a file such as `chapters/02-groups.tex`, start it with
-`\section{Groups}`, and add `\input{chapters/02-groups}` before
-`\end{document}` in `main.tex`.
+Chapter I is written in conventional LaTeX, including lists and `tikz-cd`
+diagrams. Later chapters use ordinary prose and inline math where possible, with
+`\bookbox`, `\bookrun`, and `\bookpath` for formulas, matrices, and diagrams whose
+original two-dimensional structure needs explicit placement. These helpers contain
+editable TeX text in standard fonts and TikZ paths, not screenshots or embedded
+PDF pages. Compilation does not require the source book or Python.
 
-Chapter files already contain a `% !TeX root` comment so compatible editors know
-to compile `main.tex`. New chapter files should start with:
+For a layout helper, text is the final argument of `\bookrun`; its other arguments
+are the font, font size, and position. You can replace an entire helper with
+ordinary LaTeX as you edit a statement. The full document builds successfully;
+the automated transcription in later chapters has been spot-checked, rather than
+proofread line by line, so compare complex notation with the book as you reach it.
 
-```latex
-% !TeX root = ../main.tex
-```
+Use `proof` instead of `solution` for the heading "Proof". Theorem, lemma,
+proposition, corollary, definition, and remark environments are also available.
 
 ## Included math tools
 
@@ -95,7 +109,7 @@ to compile `main.tex`. New chapter files should start with:
 | `mathtools` (includes `amsmath`) | Aligned equations, matrices, cases, and mathematical layout |
 | `amssymb` | Additional mathematical symbols and blackboard bold |
 | `amsthm` | Theorems, exercises, and proofs with an end-of-proof square |
-| `tikz-cd` | Commutative diagrams; see the chapter file for an example |
+| `tikz-cd` | Commutative diagrams and editable vector paths |
 | `enumitem` | Lists of parts such as `\begin{enumerate}[label=(\alph*)]` |
 | `hyperref` | Clickable contents and references |
 

@@ -1,0 +1,1495 @@
+% !TeX root = ../../main.tex
+
+\subsection{Products, coproducts, etc., in \texorpdfstring{$R$-Mod}{R-Mod}}
+
+% Source: Aluffi, Chapter III, Exercise 6.1; book page(s) 172.
+\begin{exercise}[6.1]
+$\triangleright$ Prove Claim $6.3.[\mathsection 6.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.2; book page(s) 172.
+\begin{exercise}[6.2]
+Prove or disprove that if $R$ is ring and $M$ is a nonzero $R$-module, then $M$ is
+not isomorphic to $M\oplus M.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.3; book page(s) 172.
+\begin{exercise}[6.3]
+Let $R$ be a ring, $M$ an $R$-module, and $p:M\rightarrow M$ an $R$-module homo-
+\[
+\bookbox{360.049}{25.384}{15.679}{%
+  \bookrun{cmr7}{6.9739}{100.660}{19.299}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{0.702}{15.639}{morphism}%
+  \bookrun{cmr10}{9.9626}{48.691}{15.639}{suc}%
+  \bookrun{cmr10}{9.9626}{62.266}{15.639}{h}%
+  \bookrun{cmr10}{9.9626}{72.586}{15.639}{that}%
+  \bookrun{cmmi10}{9.9626}{95.622}{15.639}{p}%
+  \bookrun{cmr10}{9.9626}{110.260}{15.639}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{123.159}{15.639}{p}%
+  \bookrun{cmr10}{9.9626}{128.199}{15.639}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{139.659}{15.639}{\char40{}Suc}%
+  \bookrun{cmr10}{9.9626}{158.741}{15.639}{h}%
+  \bookrun{cmr10}{9.9626}{169.056}{15.639}{a}%
+  \bookrun{cmr10}{9.9626}{178.776}{15.639}{map}%
+  \bookrun{cmr10}{9.9626}{202.352}{15.639}{is}%
+  \bookrun{cmr10}{9.9626}{213.823}{15.639}{called}%
+  \bookrun{cmr10}{9.9626}{243.464}{15.639}{a}%
+  \bookrun{cmti10}{9.9626}{253.180}{15.639}{pr}%
+  \bookrun{cmti10}{9.9626}{261.995}{15.639}{oje}%
+  \bookrun{cmti10}{9.9626}{274.222}{15.639}{ction\char46{}}%
+  \bookrun{cmr10}{9.9626}{298.901}{15.639}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{311.500}{15.639}{Pro}%
+  \bookrun{cmr10}{9.9626}{326.862}{15.639}{v}%
+  \bookrun{cmr10}{9.9626}{331.842}{15.639}{e}%
+  \bookrun{cmr10}{9.9626}{341.082}{15.639}{that}%
+  \bookrun{cmsy10}{9.9626}{14.200}{6.099}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.459}{M}%
+  \bookrun{cmr10}{9.9626}{24.700}{3.459}{k}%
+  \bookrun{cmr10}{9.9626}{29.680}{3.459}{er}%
+  \bookrun{cmmi10}{9.9626}{39.700}{3.459}{p}%
+  \bookrun{cmsy10}{9.9626}{46.900}{3.459}{\char8{}}%
+  \bookrun{cmr10}{9.9626}{56.859}{3.459}{im}%
+  \bookrun{cmmi10}{9.9626}{69.579}{3.459}{p}%
+  \bookrun{cmr10}{9.9626}{74.620}{3.459}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{14.200}{2.979}{\char61{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.4; book page(s) 172.
+\begin{exercise}[6.4]
+$\triangleright$ Let $R$ be a ring, and let $n>1.$ View $R^{\oplus (n-1)}$ as a submodule of $R^{\oplus n},\allowbreak $ via
+the injective homomorphism \bookbox{72.501}{12.910}{3.010}{%
+  \bookrun{cmsy7}{6.9739}{8.317}{6.630}{\char8{}}%
+  \bookrun{cmr7}{6.9739}{14.558}{6.630}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{17.678}{6.630}{n}%
+  \bookrun{cmsy7}{6.9739}{22.598}{6.630}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{28.839}{6.630}{\char49{}\char41{}}%
+  \bookrun{cmsy7}{6.9739}{60.637}{6.630}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{66.878}{6.630}{n}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.970}{R}%
+  \bookrun{cmmi10}{9.9626}{39.157}{2.970}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{40.237}{2.970}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{53.017}{2.970}{R}%
+} defined by
+\[
+\bookbox{253.519}{63.369}{54.679}{%
+  \bookrun{cmr10}{9.9626}{107.200}{54.698}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{111.100}{54.698}{r}%
+  \bookrun{cmmi10}{9.9626}{120.039}{54.699}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{124.480}{54.699}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{128.920}{54.699}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{133.360}{54.699}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{137.740}{54.699}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{142.180}{54.699}{r}%
+  \bookrun{cmr10}{9.9626}{162.279}{54.699}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{168.939}{54.699}{\char55{}\char33{}}%
+  \bookrun{cmr10}{9.9626}{181.660}{54.699}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{185.560}{54.699}{r}%
+  \bookrun{cmmi10}{9.9626}{194.499}{54.699}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{198.940}{54.699}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{203.380}{54.699}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{207.820}{54.699}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{212.200}{54.699}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{216.640}{54.699}{r}%
+  \bookrun{cmmi10}{9.9626}{236.739}{54.699}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{241.180}{54.699}{\char48{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{250.059}{54.699}{\char58{}}%
+  \bookrun{cmr7}{6.9739}{115.599}{53.199}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{146.679}{53.199}{n}%
+  \bookrun{cmsy7}{6.9739}{151.600}{53.199}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{157.841}{53.199}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{190.059}{53.199}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{221.139}{53.199}{n}%
+  \bookrun{cmsy7}{6.9739}{226.060}{53.199}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{232.301}{53.199}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{38.199}{Giv}%
+  \bookrun{cmr10}{9.9626}{16.251}{38.199}{e}%
+  \bookrun{cmr10}{9.9626}{23.991}{38.199}{a}%
+  \bookrun{cmr10}{9.9626}{32.331}{38.199}{one\char45{}line}%
+  \bookrun{cmr10}{9.9626}{69.429}{38.199}{proof}%
+  \bookrun{cmr10}{9.9626}{95.467}{38.199}{that}%
+  \bookrun{cmsy7}{6.9739}{166.119}{30.939}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{172.360}{30.939}{n}%
+  \bookrun{cmmi10}{9.9626}{158.500}{27.338}{R}%
+  \bookrun{cmsy10}{9.9626}{189.999}{23.259}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{200.499}{20.619}{R\char58{}}%
+  \bookrun{cmr10}{9.9626}{189.999}{20.079}{\char61{}}%
+  \bookrun{cmsy7}{6.9739}{157.899}{16.479}{\char8{}}%
+  \bookrun{cmr7}{6.9739}{164.140}{16.479}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{167.260}{16.479}{n}%
+  \bookrun{cmsy7}{6.9739}{172.181}{16.479}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{178.421}{16.479}{\char49{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{150.279}{13.599}{R}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char54{}\char46{}\char52{}\char93{}}%
+  \bookpath{draw=none,fill=black!87.20}{(150.279,23.319) rectangle (186.039,22.899);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.5; book page(s) 172.
+\begin{exercise}[6.5]
+\[
+\bookbox{360.047}{24.489}{15.799}{%
+  \bookrun{cmmi10}{9.9626}{23.619}{15.819}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{32.139}{15.819}{\char40{}Notation}%
+  \bookrun{cmr10}{9.9626}{77.979}{15.819}{as}%
+  \bookrun{cmr10}{9.9626}{90.400}{15.819}{in}%
+  \bookrun{cmsy10}{9.9626}{102.220}{15.819}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{106.660}{15.819}{\char54{}\char46{}\char51{}\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{131.074}{15.819}{F}%
+  \bookrun{cmr10}{9.9626}{136.714}{15.819}{or}%
+  \bookrun{cmr10}{9.9626}{149.193}{15.819}{an}%
+  \bookrun{cmr10}{9.9626}{159.393}{15.819}{y}%
+  \bookrun{cmr10}{9.9626}{168.212}{15.819}{ring}%
+  \bookrun{cmmi10}{9.9626}{188.920}{15.819}{R}%
+  \bookrun{cmr10}{9.9626}{200.080}{15.819}{and}%
+  \bookrun{cmr10}{9.9626}{219.672}{15.819}{an}%
+  \bookrun{cmr10}{9.9626}{229.873}{15.819}{y}%
+  \bookrun{cmr10}{9.9626}{238.753}{15.819}{t}%
+  \bookrun{cmr10}{9.9626}{242.353}{15.819}{w}%
+  \bookrun{cmr10}{9.9626}{249.253}{15.819}{o}%
+  \bookrun{cmr10}{9.9626}{257.773}{15.819}{sets}%
+  \bookrun{cmmi10}{9.9626}{277.420}{15.819}{A}%
+  \bookrun{cmr10}{9.9626}{289.359}{15.819}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{295.719}{15.819}{A}%
+  \bookrun{cmr10}{9.9626}{307.659}{15.819}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{313.959}{15.819}{pro}%
+  \bookrun{cmr10}{9.9626}{328.060}{15.819}{v}%
+  \bookrun{cmr10}{9.9626}{333.040}{15.819}{e}%
+  \bookrun{cmr10}{9.9626}{341.080}{15.819}{that}%
+  \bookrun{cmr7}{6.9739}{284.919}{14.319}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{303.219}{14.319}{\char50{}}%
+  \bookrun{cmsy7}{6.9739}{12.219}{7.119}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{18.459}{7.119}{A}%
+  \bookrun{cmsy7}{6.9739}{32.679}{7.119}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{38.919}{7.119}{A}%
+  \bookrun{cmsy7}{6.9739}{70.179}{7.119}{\char8{}}%
+  \bookrun{cmr7}{6.9739}{76.420}{7.119}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{79.540}{7.119}{A}%
+  \bookrun{cmsy7}{6.9739}{89.439}{7.119}{\char2{}}%
+  \bookrun{cmmi7}{6.9739}{95.679}{7.119}{A}%
+  \bookrun{cmr7}{6.9739}{105.519}{7.119}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{52.059}{6.159}{\char24{}}%
+  \bookrun{cmr5}{4.9813}{24.459}{6.099}{\char49{}}%
+  \bookrun{cmr5}{4.9813}{44.919}{6.099}{\char50{}}%
+  \bookrun{cmr5}{4.9813}{85.539}{6.099}{\char49{}}%
+  \bookrun{cmr5}{4.9813}{101.679}{6.099}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.519}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{3.519}{R}%
+  \bookrun{cmr10}{9.9626}{28.779}{3.519}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{62.558}{3.519}{R}%
+  \bookrun{cmr10}{9.9626}{109.119}{3.519}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{116.319}{3.519}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{119.078}{3.519}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{123.519}{3.519}{VI}%
+  \bookrun{cmr10}{9.9626}{134.896}{3.519}{I}%
+  \bookrun{cmr10}{9.9626}{138.796}{3.519}{I\char46{}\char50{}\char46{}\char50{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{52.059}{2.979}{\char61{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.6; book page(s) 172.
+\begin{exercise}[6.6]
+\[
+\bookbox{359.980}{25.908}{15.989}{%
+  \bookrun{cmsy7}{6.9739}{175.899}{19.629}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{182.139}{19.629}{n}%
+  \bookrun{cmsy10}{9.9626}{23.799}{15.970}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{34.239}{15.970}{Let}%
+  \bookrun{cmmi10}{9.9626}{52.599}{15.970}{R}%
+  \bookrun{cmr10}{9.9626}{64.059}{15.970}{be}%
+  \bookrun{cmr10}{9.9626}{78.100}{15.970}{a}%
+  \bookrun{cmr10}{9.9626}{86.919}{15.970}{ring\char44{}}%
+  \bookrun{cmr10}{9.9626}{110.816}{15.970}{and}%
+  \bookrun{cmr10}{9.9626}{130.690}{15.970}{let}%
+  \bookrun{cmmi10}{9.9626}{145.539}{15.970}{F}%
+  \bookrun{cmr10}{9.9626}{156.940}{15.970}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{168.280}{15.970}{R}%
+  \bookrun{cmr10}{9.9626}{191.379}{15.969}{be}%
+  \bookrun{cmr10}{9.9626}{205.479}{15.969}{a}%
+  \bookrun{cmr10}{9.9626}{214.239}{15.969}{\char12{}nitely}%
+  \bookrun{cmr10}{9.9626}{248.274}{15.969}{generated}%
+  \bookrun{cmr10}{9.9626}{294.160}{15.969}{free}%
+  \bookrun{cmmi10}{9.9626}{313.780}{15.969}{R}%
+  \bookrun{cmr10}{9.9626}{321.400}{15.969}{\char45{}module\char46{}}%
+  \bookrun{cmsy10}{9.9626}{124.180}{6.429}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{Pro}%
+  \bookrun{cmr10}{9.9626}{16.050}{3.789}{v}%
+  \bookrun{cmr10}{9.9626}{21.031}{3.789}{e}%
+  \bookrun{cmr10}{9.9626}{28.891}{3.789}{that}%
+  \bookrun{cmr10}{9.9626}{50.562}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{94.779}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{98.680}{3.789}{F}%
+  \bookrun{cmmi10}{9.9626}{105.399}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{109.840}{3.789}{R}%
+  \bookrun{cmr10}{9.9626}{117.460}{3.789}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{134.919}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{142.719}{3.789}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{150.219}{3.789}{On}%
+  \bookrun{cmr10}{9.9626}{166.899}{3.789}{the}%
+  \bookrun{cmr10}{9.9626}{184.188}{3.789}{other}%
+  \bookrun{cmr10}{9.9626}{210.304}{3.789}{hand\char44{}}%
+  \bookrun{cmr10}{9.9626}{238.101}{3.789}{\char12{}nd}%
+  \bookrun{cmr10}{9.9626}{258.158}{3.789}{an}%
+  \bookrun{cmr10}{9.9626}{272.079}{3.789}{example}%
+  \bookrun{cmr10}{9.9626}{311.176}{3.789}{of}%
+  \bookrun{cmr10}{9.9626}{322.636}{3.789}{a}%
+  \bookrun{cmr10}{9.9626}{331.036}{3.789}{ring}%
+  \bookrun{cmmi10}{9.9626}{351.701}{3.789}{R}%
+  \bookrun{cmr10}{9.9626}{124.180}{3.309}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{71.319}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{77.380}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{80.080}{2.289}{Mod}%
+}
+\]
+and a nonzero $R$-module $M$ such that $\mathrm{Ho}\mathrm{m}_{R-\mathsf{Mo}\mathsf{d}}(M,\allowbreak R)=0.[6.8]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.7; book page(s) 172.
+\begin{exercise}[6.7]
+\[
+\bookbox{352.277}{43.856}{18.223}{%
+  \bookrun{cmmi10}{9.9626}{15.759}{35.463}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{24.039}{35.463}{Let}%
+  \bookrun{cmmi10}{9.9626}{41.859}{35.463}{A}%
+  \bookrun{cmr10}{9.9626}{52.660}{35.463}{be}%
+  \bookrun{cmr10}{9.9626}{66.220}{35.463}{an}%
+  \bookrun{cmr10}{9.9626}{76.421}{35.463}{y}%
+  \bookrun{cmr10}{9.9626}{85.060}{35.463}{set\char46{}}%
+  \bookrun{cmex10}{9.9626}{309.878}{25.623}{\char81{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{18.183}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{18.183}{F}%
+  \bookrun{cmr10}{9.9626}{16.299}{18.183}{or}%
+  \bookrun{cmr10}{9.9626}{27.880}{18.183}{an}%
+  \bookrun{cmr10}{9.9626}{38.081}{18.183}{y}%
+  \bookrun{cmr10}{9.9626}{46.061}{18.183}{family}%
+  \bookrun{cmsy10}{9.9626}{75.880}{18.183}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{80.860}{18.183}{M}%
+  \bookrun{cmsy10}{9.9626}{95.378}{18.183}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{119.198}{18.183}{of}%
+  \bookrun{cmr10}{9.9626}{129.939}{18.183}{modules}%
+  \bookrun{cmr10}{9.9626}{168.360}{18.183}{o}%
+  \bookrun{cmr10}{9.9626}{173.041}{18.183}{v}%
+  \bookrun{cmr10}{9.9626}{178.021}{18.183}{er}%
+  \bookrun{cmr10}{9.9626}{189.104}{18.183}{a}%
+  \bookrun{cmr10}{9.9626}{196.725}{18.183}{ring}%
+  \bookrun{cmmi10}{9.9626}{216.639}{18.183}{R}%
+  \bookrun{cmr10}{9.9626}{224.259}{18.183}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{229.839}{18.183}{de\char12{}ne}%
+  \bookrun{cmr10}{9.9626}{257.991}{18.183}{the}%
+  \bookrun{cmti10}{9.9626}{274.540}{18.183}{pr}%
+  \bookrun{cmti10}{9.9626}{283.350}{18.183}{o}%
+  \bookrun{cmti10}{9.9626}{287.969}{18.183}{duct}%
+  \bookrun{cmmi10}{9.9626}{337.118}{18.183}{M}%
+  \bookrun{cmmi7}{6.9739}{90.518}{16.683}{a}%
+  \bookrun{cmmi7}{6.9739}{100.358}{16.683}{a}%
+  \bookrun{cmsy7}{6.9739}{104.678}{16.683}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{110.019}{16.683}{A}%
+  \bookrun{cmmi7}{6.9739}{346.778}{16.683}{a}%
+  \bookrun{cmmi7}{6.9739}{319.238}{15.183}{a}%
+  \bookrun{cmsy7}{6.9739}{323.558}{15.183}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{328.899}{15.183}{A}%
+  \bookrun{cmex10}{9.9626}{75.398}{12.723}{\char76{}}%
+  \bookrun{cmmi7}{6.9739}{316.418}{8.883}{A}%
+  \bookrun{cmsy7}{6.9739}{336.098}{8.883}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{342.339}{8.883}{A}%
+  \bookrun{cmsy10}{9.9626}{152.258}{7.923}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{10.658}{5.283}{and}%
+  \bookrun{cmr10}{9.9626}{29.327}{5.283}{coproduct}%
+  \bookrun{cmmi10}{9.9626}{104.318}{5.283}{M}%
+  \bookrun{cmr10}{9.9626}{118.778}{5.283}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{125.738}{5.283}{If}%
+  \bookrun{cmmi10}{9.9626}{135.038}{5.283}{M}%
+  \bookrun{cmmi10}{9.9626}{162.757}{5.283}{R}%
+  \bookrun{cmr10}{9.9626}{173.018}{5.283}{for}%
+  \bookrun{cmr10}{9.9626}{187.588}{5.283}{all}%
+  \bookrun{cmmi10}{9.9626}{200.678}{5.283}{a}%
+  \bookrun{cmsy10}{9.9626}{208.718}{5.283}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{218.137}{5.283}{A}%
+  \bookrun{cmr10}{9.9626}{225.637}{5.283}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{231.158}{5.283}{these}%
+  \bookrun{cmr10}{9.9626}{255.965}{5.283}{are}%
+  \bookrun{cmr10}{9.9626}{271.928}{5.283}{denoted}%
+  \bookrun{cmmi10}{9.9626}{308.798}{5.283}{R}%
+  \bookrun{cmr10}{9.9626}{322.958}{5.283}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{328.478}{5.283}{R}%
+  \bookrun{cmr10}{9.9626}{348.818}{5.283}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{152.258}{4.743}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{113.978}{3.783}{a}%
+  \bookrun{cmmi7}{6.9739}{144.698}{3.783}{a}%
+  \bookrun{cmmi7}{6.9739}{86.498}{2.283}{a}%
+  \bookrun{cmsy7}{6.9739}{90.818}{2.283}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{96.159}{2.283}{A}%
+}
+\]
+respectively.
+\[
+\bookbox{205.304}{31.569}{20.219}{%
+  \bookrun{msbm7}{6.9739}{74.739}{23.859}{N}%
+  \bookrun{cmsy7}{6.9739}{100.179}{23.859}{\char8{}}%
+  \bookrun{msbm7}{6.9739}{106.420}{23.859}{N}%
+  \bookrun{cmsy10}{9.9626}{83.019}{22.899}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{8.441}{20.259}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.401}{20.259}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.751}{20.259}{v}%
+  \bookrun{cmr10}{9.9626}{38.732}{20.259}{e}%
+  \bookrun{cmr10}{9.9626}{46.472}{20.259}{that}%
+  \bookrun{msbm10}{9.9626}{68.081}{20.259}{Z}%
+  \bookrun{cmsy10}{9.9626}{83.019}{20.259}{\char54{}}%
+  \bookrun{msbm10}{9.9626}{93.519}{20.259}{Z}%
+  \bookrun{cmr10}{9.9626}{111.939}{20.259}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{119.139}{20.259}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{138.494}{20.259}{t\char58{}}%
+  \bookrun{cmr10}{9.9626}{149.534}{20.259}{Cardinalit}%
+  \bookrun{cmr10}{9.9626}{193.538}{20.259}{y}%
+  \bookrun{cmr10}{9.9626}{197.978}{20.259}{\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{83.019}{19.779}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char54{}\char46{}\char49{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{26.679}{2.979}{\char54{}\char46{}\char56{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.8; book page(s) 172.
+\begin{exercise}[6.8]
+\[
+\bookbox{360.027}{38.088}{15.929}{%
+  \bookrun{cmsy7}{6.9739}{292.479}{31.809}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{298.719}{31.809}{A}%
+  \bookrun{cmr10}{9.9626}{24.340}{28.209}{Let}%
+  \bookrun{cmmi10}{9.9626}{43.660}{28.209}{R}%
+  \bookrun{cmr10}{9.9626}{56.141}{28.209}{be}%
+  \bookrun{cmr10}{9.9626}{71.140}{28.209}{a}%
+  \bookrun{cmr10}{9.9626}{80.920}{28.209}{ring\char46{}}%
+  \bookrun{cmr10}{9.9626}{109.721}{28.209}{If}%
+  \bookrun{cmmi10}{9.9626}{121.180}{28.209}{A}%
+  \bookrun{cmr10}{9.9626}{133.420}{28.209}{is}%
+  \bookrun{cmr10}{9.9626}{144.948}{28.209}{an}%
+  \bookrun{cmr10}{9.9626}{155.158}{28.209}{y}%
+  \bookrun{cmr10}{9.9626}{165.238}{28.209}{set\char44{}}%
+  \bookrun{cmr10}{9.9626}{185.363}{28.209}{pro}%
+  \bookrun{cmr10}{9.9626}{199.467}{28.209}{v}%
+  \bookrun{cmr10}{9.9626}{204.448}{28.209}{e}%
+  \bookrun{cmr10}{9.9626}{213.748}{28.209}{that}%
+  \bookrun{cmr10}{9.9626}{236.787}{28.209}{Hom}%
+  \bookrun{cmr10}{9.9626}{280.959}{28.209}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{284.859}{28.209}{R}%
+  \bookrun{cmmi10}{9.9626}{305.199}{28.209}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{309.639}{28.209}{R}%
+  \bookrun{cmr10}{9.9626}{317.259}{28.209}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{325.959}{28.209}{satis\char12{}es}%
+  \bookrun{cmmi7}{6.9739}{257.559}{26.709}{R}%
+  \bookrun{cmr7}{6.9739}{263.619}{26.709}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{266.320}{26.709}{Mod}%
+  \bookrun{cmsy10}{9.9626}{324.339}{18.669}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{15.969}{the}%
+  \bookrun{cmr10}{9.9626}{18.375}{15.969}{univ}%
+  \bookrun{cmr10}{9.9626}{37.173}{15.969}{ersal}%
+  \bookrun{cmr10}{9.9626}{61.195}{15.969}{propert}%
+  \bookrun{cmr10}{9.9626}{93.340}{15.969}{y}%
+  \bookrun{cmr10}{9.9626}{102.520}{15.969}{for}%
+  \bookrun{cmr10}{9.9626}{118.339}{15.969}{the}%
+  \bookrun{cmti10}{9.9626}{136.121}{15.969}{pr}%
+  \bookrun{cmti10}{9.9626}{144.931}{15.969}{o}%
+  \bookrun{cmti10}{9.9626}{149.550}{15.969}{duct}%
+  \bookrun{cmr10}{9.9626}{172.661}{15.969}{of}%
+  \bookrun{cmr10}{9.9626}{184.602}{15.969}{the}%
+  \bookrun{cmr10}{9.9626}{202.336}{15.969}{family}%
+  \bookrun{cmsy10}{9.9626}{233.441}{15.969}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{238.422}{15.969}{R}%
+  \bookrun{cmsy10}{9.9626}{250.779}{15.969}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{271.959}{15.969}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{278.799}{15.969}{where}%
+  \bookrun{cmmi10}{9.9626}{308.199}{15.969}{R}%
+  \bookrun{cmmi10}{9.9626}{335.859}{15.969}{R}%
+  \bookrun{cmr10}{9.9626}{347.379}{15.969}{for}%
+  \bookrun{cmr10}{9.9626}{324.339}{15.489}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{245.979}{14.469}{a}%
+  \bookrun{cmmi7}{6.9739}{255.759}{14.469}{a}%
+  \bookrun{cmsy7}{6.9739}{260.079}{14.469}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{265.420}{14.469}{A}%
+  \bookrun{cmmi7}{6.9739}{315.759}{14.469}{a}%
+  \bookrun{cmsy7}{6.9739}{109.659}{7.389}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{115.899}{7.389}{A}%
+  \bookrun{cmmi7}{6.9739}{162.279}{7.389}{A}%
+  \bookrun{cmsy7}{6.9739}{301.539}{7.389}{\char8{}}%
+  \bookrun{cmmi7}{6.9739}{307.779}{7.389}{A}%
+  \bookrun{cmsy10}{9.9626}{142.598}{6.429}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{all}%
+  \bookrun{cmmi10}{9.9626}{15.400}{3.789}{a}%
+  \bookrun{cmr10}{9.9626}{20.680}{3.789}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{28.120}{3.789}{th}%
+  \bookrun{cmr10}{9.9626}{37.241}{3.789}{us\char44{}}%
+  \bookrun{cmr10}{9.9626}{53.982}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{98.139}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{102.039}{3.789}{R}%
+  \bookrun{cmmi10}{9.9626}{122.379}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{126.819}{3.789}{R}%
+  \bookrun{cmr10}{9.9626}{134.439}{3.789}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{154.658}{3.789}{R}%
+  \bookrun{cmr10}{9.9626}{168.759}{3.789}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{178.659}{3.789}{Conclude}%
+  \bookrun{cmr10}{9.9626}{223.323}{3.789}{that}%
+  \bookrun{cmr10}{9.9626}{245.805}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{290.019}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{293.919}{3.789}{R}%
+  \bookrun{cmmi10}{9.9626}{314.199}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{318.639}{3.789}{R}%
+  \bookrun{cmr10}{9.9626}{326.259}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{334.419}{3.789}{is}%
+  \bookrun{cmti10}{9.9626}{345.339}{3.789}{not}%
+  \bookrun{cmr10}{9.9626}{142.598}{3.309}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{74.739}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{80.799}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{83.500}{2.289}{Mod}%
+  \bookrun{cmmi7}{6.9739}{266.559}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{272.619}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{275.320}{2.289}{Mod}%
+}
+\]
+isomorphic to $R^{\oplus A}$ in general (cf. Exercises $6.6$ and $6.7.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.9; book page(s) 172, 173.
+\begin{exercise}[6.9]
+$\neg$ Let $R$ be a ring, $F$ a nonzero free $R$-module, and let $\varphi :M\rightarrow N$ be a
+homomorphism of $R$-modules. Prove that $\varphi$ is onto if and only if for all $R$-module
+homomorphisms $\alpha :F\rightarrow N$ there exists an $R$-module homomorphism $\beta :F\rightarrow M$
+
+such that $\alpha =\varphi \circ \beta .$ (Free modules are \textit{projective,} as we will see in Chapter VIII.)
+$[7.8,\allowbreak $ VI.5.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.10; book page(s) 173.
+\begin{exercise}[6.10]
+$\triangleright$ (Cf. Exercise I.5.12.) Let $M,\allowbreak N,\allowbreak $ and $Z$ be $R$-modules, and let $\mu :M\rightarrow Z,\allowbreak $
+$\nu :N\rightarrow Z$ be homomorphisms of $R$-modules.
+Prove that $R-\mathsf{Mo}\mathsf{d}$ has `fibered products': there exists an $R$-module $M\times _{Z}N$
+with $R$-module homomorhisms $\pi _{M}:M\times _{Z}N\rightarrow M,\allowbreak \pi _{N}:M\times _{Z}N\rightarrow N,\allowbreak $ such that
+$\mu \circ \pi _{M}=\nu \circ \pi _{N},\allowbreak $ and which is universal with respect to this requirement. That is, for
+every $R$-module $P$ and $R$-module homomorphisms $\varphi _{M}:P\rightarrow M,\allowbreak \varphi _{N}:P\rightarrow N$ such
+that $\mu \circ \varphi _{M}=\nu \circ \varphi _{N},\allowbreak $ there exists a unique $R$-module homomorphism $P\rightarrow M\times _{Z}N$
+making the diagram
+\[
+\bookbox{119.208}{89.395}{15.683}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{81.003}{P}%
+  \bookrun{cmmi7}{6.9739}{57.279}{74.763}{\char39{}}%
+  \bookrun{cmmi5}{4.9813}{62.499}{73.743}{N}%
+  \bookrun{cmsy7}{6.9739}{26.019}{63.483}{\char57{}}%
+  \bookrun{cmr7}{6.9739}{30.519}{63.483}{\char33{}}%
+  \bookrun{xycmat10}{9.9626}{47.259}{53.283}{\char36{}}%
+  \bookrun{xycmbt10}{9.9626}{47.259}{53.283}{\char36{}}%
+  \bookrun{xycmat10}{9.9626}{103.839}{50.343}{\char38{}}%
+  \bookrun{xycmbt10}{9.9626}{103.839}{50.343}{\char38{}}%
+  \bookrun{xycmat10}{9.9626}{103.839}{45.903}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{103.839}{45.903}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{38.439}{43.443}{M}%
+  \bookrun{cmsy10}{9.9626}{51.459}{43.443}{\char2{}}%
+  \bookrun{cmmi10}{9.9626}{67.779}{43.443}{N}%
+  \bookrun{cmmi10}{9.9626}{106.899}{43.443}{N}%
+  \bookrun{cmmi7}{6.9739}{59.199}{41.943}{Z}%
+  \bookrun{cmmi7}{6.9739}{86.379}{39.843}{\char25{}}%
+  \bookrun{cmmi5}{4.9813}{91.059}{38.823}{N}%
+  \bookrun{cmmi7}{6.9739}{10.539}{37.923}{\char39{}}%
+  \bookrun{cmmi5}{4.9813}{15.759}{36.903}{M}%
+  \bookrun{cmmi7}{6.9739}{60.759}{26.103}{\char25{}}%
+  \bookrun{cmmi7}{6.9739}{114.519}{25.623}{\char23{}}%
+  \bookrun{cmmi5}{4.9813}{65.439}{25.083}{M}%
+  \bookrun{xycmat10}{9.9626}{49.479}{15.723}{\char32{}}%
+  \bookrun{xycmbt10}{9.9626}{49.479}{15.723}{\char32{}}%
+  \bookrun{xycmat10}{9.9626}{57.699}{15.723}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{57.699}{15.723}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{111.459}{15.723}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{111.459}{15.723}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{104.679}{8.343}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{104.679}{8.343}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{52.299}{5.823}{M}%
+  \bookrun{cmmi10}{9.9626}{107.679}{5.823}{Z}%
+  \bookrun{cmmi7}{6.9739}{82.119}{2.283}{\char22{}}%
+  \bookpath{draw=none,fill=black!87.20}{(11.499,82.683) rectangle (11.919,82.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.739,82.683) rectangle (12.159,82.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.919,82.623) rectangle (12.339,82.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.159,82.563) rectangle (12.579,82.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.399,82.563) rectangle (12.819,82.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.639,82.503) rectangle (13.059,82.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.819,82.503) rectangle (13.239,82.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.059,82.443) rectangle (13.479,82.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.299,82.383) rectangle (13.719,81.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.479,82.383) rectangle (13.899,81.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.719,82.323) rectangle (14.139,81.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.959,82.323) rectangle (14.379,81.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.139,82.263) rectangle (14.559,81.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.379,82.203) rectangle (14.799,81.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.619,82.203) rectangle (15.039,81.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.799,82.143) rectangle (15.219,81.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.039,82.143) rectangle (15.459,81.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.279,82.083) rectangle (15.699,81.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.459,82.023) rectangle (15.879,81.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.699,82.023) rectangle (16.119,81.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.939,81.963) rectangle (16.359,81.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.179,81.903) rectangle (16.599,81.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.359,81.903) rectangle (16.779,81.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.599,81.843) rectangle (17.019,81.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.839,81.783) rectangle (17.259,81.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.019,81.783) rectangle (17.439,81.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.259,81.723) rectangle (17.679,81.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.499,81.663) rectangle (17.919,81.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.679,81.663) rectangle (18.099,81.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.919,81.603) rectangle (18.339,81.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.159,81.543) rectangle (18.579,81.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.339,81.543) rectangle (18.759,81.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.579,81.483) rectangle (18.999,81.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.819,81.423) rectangle (19.239,81.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.999,81.423) rectangle (19.419,81.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.239,81.363) rectangle (19.659,80.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.479,81.303) rectangle (19.899,80.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.659,81.303) rectangle (20.079,80.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.899,81.243) rectangle (20.319,80.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.139,81.183) rectangle (20.559,80.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.319,81.183) rectangle (20.739,80.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.559,81.123) rectangle (20.979,80.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.799,81.063) rectangle (21.219,80.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.979,81.063) rectangle (21.399,80.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.219,81.003) rectangle (21.639,80.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.459,80.943) rectangle (21.879,80.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.639,80.883) rectangle (22.059,80.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.879,80.883) rectangle (22.299,80.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.119,80.823) rectangle (22.539,80.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.299,80.763) rectangle (22.719,80.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.539,80.763) rectangle (22.959,80.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.719,80.703) rectangle (23.139,80.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.959,80.643) rectangle (23.379,80.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.199,80.583) rectangle (23.619,80.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.379,80.583) rectangle (23.799,80.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.619,80.523) rectangle (24.039,80.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.859,80.463) rectangle (24.279,80.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.039,80.403) rectangle (24.459,79.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.279,80.403) rectangle (24.699,79.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.519,80.343) rectangle (24.939,79.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.699,80.283) rectangle (25.119,79.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.939,80.223) rectangle (25.359,79.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.179,80.223) rectangle (25.599,79.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.359,80.163) rectangle (25.779,79.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.599,80.103) rectangle (26.019,79.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.839,80.043) rectangle (26.259,79.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.019,80.043) rectangle (26.439,79.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.259,79.983) rectangle (26.679,79.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.439,79.923) rectangle (26.859,79.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.679,79.863) rectangle (27.099,79.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.919,79.863) rectangle (27.339,79.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.099,79.803) rectangle (27.519,79.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.339,79.743) rectangle (27.759,79.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.579,79.683) rectangle (27.999,79.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.759,79.623) rectangle (28.179,79.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.999,79.563) rectangle (28.419,79.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.179,79.563) rectangle (28.599,79.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.419,79.503) rectangle (28.839,79.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.659,79.443) rectangle (29.079,79.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.839,79.383) rectangle (29.259,78.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.079,79.323) rectangle (29.499,78.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.319,79.323) rectangle (29.739,78.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.499,79.263) rectangle (29.919,78.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.739,79.203) rectangle (30.159,78.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.919,79.143) rectangle (30.339,78.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.159,79.083) rectangle (30.579,78.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.399,79.023) rectangle (30.819,78.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.579,79.023) rectangle (30.999,78.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.819,78.963) rectangle (31.239,78.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.999,78.903) rectangle (31.419,78.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.239,78.843) rectangle (31.659,78.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.479,78.783) rectangle (31.899,78.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.319,78.783) rectangle (11.739,78.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.659,78.723) rectangle (32.079,78.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.899,78.723) rectangle (32.319,78.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.139,78.663) rectangle (32.559,78.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.319,78.603) rectangle (32.739,78.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.559,78.543) rectangle (32.979,78.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.739,78.483) rectangle (33.159,78.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.979,78.423) rectangle (33.399,78.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.219,78.363) rectangle (33.639,77.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.399,78.363) rectangle (33.819,77.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.639,78.303) rectangle (34.059,77.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.819,78.243) rectangle (34.239,77.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.059,78.183) rectangle (34.479,77.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.299,78.123) rectangle (34.719,77.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.479,78.063) rectangle (34.899,77.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.719,78.003) rectangle (35.139,77.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.899,77.943) rectangle (35.319,77.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.139,77.943) rectangle (35.559,77.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.379,77.883) rectangle (35.799,77.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(6.699,77.823) rectangle (7.119,77.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.559,77.823) rectangle (35.979,77.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.799,77.763) rectangle (36.219,77.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.979,77.703) rectangle (36.399,77.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.219,77.643) rectangle (36.639,77.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.939,77.643) rectangle (13.359,77.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.459,77.583) rectangle (36.879,77.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(6.819,77.523) rectangle (7.239,77.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.639,77.523) rectangle (37.059,77.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.879,77.463) rectangle (37.299,77.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.059,77.403) rectangle (37.479,76.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.299,77.403) rectangle (37.719,76.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.479,77.343) rectangle (37.899,76.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.719,77.283) rectangle (38.139,76.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.959,77.223) rectangle (38.379,76.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(6.999,77.163) rectangle (7.419,76.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.139,77.163) rectangle (38.559,76.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.379,77.103) rectangle (38.799,76.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.559,77.043) rectangle (38.979,76.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.799,76.983) rectangle (39.219,76.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.039,76.923) rectangle (39.459,76.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.219,76.863) rectangle (39.639,76.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.119,76.803) rectangle (7.539,76.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.459,76.803) rectangle (39.879,76.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.639,76.743) rectangle (40.059,76.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.879,76.683) rectangle (40.299,76.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.059,76.623) rectangle (40.479,76.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.299,76.563) rectangle (40.719,76.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.239,76.503) rectangle (7.659,76.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.539,76.503) rectangle (40.959,76.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.499,76.503) rectangle (14.919,76.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.719,76.443) rectangle (41.139,76.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.959,76.383) rectangle (41.379,75.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.139,76.383) rectangle (41.559,75.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.379,76.323) rectangle (41.799,75.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.559,76.263) rectangle (41.979,75.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.799,76.203) rectangle (42.219,75.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.419,76.143) rectangle (7.839,75.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.979,76.143) rectangle (42.399,75.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.219,76.083) rectangle (42.639,75.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.459,76.023) rectangle (42.879,75.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.639,75.963) rectangle (43.059,75.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.879,75.903) rectangle (43.299,75.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.059,75.843) rectangle (43.479,75.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.539,75.783) rectangle (7.959,75.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.299,75.783) rectangle (43.719,75.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.479,75.723) rectangle (43.899,75.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.719,75.663) rectangle (44.139,75.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.899,75.603) rectangle (44.319,75.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.139,75.543) rectangle (44.559,75.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.719,75.483) rectangle (8.139,75.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.379,75.483) rectangle (44.799,75.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.559,75.423) rectangle (44.979,75.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.799,75.363) rectangle (45.219,74.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.119,75.363) rectangle (16.539,74.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.979,75.303) rectangle (45.399,74.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.219,75.243) rectangle (45.639,74.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.399,75.183) rectangle (45.819,74.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.839,75.123) rectangle (8.259,74.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.639,75.123) rectangle (46.059,74.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.819,75.003) rectangle (46.239,74.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.059,74.943) rectangle (46.479,74.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.299,74.883) rectangle (46.719,74.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.479,74.823) rectangle (46.899,74.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(7.959,74.763) rectangle (8.379,74.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.719,74.763) rectangle (47.139,74.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.899,74.703) rectangle (47.319,74.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.139,74.643) rectangle (47.559,74.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.319,74.583) rectangle (47.739,74.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.559,74.523) rectangle (47.979,74.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.139,74.463) rectangle (8.559,74.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.739,74.463) rectangle (48.159,74.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.979,74.403) rectangle (48.399,73.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.159,74.343) rectangle (48.579,73.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.399,74.283) rectangle (48.819,73.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.579,74.223) rectangle (48.999,73.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.739,74.223) rectangle (18.159,73.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.819,74.163) rectangle (49.239,73.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.259,74.103) rectangle (8.679,73.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.059,74.103) rectangle (49.479,73.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.239,74.043) rectangle (49.659,73.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.479,73.983) rectangle (49.899,73.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.659,73.863) rectangle (50.079,73.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.439,73.803) rectangle (8.859,73.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.899,73.803) rectangle (50.319,73.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.079,73.743) rectangle (50.499,73.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.319,73.683) rectangle (50.739,73.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.499,73.623) rectangle (50.919,73.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.739,73.563) rectangle (51.159,73.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.919,73.503) rectangle (51.339,73.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.559,73.443) rectangle (8.979,73.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.159,73.443) rectangle (51.579,73.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.339,73.383) rectangle (51.759,72.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.579,73.323) rectangle (51.999,72.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.759,73.203) rectangle (52.179,72.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.999,73.143) rectangle (52.419,72.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.739,73.083) rectangle (9.159,72.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.179,73.083) rectangle (52.599,72.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.359,73.083) rectangle (19.779,72.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.419,73.023) rectangle (52.839,72.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.599,72.963) rectangle (53.019,72.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.839,72.903) rectangle (53.259,72.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.019,72.843) rectangle (53.439,72.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.859,72.783) rectangle (9.279,72.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.259,72.783) rectangle (53.679,72.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.439,72.663) rectangle (53.859,72.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.679,72.603) rectangle (54.099,72.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.859,72.543) rectangle (54.279,72.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.099,72.483) rectangle (54.519,72.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.039,72.423) rectangle (9.459,72.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.279,72.423) rectangle (54.699,72.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.519,72.363) rectangle (54.939,71.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.699,72.303) rectangle (55.119,71.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.939,72.183) rectangle (55.359,71.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.159,72.123) rectangle (9.579,71.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.119,72.123) rectangle (55.539,71.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.359,72.063) rectangle (55.779,71.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.539,72.003) rectangle (55.959,71.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.779,71.943) rectangle (56.199,71.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.979,71.943) rectangle (21.399,71.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.959,71.883) rectangle (56.379,71.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.339,71.763) rectangle (9.759,71.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.199,71.763) rectangle (56.619,71.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.379,71.703) rectangle (56.799,71.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.619,71.643) rectangle (57.039,71.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.799,71.583) rectangle (57.219,71.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.039,71.523) rectangle (57.459,71.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.459,71.463) rectangle (9.879,71.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.219,71.463) rectangle (57.639,71.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.459,71.343) rectangle (57.879,70.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.639,71.283) rectangle (58.059,70.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.879,71.223) rectangle (58.299,70.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.059,71.163) rectangle (58.479,70.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.639,71.103) rectangle (10.059,70.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.299,71.103) rectangle (58.719,70.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.479,70.983) rectangle (58.899,70.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.719,70.923) rectangle (59.139,70.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.899,70.863) rectangle (59.319,70.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.819,70.803) rectangle (10.239,70.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.139,70.803) rectangle (59.559,70.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.599,70.803) rectangle (23.019,70.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.319,70.683) rectangle (59.739,70.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.559,70.623) rectangle (59.979,70.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.739,70.563) rectangle (60.159,70.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.979,70.503) rectangle (60.399,70.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(9.939,70.443) rectangle (10.359,70.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.159,70.443) rectangle (60.579,70.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.399,70.323) rectangle (60.819,69.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.579,70.263) rectangle (60.999,69.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.819,70.203) rectangle (61.239,69.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(10.119,70.143) rectangle (10.539,69.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.999,70.143) rectangle (61.419,69.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.239,70.023) rectangle (61.659,69.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.419,69.963) rectangle (61.839,69.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.659,69.903) rectangle (62.079,69.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.839,69.843) rectangle (62.259,69.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(10.239,69.783) rectangle (10.659,69.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.019,69.723) rectangle (62.439,69.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.259,69.663) rectangle (62.679,69.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.439,69.603) rectangle (62.859,69.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.219,69.603) rectangle (24.639,69.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.679,69.543) rectangle (63.099,69.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(10.419,69.483) rectangle (10.839,69.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.859,69.423) rectangle (63.279,69.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.099,69.363) rectangle (63.519,68.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.279,69.303) rectangle (63.699,68.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.519,69.243) rectangle (63.939,68.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(10.599,69.123) rectangle (11.019,68.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.699,69.123) rectangle (64.119,68.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.939,69.063) rectangle (64.359,68.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.119,69.003) rectangle (64.539,68.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.359,68.883) rectangle (64.779,68.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(10.719,68.823) rectangle (11.139,68.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.539,68.823) rectangle (64.959,68.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.719,68.763) rectangle (65.139,68.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.959,68.703) rectangle (65.379,68.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.139,68.583) rectangle (65.559,68.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.379,68.523) rectangle (65.799,68.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(10.899,68.463) rectangle (11.319,68.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.559,68.463) rectangle (65.979,68.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.779,68.463) rectangle (26.199,68.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.799,68.343) rectangle (66.219,67.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.979,68.283) rectangle (66.399,67.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.219,68.223) rectangle (66.639,67.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.019,68.163) rectangle (11.439,67.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.399,68.103) rectangle (66.819,67.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.639,68.043) rectangle (67.059,67.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.819,67.983) rectangle (67.239,67.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.999,67.863) rectangle (67.419,67.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.199,67.803) rectangle (11.619,67.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.239,67.803) rectangle (67.659,67.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.419,67.743) rectangle (67.839,67.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.659,67.623) rectangle (68.079,67.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.839,67.563) rectangle (68.259,67.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.379,67.503) rectangle (11.799,67.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.079,67.503) rectangle (68.499,67.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.259,67.383) rectangle (68.679,66.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.499,67.323) rectangle (68.919,66.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.679,67.263) rectangle (69.099,66.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.499,67.143) rectangle (11.919,66.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.859,67.143) rectangle (69.279,66.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.099,67.083) rectangle (69.519,66.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.279,67.023) rectangle (69.699,66.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.519,66.903) rectangle (69.939,66.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.679,66.843) rectangle (12.099,66.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.699,66.843) rectangle (70.119,66.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.939,66.783) rectangle (70.359,66.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.119,66.663) rectangle (70.539,66.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.299,66.603) rectangle (70.719,66.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.539,66.543) rectangle (70.959,66.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.859,66.483) rectangle (12.279,66.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.719,66.423) rectangle (71.139,66.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.959,66.363) rectangle (71.379,65.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.139,66.243) rectangle (71.559,65.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.039,66.183) rectangle (12.459,65.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.379,66.183) rectangle (71.799,65.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.559,66.123) rectangle (71.979,65.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.739,66.003) rectangle (72.159,65.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.979,65.943) rectangle (72.399,65.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.159,65.823) rectangle (12.579,65.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.159,65.823) rectangle (72.579,65.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.399,65.763) rectangle (72.819,65.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.579,65.703) rectangle (72.999,65.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.819,65.583) rectangle (73.239,65.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.339,65.523) rectangle (12.759,65.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.999,65.523) rectangle (73.419,65.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.179,65.403) rectangle (73.599,64.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.419,65.343) rectangle (73.839,64.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.599,65.283) rectangle (74.019,64.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.519,65.223) rectangle (12.939,64.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.839,65.163) rectangle (74.259,64.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.019,65.103) rectangle (74.439,64.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.199,64.983) rectangle (74.619,64.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.439,64.923) rectangle (74.859,64.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.639,64.863) rectangle (13.059,64.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.619,64.863) rectangle (75.039,64.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.859,64.743) rectangle (75.279,64.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.039,64.683) rectangle (75.459,64.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.819,64.563) rectangle (13.239,64.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.219,64.563) rectangle (75.639,64.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.459,64.503) rectangle (75.879,64.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.639,64.383) rectangle (76.059,63.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.879,64.323) rectangle (76.299,63.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.999,64.203) rectangle (13.419,63.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(76.059,64.203) rectangle (76.479,63.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(76.239,64.143) rectangle (76.659,63.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(76.479,64.083) rectangle (76.899,63.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(76.659,63.963) rectangle (77.079,63.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.179,63.903) rectangle (13.599,63.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(76.899,63.903) rectangle (77.319,63.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(77.079,63.783) rectangle (77.499,63.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.559,63.783) rectangle (32.979,63.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(77.259,63.723) rectangle (77.679,63.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.359,63.603) rectangle (13.779,63.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(77.499,63.603) rectangle (77.919,63.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(77.679,63.543) rectangle (78.099,63.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(77.919,63.423) rectangle (78.339,63.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(78.099,63.363) rectangle (78.519,62.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.479,63.243) rectangle (13.899,62.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(78.279,63.243) rectangle (78.699,62.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(78.519,63.183) rectangle (78.939,62.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(78.699,63.063) rectangle (79.119,62.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(78.939,63.003) rectangle (79.359,62.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.659,62.943) rectangle (14.079,62.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.119,62.883) rectangle (79.539,62.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.299,62.823) rectangle (79.719,62.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.539,62.703) rectangle (79.959,62.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.839,62.643) rectangle (14.259,62.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.719,62.643) rectangle (80.139,62.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.179,62.643) rectangle (34.599,62.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.959,62.523) rectangle (80.379,62.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(80.139,62.463) rectangle (80.559,62.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(80.319,62.343) rectangle (80.739,61.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.019,62.283) rectangle (14.439,61.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(80.559,62.283) rectangle (80.979,61.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(80.739,62.163) rectangle (81.159,61.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(80.919,62.103) rectangle (81.339,61.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.199,61.983) rectangle (14.619,61.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(81.159,61.983) rectangle (81.579,61.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(81.339,61.923) rectangle (81.759,61.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(81.579,61.803) rectangle (81.999,61.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(81.759,61.743) rectangle (82.179,61.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.319,61.683) rectangle (14.739,61.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(81.939,61.623) rectangle (82.359,61.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(82.179,61.563) rectangle (82.599,61.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.799,61.503) rectangle (36.219,61.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(82.359,61.443) rectangle (82.779,61.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(82.539,61.383) rectangle (82.959,60.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.499,61.323) rectangle (14.919,60.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(82.779,61.263) rectangle (83.199,60.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(82.959,61.143) rectangle (83.379,60.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.199,61.083) rectangle (83.619,60.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.679,61.023) rectangle (15.099,60.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.379,60.963) rectangle (83.799,60.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.559,60.903) rectangle (83.979,60.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.799,60.783) rectangle (84.219,60.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.859,60.723) rectangle (15.279,60.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.979,60.723) rectangle (84.399,60.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.159,60.603) rectangle (84.579,60.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.399,60.543) rectangle (84.819,60.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.579,60.423) rectangle (84.999,60.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.039,60.363) rectangle (15.459,59.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.419,60.363) rectangle (37.839,59.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.759,60.303) rectangle (85.179,59.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.999,60.243) rectangle (85.419,59.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(85.179,60.123) rectangle (85.599,59.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.219,60.063) rectangle (15.639,59.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(85.359,60.063) rectangle (85.779,59.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(85.599,59.943) rectangle (86.019,59.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(85.779,59.883) rectangle (86.199,59.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.399,59.763) rectangle (15.819,59.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.019,59.763) rectangle (86.439,59.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.199,59.643) rectangle (86.619,59.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.379,59.583) rectangle (86.799,59.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.619,59.463) rectangle (87.039,59.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.579,59.403) rectangle (15.999,58.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.799,59.403) rectangle (87.219,58.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.979,59.283) rectangle (87.399,58.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.039,59.223) rectangle (39.459,58.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.219,59.163) rectangle (87.639,58.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.759,59.103) rectangle (16.179,58.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.399,59.103) rectangle (87.819,58.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.579,58.983) rectangle (87.999,58.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.819,58.923) rectangle (88.239,58.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.879,58.803) rectangle (16.299,58.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.999,58.803) rectangle (88.419,58.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(88.179,58.683) rectangle (88.599,58.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(88.419,58.623) rectangle (88.839,58.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.059,58.503) rectangle (16.479,58.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(88.599,58.503) rectangle (89.019,58.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(88.779,58.383) rectangle (89.199,57.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.019,58.323) rectangle (89.439,57.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.199,58.203) rectangle (89.619,57.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.239,58.143) rectangle (16.659,57.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.379,58.083) rectangle (89.799,57.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.599,58.083) rectangle (41.019,57.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.619,58.023) rectangle (90.039,57.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.799,57.903) rectangle (90.219,57.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.419,57.843) rectangle (16.839,57.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.979,57.843) rectangle (90.399,57.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.219,57.723) rectangle (90.639,57.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.399,57.603) rectangle (90.819,57.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.599,57.543) rectangle (17.019,57.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.579,57.543) rectangle (90.999,57.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.819,57.423) rectangle (91.239,57.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.999,57.303) rectangle (91.419,56.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.779,57.243) rectangle (17.199,56.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(91.179,57.243) rectangle (91.599,56.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(91.419,57.123) rectangle (91.839,56.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(91.599,57.003) rectangle (92.019,56.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(91.779,56.943) rectangle (92.199,56.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.219,56.943) rectangle (42.639,56.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.959,56.883) rectangle (17.379,56.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(92.019,56.823) rectangle (92.439,56.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(92.199,56.703) rectangle (92.619,56.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(92.379,56.643) rectangle (92.799,56.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.139,56.583) rectangle (17.559,56.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(92.619,56.523) rectangle (93.039,56.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(92.799,56.403) rectangle (93.219,55.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(92.979,56.343) rectangle (93.399,55.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.319,56.283) rectangle (17.739,55.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(93.219,56.223) rectangle (93.639,55.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(93.399,56.103) rectangle (93.819,55.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.499,55.983) rectangle (17.919,55.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(93.579,55.983) rectangle (93.999,55.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(93.819,55.923) rectangle (94.239,55.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(93.999,55.803) rectangle (94.419,55.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.839,55.803) rectangle (44.259,55.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.679,55.683) rectangle (18.099,55.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.179,55.683) rectangle (94.599,55.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.419,55.623) rectangle (94.839,55.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.599,55.503) rectangle (95.019,55.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.779,55.383) rectangle (95.199,54.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.859,55.323) rectangle (18.279,54.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.959,55.263) rectangle (95.379,54.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.199,55.203) rectangle (95.619,54.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.379,55.083) rectangle (95.799,54.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.039,55.023) rectangle (18.459,54.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.559,54.963) rectangle (95.979,54.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.799,54.903) rectangle (96.219,54.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.979,54.783) rectangle (96.399,54.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.219,54.723) rectangle (18.639,54.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.159,54.663) rectangle (96.579,54.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.459,54.603) rectangle (45.879,54.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.399,54.543) rectangle (96.819,54.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.579,54.483) rectangle (96.999,54.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.459,54.423) rectangle (18.879,54.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.759,54.363) rectangle (97.179,53.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.939,54.243) rectangle (97.359,53.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.639,54.123) rectangle (19.059,53.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.179,54.123) rectangle (97.599,53.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.359,54.063) rectangle (97.779,53.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.539,53.943) rectangle (97.959,53.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.779,53.823) rectangle (98.199,53.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.819,53.763) rectangle (19.239,53.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.959,53.703) rectangle (98.379,53.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(98.139,53.643) rectangle (98.559,53.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(98.379,53.523) rectangle (98.799,53.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.999,53.463) rectangle (19.419,53.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.079,53.463) rectangle (47.499,53.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(98.559,53.403) rectangle (98.979,52.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(98.739,53.283) rectangle (99.159,52.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.179,53.163) rectangle (19.599,52.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(98.919,53.163) rectangle (99.339,52.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.159,53.103) rectangle (99.579,52.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.339,52.983) rectangle (99.759,52.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.359,52.863) rectangle (19.779,52.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.519,52.863) rectangle (99.939,52.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.759,52.743) rectangle (100.179,52.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.939,52.683) rectangle (100.359,52.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.539,52.563) rectangle (19.959,52.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(100.119,52.563) rectangle (100.539,52.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(100.299,52.443) rectangle (100.719,52.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(100.539,52.323) rectangle (100.959,51.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.719,52.263) rectangle (20.139,51.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(100.719,52.203) rectangle (101.139,51.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(100.899,52.143) rectangle (101.319,51.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.139,52.023) rectangle (101.559,51.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.899,51.963) rectangle (20.319,51.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.319,51.903) rectangle (101.739,51.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.499,51.783) rectangle (101.919,51.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.139,51.663) rectangle (20.559,51.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.679,51.663) rectangle (102.099,51.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.919,51.543) rectangle (102.339,51.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.099,51.483) rectangle (102.519,51.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.279,51.363) rectangle (102.699,50.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.319,51.303) rectangle (20.739,50.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.459,51.243) rectangle (102.879,50.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.699,51.123) rectangle (103.119,50.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.499,51.003) rectangle (20.919,50.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.879,51.003) rectangle (103.299,50.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(103.059,50.883) rectangle (103.479,50.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(103.299,50.823) rectangle (103.719,50.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.679,50.703) rectangle (21.099,50.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(103.479,50.703) rectangle (103.899,50.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(103.659,50.583) rectangle (104.079,50.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.859,50.403) rectangle (21.279,49.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.039,50.103) rectangle (21.459,49.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.279,49.803) rectangle (21.699,49.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.459,49.503) rectangle (21.879,49.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.639,49.203) rectangle (22.059,48.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.819,48.903) rectangle (22.239,48.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.059,48.603) rectangle (22.479,48.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.239,48.303) rectangle (22.659,47.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.419,48.003) rectangle (22.839,47.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.659,47.703) rectangle (23.079,47.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.839,47.403) rectangle (23.259,46.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.019,47.103) rectangle (23.439,46.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.199,46.803) rectangle (23.619,46.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.439,46.503) rectangle (23.859,46.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.619,46.203) rectangle (24.039,45.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.959,45.723) -- (103.899,45.723)  -- (103.899,46.143)  -- (79.959,46.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.799,45.903) rectangle (24.219,45.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.039,45.603) rectangle (24.459,45.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.219,45.303) rectangle (24.639,44.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.459,45.003) rectangle (24.879,44.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.639,44.703) rectangle (25.059,44.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.819,44.403) rectangle (25.239,43.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.059,44.103) rectangle (25.479,43.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.239,43.803) rectangle (25.659,43.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.479,43.503) rectangle (25.899,43.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.659,43.203) rectangle (26.079,42.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.839,42.963) rectangle (26.259,42.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.079,42.663) rectangle (26.499,42.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.259,42.363) rectangle (26.679,41.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.499,42.063) rectangle (26.919,41.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.679,41.763) rectangle (27.099,41.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.919,41.463) rectangle (27.339,41.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.099,41.163) rectangle (27.519,40.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.339,40.863) rectangle (27.759,40.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.519,40.623) rectangle (27.939,40.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(111.279,40.383) rectangle (111.699,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.759,40.323) rectangle (28.179,39.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.939,40.023) rectangle (28.359,39.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.179,39.723) rectangle (28.599,39.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.419,39.423) rectangle (28.839,39.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.599,39.123) rectangle (29.019,38.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.459,38.943) rectangle (57.879,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.839,38.883) rectangle (29.259,38.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.019,38.583) rectangle (29.439,38.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.259,38.283) rectangle (29.679,37.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.439,37.983) rectangle (29.859,37.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.679,37.683) rectangle (30.099,37.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.919,37.443) rectangle (30.339,37.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.099,37.143) rectangle (30.519,36.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.339,36.843) rectangle (30.759,36.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.579,36.543) rectangle (30.999,36.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.759,36.303) rectangle (31.179,35.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.999,36.003) rectangle (31.419,35.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.239,35.703) rectangle (31.659,35.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.419,35.463) rectangle (31.839,35.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.659,35.163) rectangle (32.079,34.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.899,34.863) rectangle (32.319,34.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.139,34.563) rectangle (32.559,34.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.319,34.323) rectangle (32.739,33.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.559,34.023) rectangle (32.979,33.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.799,33.723) rectangle (33.219,33.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.039,33.483) rectangle (33.459,33.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.219,33.183) rectangle (33.639,32.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.459,32.883) rectangle (33.879,32.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.699,32.643) rectangle (34.119,32.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.939,32.343) rectangle (34.359,31.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.179,32.043) rectangle (34.599,31.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.359,31.803) rectangle (34.779,31.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.599,31.503) rectangle (35.019,31.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.839,31.263) rectangle (35.259,30.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.079,30.963) rectangle (35.499,30.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.319,30.663) rectangle (35.739,30.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.559,30.423) rectangle (35.979,30.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.799,30.123) rectangle (36.219,29.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.979,29.883) rectangle (36.399,29.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.219,29.583) rectangle (36.639,29.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.459,29.343) rectangle (36.879,28.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.699,29.043) rectangle (37.119,28.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.939,28.743) rectangle (37.359,28.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.179,28.503) rectangle (37.599,28.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.419,28.203) rectangle (37.839,27.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.659,27.963) rectangle (38.079,27.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.899,27.663) rectangle (38.319,27.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.139,27.423) rectangle (38.559,27.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.379,27.123) rectangle (38.799,26.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.619,26.883) rectangle (39.039,26.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.859,26.583) rectangle (39.279,26.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.099,26.343) rectangle (39.519,25.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.339,26.043) rectangle (39.759,25.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.579,25.803) rectangle (39.999,25.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.819,25.503) rectangle (40.239,25.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.059,25.263) rectangle (40.479,24.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.299,25.023) rectangle (40.719,24.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.539,24.723) rectangle (40.959,24.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.839,24.483) rectangle (41.259,24.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.079,24.183) rectangle (41.499,23.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.319,23.943) rectangle (41.739,23.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.559,23.643) rectangle (41.979,23.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.799,23.403) rectangle (42.219,22.983);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.039,23.163) rectangle (42.459,22.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.279,22.863) rectangle (42.699,22.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.519,22.623) rectangle (42.939,22.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.819,22.323) rectangle (43.239,21.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.059,22.083) rectangle (43.479,21.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.299,21.843) rectangle (43.719,21.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.539,21.543) rectangle (43.959,21.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.779,21.303) rectangle (44.199,20.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.079,21.063) rectangle (44.499,20.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.319,20.763) rectangle (44.739,20.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.559,20.523) rectangle (44.979,20.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.799,20.283) rectangle (45.219,19.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.099,19.983) rectangle (45.519,19.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.339,19.743) rectangle (45.759,19.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.579,19.503) rectangle (45.999,19.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.819,19.203) rectangle (46.239,18.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.119,18.963) rectangle (46.539,18.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.359,18.723) rectangle (46.779,18.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.599,18.483) rectangle (47.019,18.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.899,18.183) rectangle (47.319,17.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.139,17.943) rectangle (47.559,17.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.379,17.703) rectangle (47.799,17.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.679,17.463) rectangle (48.099,17.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.919,17.163) rectangle (48.339,16.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.219,16.923) rectangle (48.639,16.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.459,16.683) rectangle (48.879,16.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.699,16.443) rectangle (49.119,16.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.999,16.203) rectangle (49.419,15.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.239,15.903) rectangle (49.659,15.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.099,8.583) rectangle (104.679,8.163);}%
+}
+\]
+commute. The module $M\times _{Z}N$ may be called the \textit{pull-back} of $M$ along $\nu$ (or of $N$
+along $\mu ,\allowbreak $ since the construction is symmetric). `Fiber diagrams'
+\[
+\bookbox{81.407}{52.113}{43.463}{%
+  \bookrun{xycmat10}{9.9626}{66.038}{45.903}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{66.038}{45.903}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{43.443}{M}%
+  \bookrun{cmsy10}{9.9626}{13.660}{43.443}{\char2{}}%
+  \bookrun{cmmi10}{9.9626}{30.038}{43.443}{N}%
+  \bookrun{cmmi10}{9.9626}{69.098}{43.443}{N}%
+  \bookrun{cmmi7}{6.9739}{21.398}{41.943}{Z}%
+  \bookrun{cmmi7}{6.9739}{76.718}{25.623}{\char23{}}%
+  \bookrun{xycmat10}{9.9626}{19.898}{15.723}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{19.898}{15.723}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{73.658}{15.723}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{73.658}{15.723}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{66.878}{8.343}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{66.878}{8.343}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{14.498}{5.883}{M}%
+  \bookrun{cmmi10}{9.9626}{69.878}{5.883}{Z}%
+  \bookrun{cmmi7}{6.9739}{44.378}{2.283}{\char22{}}%
+  \bookpath{draw=none,fill=black!87.20}{(42.158,46.143) rectangle (66.098,45.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.478,40.383) rectangle (73.898,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.658,38.943) rectangle (20.078,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.358,30.543) rectangle (50.138,30.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.358,30.123) rectangle (43.778,24.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.778,30.123) rectangle (50.198,24.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.358,24.123) rectangle (50.138,23.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.298,8.583) rectangle (66.878,8.163);}%
+}
+\]
+
+are commutative, but `even better' than commutative; they are often decorated by
+a square, as shown here. $[\mathsection 6.1,\allowbreak 6.11,\allowbreak \mathsection$IX.1.4]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.11; book page(s) 173.
+\begin{exercise}[6.11]
+$\triangleright$ Define a notion of \textit{fibered} \textit{coproduct} of two $R$-modules $M,\allowbreak N,\allowbreak $ along an
+$R$-module $A,\allowbreak $ in the style of Exercise $6.10$ (and cf. Exercise I.5.12)
+\[
+\bookbox{82.060}{52.954}{13.623}{%
+  \bookrun{cmmi7}{6.9739}{33.700}{46.863}{\char23{}}%
+  \bookrun{xycmat10}{9.9626}{55.600}{43.863}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{55.600}{43.863}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{4.842}{41.343}{A}%
+  \bookrun{cmmi10}{9.9626}{58.660}{41.343}{N}%
+  \bookrun{cmmi7}{6.9739}{0.700}{24.243}{\char22{}}%
+  \bookrun{xycmat10}{9.9626}{8.560}{13.623}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{8.560}{13.623}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{63.220}{13.623}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{63.220}{13.623}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{40.900}{6.243}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{40.900}{6.243}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{3.220}{3.783}{M}%
+  \bookrun{cmmi10}{9.9626}{43.960}{3.783}{M}%
+  \bookrun{cmsy10}{9.9626}{56.920}{3.783}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{73.360}{3.783}{N}%
+  \bookrun{cmmi7}{6.9739}{64.660}{2.283}{A}%
+  \bookpath{draw=none,fill=black!87.20}{(15.340,44.043) rectangle (55.600,43.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.380,38.283) rectangle (8.800,13.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.040,38.283) rectangle (63.460,13.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.020,6.483) rectangle (40.960,6.063);}%
+}
+\]
+Prove that fibered coproducts exist in $R-\mathsf{Mo}\mathsf{d}.$ The fibered coproduct $M\oplus _{A}N$ is
+called the \textit{push-out} of $M$ along $\nu$ (or of $N$ along $\mu ).[\mathsection 6.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.12; book page(s) 173.
+\begin{exercise}[6.12]
+Prove Proposition $6.2.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.13; book page(s) 173.
+\begin{exercise}[6.13]
+Prove that every homomorphic image of a finitely generated module is finitely
+generated.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.14; book page(s) 173.
+\begin{exercise}[6.14]
+$\triangleright$ Prove that the ideal $(x_{1},\allowbreak x_{2},\allowbreak \ldotp \ldotp \ldotp )$ of the ring $R=\mathbb{Z}[x_{1},\allowbreak x_{2},\allowbreak \ldotp \ldotp \ldotp ]$ is not finitely
+generated (as an ideal, i.e., as an $R$-module). $[\mathsection 6.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.15; book page(s) 173.
+\begin{exercise}[6.15]
+$\triangleright$ Let $R$ be a commutative ring. Prove that a \textit{commutative} $R$-algebra $S$ is
+finitely generated \textit{as} \textit{an} \textit{algebra} over $R$ if and only if it is finitely generated \textit{as} \textit{a}
+\textit{commutative} \textit{algebra} over $R.$ (Cf. $\mathsection 6.5.)[\mathsection 6.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.16; book page(s) 174.
+\begin{exercise}[6.16]
+$\triangleright$ Let $R$ be a ring. A (left-)$R$-module $M$ is \textit{cyclic} if $M=\langle m\rangle$ for some
+\[
+\bookbox{360.049}{24.369}{15.719}{%
+  \bookrun{cmmi10}{9.9626}{0.701}{15.699}{m}%
+  \bookrun{cmsy10}{9.9626}{13.481}{15.699}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{24.221}{15.699}{M}%
+  \bookrun{cmr10}{9.9626}{34.960}{15.699}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{44.560}{15.699}{Pro}%
+  \bookrun{cmr10}{9.9626}{59.921}{15.699}{v}%
+  \bookrun{cmr10}{9.9626}{64.901}{15.699}{e}%
+  \bookrun{cmr10}{9.9626}{73.421}{15.699}{that}%
+  \bookrun{cmr10}{9.9626}{95.789}{15.699}{simple}%
+  \bookrun{cmr10}{9.9626}{127.721}{15.699}{modules}%
+  \bookrun{cmr10}{9.9626}{167.601}{15.699}{\char40{}cf\char46{}}%
+  \bookrun{cmr10}{9.9626}{185.781}{15.699}{Exercise}%
+  \bookrun{cmr10}{9.9626}{225.779}{15.699}{\char53{}\char46{}\char52{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{246.493}{15.699}{are}%
+  \bookrun{cmr10}{9.9626}{263.958}{15.699}{cyclic\char46{}}%
+  \bookrun{cmr10}{9.9626}{297.515}{15.699}{Pro}%
+  \bookrun{cmr10}{9.9626}{312.873}{15.699}{v}%
+  \bookrun{cmr10}{9.9626}{317.853}{15.699}{e}%
+  \bookrun{cmr10}{9.9626}{326.433}{15.699}{that}%
+  \bookrun{cmr10}{9.9626}{348.801}{15.699}{an}%
+  \bookrun{cmsy10}{9.9626}{175.540}{6.159}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.459}{R}%
+  \bookrun{cmr10}{9.9626}{8.320}{3.459}{\char45{}module}%
+  \bookrun{cmmi10}{9.9626}{47.200}{3.459}{M}%
+  \bookrun{cmr10}{9.9626}{61.721}{3.459}{is}%
+  \bookrun{cmr10}{9.9626}{72.223}{3.459}{cyclic}%
+  \bookrun{cmr10}{9.9626}{99.954}{3.459}{if}%
+  \bookrun{cmr10}{9.9626}{109.557}{3.459}{and}%
+  \bookrun{cmr10}{9.9626}{129.374}{3.459}{only}%
+  \bookrun{cmr10}{9.9626}{151.709}{3.459}{if}%
+  \bookrun{cmmi10}{9.9626}{161.261}{3.459}{M}%
+  \bookrun{cmmi10}{9.9626}{186.759}{3.459}{R\char61{}I}%
+  \bookrun{cmr10}{9.9626}{208.300}{3.459}{for}%
+  \bookrun{cmr10}{9.9626}{224.014}{3.459}{some}%
+  \bookrun{cmr10}{9.9626}{249.428}{3.459}{\char40{}left\char45{}\char41{}ideal}%
+  \bookrun{cmmi10}{9.9626}{298.841}{3.459}{I}%
+  \bookrun{cmr10}{9.9626}{304.000}{3.459}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{312.520}{3.459}{Pro}%
+  \bookrun{cmr10}{9.9626}{327.882}{3.459}{v}%
+  \bookrun{cmr10}{9.9626}{332.862}{3.459}{e}%
+  \bookrun{cmr10}{9.9626}{341.082}{3.459}{that}%
+  \bookrun{cmr10}{9.9626}{175.540}{2.979}{\char61{}}%
+}
+\]
+every quotient of a cyclic module is cyclic. $[6.17,\allowbreak \mathsection$VI.4.1]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.17; book page(s) 174.
+\begin{exercise}[6.17]
+\[
+\bookbox{331.465}{14.769}{3.499}{%
+  \bookrun{cmsy10}{9.9626}{189.579}{6.099}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.459}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{10.780}{3.459}{Let}%
+  \bookrun{cmmi10}{9.9626}{28.781}{3.459}{M}%
+  \bookrun{cmr10}{9.9626}{43.000}{3.459}{be}%
+  \bookrun{cmr10}{9.9626}{56.681}{3.459}{a}%
+  \bookrun{cmr10}{9.9626}{65.141}{3.459}{cyclic}%
+  \bookrun{cmmi10}{9.9626}{92.681}{3.459}{R}%
+  \bookrun{cmr10}{9.9626}{100.301}{3.459}{\char45{}module\char44{}}%
+  \bookrun{cmr10}{9.9626}{141.716}{3.459}{so}%
+  \bookrun{cmr10}{9.9626}{154.097}{3.459}{that}%
+  \bookrun{cmmi10}{9.9626}{175.842}{3.459}{M}%
+  \bookrun{cmmi10}{9.9626}{200.319}{3.459}{R\char61{}I}%
+  \bookrun{cmr10}{9.9626}{221.559}{3.459}{for}%
+  \bookrun{cmr10}{9.9626}{236.989}{3.459}{a}%
+  \bookrun{cmr10}{9.9626}{245.389}{3.459}{\char40{}left\char45{}\char41{}ideal}%
+  \bookrun{cmmi10}{9.9626}{294.519}{3.459}{I}%
+  \bookrun{cmr10}{9.9626}{303.159}{3.459}{\char40{}Exer\char45{}}%
+  \bookrun{cmr10}{9.9626}{189.579}{2.979}{\char61{}}%
+}
+\]
+cise $6.16),\allowbreak $ and let $N$ be another $R$-module.
+\[
+\bookbox{285.259}{48.309}{21.319}{%
+  \bookrun{cmsy10}{9.9626}{146.498}{39.639}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{8.441}{36.998}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.400}{36.998}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.751}{36.998}{v}%
+  \bookrun{cmr10}{9.9626}{38.731}{36.998}{e}%
+  \bookrun{cmr10}{9.9626}{46.471}{36.998}{that}%
+  \bookrun{cmr10}{9.9626}{68.082}{36.998}{Hom}%
+  \bookrun{cmr10}{9.9626}{112.238}{36.999}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{116.138}{36.999}{M}%
+  \bookrun{cmmi10}{9.9626}{126.338}{36.999}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{130.778}{36.999}{N}%
+  \bookrun{cmr10}{9.9626}{139.838}{36.999}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{156.998}{36.999}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{161.978}{36.999}{n}%
+  \bookrun{cmsy10}{9.9626}{170.738}{36.999}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{180.158}{36.999}{N}%
+  \bookrun{cmsy10}{9.9626}{190.898}{36.999}{\char106{}}%
+  \bookrun{cmr10}{9.9626}{195.338}{36.999}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{199.238}{36.999}{\char56{}}%
+  \bookrun{cmmi10}{9.9626}{204.758}{36.999}{a}%
+  \bookrun{cmsy10}{9.9626}{212.798}{36.999}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{222.158}{36.999}{I}%
+  \bookrun{cmr10}{9.9626}{227.318}{36.999}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{231.218}{36.999}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{235.658}{36.999}{an}%
+  \bookrun{cmr10}{9.9626}{249.638}{36.999}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{260.198}{36.999}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{265.178}{36.999}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{270.158}{36.999}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{146.498}{36.459}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{88.838}{35.499}{R}%
+  \bookrun{cmr7}{6.9739}{94.898}{35.499}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{97.598}{35.499}{Mod}%
+  \bookrun{cmsy10}{9.9626}{214.659}{23.919}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{8.438}{21.279}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.397}{21.279}{F}%
+  \bookrun{cmr10}{9.9626}{24.037}{21.279}{or}%
+  \bookrun{cmmi10}{9.9626}{36.277}{21.279}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{45.998}{21.279}{b}%
+  \bookrun{cmsy10}{9.9626}{53.017}{21.279}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{62.377}{21.279}{Z}%
+  \bookrun{cmr10}{9.9626}{69.037}{21.279}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{75.157}{21.279}{pro}%
+  \bookrun{cmr10}{9.9626}{89.258}{21.279}{v}%
+  \bookrun{cmr10}{9.9626}{94.238}{21.279}{e}%
+  \bookrun{cmr10}{9.9626}{102.038}{21.279}{that}%
+  \bookrun{cmr10}{9.9626}{123.579}{21.279}{Hom}%
+  \bookrun{cmr10}{9.9626}{153.638}{21.279}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{157.538}{21.279}{Z}%
+  \bookrun{cmmi10}{9.9626}{164.198}{21.279}{\char61{}a}%
+  \bookrun{msbm10}{9.9626}{174.459}{21.279}{Z}%
+  \bookrun{cmmi10}{9.9626}{181.119}{21.279}{\char59{}}%
+  \bookrun{msbm10}{9.9626}{185.559}{21.279}{Z}%
+  \bookrun{cmmi10}{9.9626}{192.219}{21.279}{\char61{}b}%
+  \bookrun{msbm10}{9.9626}{201.459}{21.279}{Z}%
+  \bookrun{cmr10}{9.9626}{208.119}{21.279}{\char41{}}%
+  \bookrun{msbm10}{9.9626}{225.158}{21.279}{Z}%
+  \bookrun{cmmi10}{9.9626}{231.818}{21.279}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{238.478}{21.279}{gcd\char40{}}%
+  \bookrun{cmmi10}{9.9626}{257.259}{21.279}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{266.979}{21.279}{b}%
+  \bookrun{cmr10}{9.9626}{271.239}{21.279}{\char41{}}%
+  \bookrun{msbm10}{9.9626}{275.140}{21.279}{Z}%
+  \bookrun{cmr10}{9.9626}{281.800}{21.279}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{214.659}{20.799}{\char61{}}%
+  \bookrun{cmss8}{6.9739}{144.338}{19.779}{Ab}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char55{}\char46{}\char55{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 6.18; book page(s) 174.
+\begin{exercise}[6.18]
+$\triangleright$ Let $M$ be an $R$-module, and let $N$ be a submodule of $M.$ Prove that if $N$
+and $M/N$ are both finitely generated, then $M$ is finitely generated. $[\mathsection 6.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

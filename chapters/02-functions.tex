@@ -1,13 +1,11 @@
 % !TeX root = ../main.tex
 
-\section{Functions between sets}
+\subsection{Functions between sets}
 
-\subsection{Exercises}
-
-    
+% Source: Aluffi, Chapter I, Exercise 2.1; book page(s) 17.
 \begin{exercise}[2.1]
-   How many different bijections are there between a set $S$ with $n$ elements
-   and itself? 
+$\triangleright$ How many different bijections are there between a set $S$ with $n$ elements
+and itself? [\S II.2.1]
 \end{exercise}
 
 \begin{solution}
@@ -31,9 +29,12 @@
     as there are labelings of $S$ by $T$, namely $n!$.
 \end{solution}
 
+% Source: Aluffi, Chapter I, Exercise 2.2; book page(s) 17.
 \begin{exercise}[2.2]
-    Assume $A \neq \emptyset$, and let $f: A \to B$ be a function. 
-    Then $f$ has a right-inverse iff it is surjective.
+$\triangleright$ Prove statement (2) in Proposition 2.1. You may assume that given a family
+of disjoint nonempty subsets of a set, there is a way to choose one element in each
+member of the family\footnote{This (reasonable) statement is the \textit{axiom of choice}; cf. \S V.3.}.
+[\S2.5, V.3.3]
 \end{exercise}
 
 \begin{solution}
@@ -51,10 +52,12 @@
     between different choices for a).
 \end{solution}
 
+% Source: Aluffi, Chapter I, Exercise 2.3; book page(s) 17.
 \begin{exercise}[2.3]
-    Prove that the inverse of a bijection is a bijection and that the
-    composition of two bijections is a bijection.
+Prove that the inverse of a bijection is a bijection and that the composition
+of two bijections is a bijection.
 \end{exercise}
+
 \begin{solution}
     Let $f:A\to B$ be a bijection, with inverse $f^{-1}:B\to A$
     defined in the standard way. We first show that $f^{-1}$ is
@@ -75,8 +78,10 @@
 
 \end{solution}
 
+% Source: Aluffi, Chapter I, Exercise 2.4; book page(s) 17.
 \begin{exercise}[2.4]
-    Prove that 'isomorphism' is an equivalence relation on any set of sets.        
+$\triangleright$ Prove that `isomorphism' is an equivalence relation (on any set of sets).
+[\S4.1]
 \end{exercise}
 
 \begin{solution}
@@ -90,22 +95,11 @@
     
 \end{solution}
 
-\begin{exercise}[2.4]
-    Explain how any function $f:A \to B$ determines a section of $\pi_A$.
-\end{exercise}
-
-\begin{solution}
-    Recall that $\pi_A: A \times B \to A$ is defined by $\pi_A((a,b)) = a$, and
-    that a section is a right inverse of a surjection. For any $f: A \to B$ we
-    can define such a section $\phi_A : A \to A \times B$ as $\phi_A(a) = (a,
-    f(a))$. And  $\phi_A$ is a right inverse of $\pi_A$, because $\forall a \in A$
-    \[
-        \pi_A(\phi_A(a)) = \pi_A(a, f(a)) = a
-    \]
-\end{solution}
-
+% Source: Aluffi, Chapter I, Exercise 2.5; book page(s) 17.
 \begin{exercise}[2.5]
-     
+$\triangleright$ Formulate a notion of epimorphism, in the style of the notion of monomorphism
+seen in \S2.6, and prove a result analogous to Proposition 2.3, for epimorphisms
+and surjections. [\S2.6, \S4.2]
 \end{exercise}
 
 \begin{solution}
@@ -180,3 +174,69 @@
     so $f$ is not an epimorphism
     
 \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 2.6; book page(s) 17.
+\begin{exercise}[2.6]
+With notation as in Example 2.4, explain how any function $f\colon A\to B$
+determines a section of $\pi_A$.
+\end{exercise}
+
+\begin{solution}
+    Recall that $\pi_A: A \times B \to A$ is defined by $\pi_A((a,b)) = a$, and
+    that a section is a right inverse of a surjection. For any $f: A \to B$ we
+    can define such a section $\phi_A : A \to A \times B$ as $\phi_A(a) = (a,
+    f(a))$. And  $\phi_A$ is a right inverse of $\pi_A$, because $\forall a \in A$
+    \[
+        \pi_A(\phi_A(a)) = \pi_A(a, f(a)) = a
+    \]
+\end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 2.7; book page(s) 17.
+\begin{exercise}[2.7]
+Let $f\colon A\to B$ be any function. Prove that the graph $\Gamma_f$ of $f$ is isomorphic
+to $A$.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 2.8; book page(s) 17.
+\begin{exercise}[2.8]
+Describe as explicitly as you can all terms in the canonical decomposition
+(cf. \S2.8) of the function $\R\to\C$ defined by $r\mapsto e^{2\pi i r}$.
+(This exercise matches one assigned previously. Which one?)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 2.9; book page(s) 17.
+\begin{exercise}[2.9]
+$\triangleright$ Show that if $A'\cong A''$ and $B'\cong B''$, and further
+$A'\cap B'=\varnothing$ and $A''\cap B''=\varnothing$, then
+$A'\cup B'\cong A''\cup B''$. Conclude that the operation $A\amalg B$
+(as described in \S1.4) is well-defined \textit{up to isomorphism} (cf. \S2.9). [\S2.9, 5.7]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 2.10; book page(s) 17.
+\begin{exercise}[2.10]
+$\triangleright$ Show that if $A$ and $B$ are finite sets, then $|B^A|=|B|^{|A|}$.
+[\S2.1, 2.11, \S II.4.1]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 2.11; book page(s) 18.
+\begin{exercise}[2.11]
+$\triangleright$ In view of Exercise 2.10, it is not unreasonable to use $2^A$ to denote the set
+of functions from an arbitrary set $A$ to a set with $2$ elements (say $\{0,1\}$).
+Prove that there is a bijection between $2^A$ and the \textit{power set} of $A$ (cf. \S1.2).
+[\S1.2, III.2.3]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

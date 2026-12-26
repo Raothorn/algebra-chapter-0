@@ -1,0 +1,811 @@
+% !TeX root = ../../main.tex
+
+\subsection{Projective and injective modules and the Ext functors}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.1; book page(s) 555.
+\begin{exercise}[6.1]
+$\triangleright$ Prove that an $R$-module $P$ is projective if and only if every epimorphism
+$M\rightarrow P$ splits and $Q$ is injective if and only if every monomorphism $Q\rightarrow M$ splits.
+\[
+\bookbox{24.079}{11.649}{2.938}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char54{}\char46{}\char49{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.2; book page(s) 555.
+\begin{exercise}[6.2]
+Prove that the result of Proposition $5.13$ holds more generally whenever $P$ is
+a \textit{projective} module.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.3; book page(s) 555.
+\begin{exercise}[6.3]
+$\neg$ Prove that an $R$-linear map $A\rightarrow B$ is injective if and only if the induced
+map $\mathrm{Ho}\mathrm{m}_{R}(B,\allowbreak Q)\rightarrow \mathrm{Ho}\mathrm{m}_{R}(A,\allowbreak Q)$ is surjective for all \textit{injective} modules $Q.$ (Hint:
+$R-\mathsf{Mo}\mathsf{d}$ has enough injectives.) This strengthens the result of Exercise $5.2.[6.7]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.4; book page(s) 555.
+\begin{exercise}[6.4]
+\[
+\bookbox{337.567}{21.393}{5.263}{%
+  \bookrun{cmex10}{9.9626}{227.920}{12.723}{\char76{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{5.224}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{10.240}{5.224}{Let}%
+  \bookrun{cmsy10}{9.9626}{27.701}{5.224}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{32.681}{5.224}{P}%
+  \bookrun{cmsy10}{9.9626}{42.400}{5.223}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{63.100}{5.223}{be}%
+  \bookrun{cmr10}{9.9626}{76.240}{5.223}{a}%
+  \bookrun{cmr10}{9.9626}{84.161}{5.223}{family}%
+  \bookrun{cmr10}{9.9626}{114.229}{5.223}{of}%
+  \bookrun{cmmi10}{9.9626}{125.200}{5.223}{R}%
+  \bookrun{cmr10}{9.9626}{132.821}{5.223}{\char45{}modules\char46{}}%
+  \bookrun{cmr10}{9.9626}{179.010}{5.223}{Pro}%
+  \bookrun{cmr10}{9.9626}{194.365}{5.223}{v}%
+  \bookrun{cmr10}{9.9626}{199.345}{5.223}{e}%
+  \bookrun{cmr10}{9.9626}{206.785}{5.223}{that}%
+  \bookrun{cmmi10}{9.9626}{243.940}{5.223}{P}%
+  \bookrun{cmr10}{9.9626}{256.600}{5.223}{is}%
+  \bookrun{cmr10}{9.9626}{266.263}{5.223}{pro}%
+  \bookrun{cmr10}{9.9626}{281.216}{5.223}{jectiv}%
+  \bookrun{cmr10}{9.9626}{304.745}{5.223}{e}%
+  \bookrun{cmr10}{9.9626}{312.064}{5.223}{if}%
+  \bookrun{cmr10}{9.9626}{320.824}{5.223}{and}%
+  \bookrun{cmmi7}{6.9739}{39.100}{3.723}{i}%
+  \bookrun{cmmi7}{6.9739}{47.380}{3.723}{i}%
+  \bookrun{cmsy7}{6.9739}{50.200}{3.723}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{55.540}{3.723}{I}%
+  \bookrun{cmmi7}{6.9739}{250.360}{3.723}{i}%
+  \bookrun{cmmi7}{6.9739}{238.960}{2.283}{i}%
+}
+\]
+only if each $P_{i}$ is projective. [IX.5.4]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.5; book page(s) 555.
+\begin{exercise}[6.5]
+Prove that the dual of a finitely generated projective module is projective.
+Prove that finitely generated projective modules are reflexive (that is, isomorphic
+to their biduals).
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.6; book page(s) 555.
+\begin{exercise}[6.6]
+$\neg$ If $f:S\rightarrow R$ is a ring homomorphism and $P$ is a projective $S$-module, then
+$f^{\ast }(P)$ is a projective $R$-module. $[\mathsection 6.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.7; book page(s) 555.
+\begin{exercise}[6.7]
+$\triangleright$ Give a proof of the fact that projective modules are flat, using adjunction.
+(Hint: $R-\mathsf{Mo}\mathsf{d}$ has enough injectives, and Exercise $6.3.)[\mathsection 6.2,\allowbreak 6.8]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.8; book page(s) 555.
+\begin{exercise}[6.8]
+Prove that Exercises $2.24$ and $6.7$ together imply the result of Exercise VI.5.5.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.9; book page(s) 555.
+\begin{exercise}[6.9]
+Prove that vector spaces are flat, injective, and projective. (Try to do this
+directly, without invoking Baer's criterion.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.10; book page(s) 555.
+\begin{exercise}[6.10]
+Prove that a finitely generated module over a PID is free if and only if it is
+projective if and only if it is flat. (Do this `by hand', without invoking Exercise $6.12.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.11; book page(s) 556.
+\begin{exercise}[6.11]
+$\neg$ Prove that a finitely generated module over a local ring is projective if and
+only if it is free. (You have already done this, in Exercise VI.5.5.)
+Besides PIDs and local rings, there are other classes of rings for which projective and free modules coincide. Topological considerations suggested to Serre that
+projective modules over a polynomial ring over a field should necessarily be free,
+but it took two decades to prove that this is indeed the case. $[6.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.12; book page(s) 556.
+\begin{exercise}[6.12]
+$\neg$ An $R$-module $M$ is `locally free' if $M_{\mathfrak{p}}$ is free as an $R_{\mathfrak{p}}$-module for every
+prime ideal $\mathfrak{p}$ of $R.$
+Prove that a finitely generated module over a Noetherian ring is locally free if
+and only if it is projective if and only if it is flat. (Use the results of Exercises $2.24$
+and $6.11.)$
+The hypothesis of finite generation is necessary (cf. Exercise $6.13).[6.10]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.13; book page(s) 556.
+\begin{exercise}[6.13]
+$\neg$ Prove that $\mathbb{Q}$ is flat, but not projective, as a $\mathbb{Z}$-module. $[6.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.14; book page(s) 556.
+\begin{exercise}[6.14]
+$\triangleright$ Prove that a module over a PID is injective if and only if it is divisible.
+(Use Baer's criterion.) $[\mathsection 6.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.15; book page(s) 556.
+\begin{exercise}[6.15]
+\[
+\bookbox{359.998}{36.873}{16.063}{%
+  \bookrun{cmmi10}{9.9626}{28.361}{28.203}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{35.801}{28.203}{Pro}%
+  \bookrun{cmr10}{9.9626}{51.152}{28.203}{v}%
+  \bookrun{cmr10}{9.9626}{56.132}{28.203}{e}%
+  \bookrun{cmr10}{9.9626}{62.972}{28.203}{that}%
+  \bookrun{cmmi10}{9.9626}{83.682}{28.203}{Q}%
+  \bookrun{cmsy10}{9.9626}{96.399}{28.203}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{104.559}{28.203}{Q}%
+  \bookrun{cmr10}{9.9626}{119.319}{28.203}{is}%
+  \bookrun{cmr10}{9.9626}{128.442}{28.203}{injectiv}%
+  \bookrun{cmr10}{9.9626}{160.242}{28.203}{e}%
+  \bookrun{cmr10}{9.9626}{167.022}{28.203}{if}%
+  \bookrun{cmr10}{9.9626}{175.242}{28.203}{and}%
+  \bookrun{cmr10}{9.9626}{193.734}{28.203}{only}%
+  \bookrun{cmr10}{9.9626}{214.694}{28.203}{if}%
+  \bookrun{cmmi10}{9.9626}{222.940}{28.203}{Q}%
+  \bookrun{cmr10}{9.9626}{235.299}{28.203}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{240.639}{28.203}{Q}%
+  \bookrun{cmr10}{9.9626}{255.399}{28.203}{are}%
+  \bookrun{cmr10}{9.9626}{271.134}{28.203}{both}%
+  \bookrun{cmr10}{9.9626}{293.739}{28.203}{injectiv}%
+  \bookrun{cmr10}{9.9626}{325.572}{28.203}{e\char46{}}%
+  \bookrun{cmr10}{9.9626}{336.845}{28.203}{More}%
+  \bookrun{cmr7}{6.9739}{91.539}{26.703}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{112.419}{26.703}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{230.799}{26.703}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{248.499}{26.703}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{275.139}{23.463}{\char81{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{16.023}{generally}%
+  \bookrun{cmr10}{9.9626}{38.925}{16.023}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{44.986}{16.023}{pro}%
+  \bookrun{cmr10}{9.9626}{59.086}{16.023}{v}%
+  \bookrun{cmr10}{9.9626}{64.066}{16.023}{e}%
+  \bookrun{cmr10}{9.9626}{71.806}{16.023}{that}%
+  \bookrun{cmr10}{9.9626}{93.334}{16.023}{if}%
+  \bookrun{cmsy10}{9.9626}{102.461}{16.023}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{107.441}{16.023}{Q}%
+  \bookrun{cmsy10}{9.9626}{118.659}{16.023}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{139.659}{16.023}{is}%
+  \bookrun{cmr10}{9.9626}{149.676}{16.023}{a}%
+  \bookrun{cmr10}{9.9626}{157.956}{16.023}{family}%
+  \bookrun{cmr10}{9.9626}{188.328}{16.023}{of}%
+  \bookrun{cmmi10}{9.9626}{199.660}{16.023}{R}%
+  \bookrun{cmr10}{9.9626}{207.280}{16.023}{\char45{}modules\char44{}}%
+  \bookrun{cmr10}{9.9626}{252.481}{16.023}{then}%
+  \bookrun{cmmi10}{9.9626}{289.479}{16.023}{Q}%
+  \bookrun{cmr10}{9.9626}{303.999}{16.023}{is}%
+  \bookrun{cmr10}{9.9626}{313.966}{16.023}{injectiv}%
+  \bookrun{cmr10}{9.9626}{345.802}{16.023}{e}%
+  \bookrun{cmr10}{9.9626}{353.482}{16.023}{if}%
+  \bookrun{cmmi7}{6.9739}{115.299}{14.523}{i}%
+  \bookrun{cmmi7}{6.9739}{123.639}{14.523}{i}%
+  \bookrun{cmsy7}{6.9739}{126.459}{14.523}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{131.800}{14.523}{I}%
+  \bookrun{cmmi7}{6.9739}{297.339}{14.523}{i}%
+  \bookrun{cmmi7}{6.9739}{284.499}{13.023}{i}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{and}%
+  \bookrun{cmr10}{9.9626}{20.023}{3.783}{only}%
+  \bookrun{cmr10}{9.9626}{41.924}{3.783}{if}%
+  \bookrun{cmr10}{9.9626}{51.043}{3.783}{eac}%
+  \bookrun{cmr10}{9.9626}{64.602}{3.783}{h}%
+  \bookrun{cmmi10}{9.9626}{73.481}{3.783}{Q}%
+  \bookrun{cmr10}{9.9626}{87.999}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{97.968}{3.783}{injectiv}%
+  \bookrun{cmr10}{9.9626}{129.818}{3.783}{e\char46{}}%
+  \bookrun{cmr10}{9.9626}{141.451}{3.783}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{144.219}{3.783}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{148.658}{3.783}{\char54{}\char46{}\char51{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{167.450}{3.783}{IX\char46{}\char53{}\char46{}\char52{}\char93{}}%
+  \bookrun{cmmi7}{6.9739}{81.339}{2.283}{i}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.16; book page(s) 556.
+\begin{exercise}[6.16]
+Prove that $\mathbb{Z}\oplus \mathbb{Q}$ is flat as a $\mathbb{Z}$-module but neither projective nor injective.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.17; book page(s) 556.
+\begin{exercise}[6.17]
+\[
+\bookbox{360.056}{28.533}{17.223}{%
+  \bookrun{cmr7}{6.9739}{171.279}{21.543}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{143.619}{19.863}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{29.678}{17.224}{Pro}%
+  \bookrun{cmr10}{9.9626}{45.028}{17.224}{v}%
+  \bookrun{cmr10}{9.9626}{50.009}{17.224}{e}%
+  \bookrun{cmr10}{9.9626}{58.529}{17.224}{that}%
+  \bookrun{cmr10}{9.9626}{80.860}{17.224}{Hom}%
+  \bookrun{cmr10}{9.9626}{108.099}{17.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{111.999}{17.223}{M}%
+  \bookrun{cmmi10}{9.9626}{122.199}{17.223}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{126.639}{17.223}{N}%
+  \bookrun{cmr10}{9.9626}{135.699}{17.223}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{155.379}{17.223}{Ext}%
+  \bookrun{cmr10}{9.9626}{177.819}{17.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{181.719}{17.223}{M}%
+  \bookrun{cmmi10}{9.9626}{191.919}{17.223}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{196.360}{17.223}{N}%
+  \bookrun{cmr10}{9.9626}{205.419}{17.223}{\char41{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{216.250}{17.223}{using}%
+  \bookrun{cmr10}{9.9626}{243.103}{17.223}{an}%
+  \bookrun{cmr10}{9.9626}{253.304}{17.223}{y}%
+  \bookrun{cmr10}{9.9626}{262.664}{17.223}{of}%
+  \bookrun{cmr10}{9.9626}{274.730}{17.223}{the}%
+  \bookrun{cmr10}{9.9626}{292.655}{17.223}{de\char12{}nitions}%
+  \bookrun{cmr10}{9.9626}{341.632}{17.223}{pro\char45{}}%
+  \bookrun{cmr10}{9.9626}{143.619}{16.743}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{101.619}{15.723}{R}%
+  \bookrun{cmmi7}{6.9739}{171.279}{14.763}{R}%
+  \bookrun{cmmi7}{6.9739}{58.659}{9.123}{i}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{vided}%
+  \bookrun{cmr10}{9.9626}{27.518}{4.743}{for}%
+  \bookrun{cmr10}{9.9626}{42.769}{4.743}{Ext}%
+  \bookrun{cmr10}{9.9626}{65.199}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{69.099}{4.743}{M}%
+  \bookrun{cmmi10}{9.9626}{79.299}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{83.739}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{92.799}{4.743}{\char41{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{58.659}{2.283}{R}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.18; book page(s) 556.
+\begin{exercise}[6.18]
+$\triangleright$ Prove that if $R$ is a PID, then $\mathrm{Ex}\mathrm{t}^{i}_{R}(M,\allowbreak N)=0$ for all $i\geq 2$ and all
+$R$-modules $M,\allowbreak N.[\mathsection 6.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.19; book page(s) 556.
+\begin{exercise}[6.19]
+Let $r$ be a non-zero-divisor in $R,\allowbreak $ and let $M$ be an $R$-module. Compute
+all $\mathrm{Ex}\mathrm{t}^{i}(R/(r),\allowbreak M).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.20; book page(s) 556.
+\begin{exercise}[6.20]
+\[
+\bookbox{330.981}{16.053}{4.783}{%
+  \bookrun{cmr7}{6.9739}{179.920}{9.063}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{296.980}{8.343}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{238.480}{7.383}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{Let}%
+  \bookrun{cmmi10}{9.9626}{19.480}{4.743}{I}%
+  \bookrun{cmr10}{9.9626}{28.840}{4.743}{be}%
+  \bookrun{cmr10}{9.9626}{43.300}{4.743}{an}%
+  \bookrun{cmr10}{9.9626}{58.063}{4.743}{ideal}%
+  \bookrun{cmr10}{9.9626}{82.720}{4.743}{of}%
+  \bookrun{cmmi10}{9.9626}{94.961}{4.743}{R}%
+  \bookrun{cmr10}{9.9626}{102.582}{4.743}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{112.541}{4.743}{Pro}%
+  \bookrun{cmr10}{9.9626}{127.902}{4.743}{v}%
+  \bookrun{cmr10}{9.9626}{132.883}{4.743}{e}%
+  \bookrun{cmr10}{9.9626}{141.522}{4.743}{that}%
+  \bookrun{cmr10}{9.9626}{164.023}{4.743}{Ext}%
+  \bookrun{cmr10}{9.9626}{186.460}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{190.360}{4.743}{R\char61{}I}%
+  \bookrun{cmmi10}{9.9626}{208.121}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{212.561}{4.743}{R\char61{}I}%
+  \bookrun{cmr10}{9.9626}{230.320}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{250.480}{4.743}{Hom}%
+  \bookrun{cmr10}{9.9626}{277.780}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{281.680}{4.743}{I}%
+  \bookrun{cmmi10}{9.9626}{286.840}{4.743}{\char61{}I}%
+  \bookrun{cmmi10}{9.9626}{301.420}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{305.860}{4.743}{R\char61{}I}%
+  \bookrun{cmr10}{9.9626}{323.621}{4.743}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{238.480}{4.203}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{271.240}{3.243}{R}%
+  \bookrun{cmmi7}{6.9739}{179.920}{2.283}{R}%
+}
+\]
+(Cf. Exercise $5.4.$ This says that this $\mathrm{Ex}\mathrm{t}$ module essentially computes the normal
+bundle of an embedding.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.21; book page(s) 556, 557.
+\begin{exercise}[6.21]
+$\neg$ In Exercise $2.15$ we have seen why \bookbox{16.642}{11.363}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{T}%
+  \bookrun{cmr10}{9.9626}{7.060}{2.979}{or}%
+} is called Tor. Why is $\mathrm{Ex}\mathrm{t}$ called Ext?
+Let $M,\allowbreak N,\allowbreak E$ be $R$-modules. An \textit{extension} of $M$ by $N$ is an exact sequence
+\[
+\bookbox{260.957}{11.371}{2.979}{%
+  \bookrun{xycmat10}{9.9626}{131.679}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{131.679}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{170.797}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{170.797}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{208.717}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{208.717}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{249.457}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{249.457}{5.498}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char40{}\char42{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{99.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{134.737}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{173.797}{2.979}{E}%
+  \bookrun{cmmi10}{9.9626}{211.777}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{252.517}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{257.497}{2.979}{\char58{}}%
+  \bookpath{draw=none,fill=black!87.20}{(107.737,5.739) rectangle (131.677,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(146.857,5.739) rectangle (170.797,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(184.777,5.739) rectangle (208.717,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(225.577,5.739) rectangle (249.517,5.319);}%
+}
+\]
+
+Two extensions are `isomorphic' if there is a commutative diagram
+\[
+\bookbox{161.961}{39.571}{33.659}{%
+  \bookrun{xycmat10}{9.9626}{32.680}{33.699}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{33.699}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.179}{33.699}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.179}{33.699}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{112.479}{33.698}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{112.479}{33.698}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{153.280}{33.698}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{153.280}{33.698}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{31.180}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.679}{31.179}{N}%
+  \bookrun{cmmi10}{9.9626}{76.179}{31.179}{E}%
+  \bookrun{cmmi10}{9.9626}{115.539}{31.179}{M}%
+  \bookrun{cmr10}{9.9626}{156.279}{31.179}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{80.199}{13.539}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{80.199}{13.539}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{82.779}{6.639}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{71.739}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{71.739}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{112.479}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{112.479}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{153.280}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{153.280}{5.498}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.679}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{74.799}{2.979}{E}%
+  \bookrun{cmmi10}{9.9626}{115.539}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{156.279}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.739,33.879) rectangle (32.679,33.459);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.859,33.879) rectangle (73.179,33.459);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.159,33.459) -- (112.479,33.459)  -- (112.479,33.879)  -- (87.159,33.879);}%
+  \bookpath{draw=none,fill=black!87.20}{(129.339,33.879) rectangle (153.279,33.459);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.019,28.179) rectangle (41.439,12.879);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.039,28.179) rectangle (39.459,12.879);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.959,28.179) rectangle (80.379,13.539);}%
+  \bookpath{draw=none,fill=black!87.20}{(121.719,28.179) rectangle (122.139,12.879);}%
+  \bookpath{draw=none,fill=black!87.20}{(119.739,28.179) rectangle (120.159,12.879);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.739,5.739) rectangle (32.679,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.859,5.739) rectangle (71.799,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(129.339,5.739) rectangle (153.279,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(88.599,5.319) -- (112.539,5.319)  -- (112.539,5.739)  -- (88.599,5.739);}%
+}
+\]
+
+linking them. (Note that, by the snake lemma, the middle arrow must then be an
+isomorphism: cf. Exercise III.7.10.) Extensions that are isomorphic to the standard
+sequence $0\rightarrow N\rightarrow N\oplus M\rightarrow M\rightarrow 0$ are `trivial'.
+
+Every extension $\mathscr{E}$ as above determines an element $\epsilon =\epsilon (\mathscr{E})\in \mathrm{Ex}\mathrm{t}^{1}(M,\allowbreak N)$ as
+follows. The sequence $(*)$ induces a long exact sequence of Ext, i.e.,
+\[
+\bookbox{318.258}{15.208}{4.743}{%
+  \bookrun{cmr7}{6.9739}{231.819}{9.123}{\char49{}}%
+  \bookrun{xycmat10}{9.9626}{39.280}{7.262}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.280}{7.262}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{125.739}{7.263}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{125.739}{7.263}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{212.859}{7.263}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{212.859}{7.263}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{296.798}{7.263}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{296.798}{7.263}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.140}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.581}{4.743}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{42.339}{4.743}{Hom}%
+  \bookrun{cmr10}{9.9626}{69.579}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{73.479}{4.743}{E}%
+  \bookrun{cmmi10}{9.9626}{81.459}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{85.899}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{94.959}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{128.799}{4.743}{Hom}%
+  \bookrun{cmr10}{9.9626}{156.099}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{159.999}{4.743}{N}%
+  \bookrun{cmmi10}{9.9626}{168.519}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{172.959}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{182.019}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{215.919}{4.743}{Ext}%
+  \bookrun{cmr10}{9.9626}{238.359}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{242.259}{4.743}{M}%
+  \bookrun{cmmi10}{9.9626}{252.459}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{256.899}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{265.959}{4.743}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{299.859}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{304.299}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{308.739}{4.743}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{314.799}{4.743}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{63.099}{3.243}{R}%
+  \bookrun{cmmi7}{6.9739}{149.559}{3.243}{R}%
+  \bookrun{cmmi7}{6.9739}{231.819}{2.283}{R}%
+  \bookpath{draw=none,fill=black!87.20}{(188.979,7.083) -- (212.919,7.083)  -- (212.919,7.503)  -- (188.979,7.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.339,7.503) rectangle (39.279,7.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.859,7.503) rectangle (125.799,7.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(272.859,7.503) rectangle (296.799,7.083);}%
+}
+\]
+and we let $\epsilon (\mathscr{E})$ be the image in $\mathrm{Ex}\mathrm{t}^{1}_{R}(M,\allowbreak N)$ of the distinguished element $\mathrm{id}_{N}\in$
+$\mathrm{Ho}\mathrm{m}_{R}(N,\allowbreak N).$
+Prove that if $\mathscr{E}$ and $\mathscr{E}^{\prime }$ are isomorphic extensions, then $\epsilon (\mathscr{E})=\epsilon (\mathscr{E}^{\prime }).$ Prove
+that if $\mathscr{E}$ is a trivial extension, then $\epsilon (\mathscr{E})=0.[6.22]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 6.22; book page(s) 557.
+\begin{exercise}[6.22]
+Exercise $6.21$ teaches us that extensions determine elements of $\mathrm{Ex}\mathrm{t}^{1}_{R}.$ We
+get an even sharper statement by constructing an \textit{inverse} to the map $\epsilon :$ for every
+element $\kappa \in \mathrm{Ex}\mathrm{t}^{1}_{R}(M,\allowbreak N),\allowbreak $ we will construct an extension $e(\kappa )$ such that $\epsilon (e(\kappa ))=\kappa$
+and such that $e(\epsilon (\mathscr{E}))$ is isomorphic to $\mathscr{E}.$
+
+$\bullet$ Let $F$ be any free module surjecting onto $M,\allowbreak $ and let \bookbox{45.666}{11.649}{2.979}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{i}%
+  \bookrun{cmr10}{9.9626}{7.000}{2.979}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{12.580}{2.979}{K}%
+  \bookrun{cmmi10}{9.9626}{24.640}{2.979}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{25.720}{2.979}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{38.560}{2.979}{F}%
+} be the kernel
+of $\pi :F\twoheadrightarrow M.$ Since $F$ is free (hence projective), a piece of the long exact
+sequence of Ext, i.e.,
+\[
+\bookbox{330.496}{15.208}{4.743}{%
+  \bookrun{cmr7}{6.9739}{145.416}{9.123}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{229.356}{9.123}{\char49{}}%
+  \bookrun{xycmat10}{9.9626}{39.280}{7.262}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.280}{7.262}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{126.455}{7.263}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{126.455}{7.263}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{210.396}{7.263}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{210.396}{7.263}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{309.036}{7.263}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{309.036}{7.263}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{4.742}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.140}{4.742}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.581}{4.742}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{42.276}{4.743}{Hom}%
+  \bookrun{cmr10}{9.9626}{69.576}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{73.476}{4.743}{K\char59{}}%
+  \bookrun{cmmi10}{9.9626}{86.557}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{95.616}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{129.516}{4.743}{Ext}%
+  \bookrun{cmr10}{9.9626}{151.956}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{155.856}{4.743}{M}%
+  \bookrun{cmmi10}{9.9626}{166.056}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{170.496}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{179.556}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{213.396}{4.743}{Ext}%
+  \bookrun{cmr10}{9.9626}{235.896}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{239.796}{4.743}{F}%
+  \bookrun{cmmi10}{9.9626}{246.516}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{250.956}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{260.016}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{266.629}{4.743}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{277.116}{4.743}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{312.096}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{316.536}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{320.977}{4.743}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{327.036}{4.743}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{63.036}{3.243}{R}%
+  \bookrun{cmmi7}{6.9739}{145.416}{2.283}{R}%
+  \bookrun{cmmi7}{6.9739}{229.356}{2.283}{R}%
+  \bookpath{draw=none,fill=black!87.20}{(186.456,7.023) -- (210.396,7.023)  -- (210.396,7.443)  -- (186.456,7.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.336,7.443) rectangle (39.276,7.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(102.516,7.443) rectangle (126.456,7.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(285.156,7.443) rectangle (309.096,7.023);}%
+}
+\]
+tells us that there exists a homomorphism $k:K\rightarrow N$ mapping to the element
+$\kappa \in \mathrm{Ex}\mathrm{t}^{1}_{R}(M,\allowbreak N).$
+$\bullet$ We now have a monomorphism $(i,\allowbreak k):K\rightarrow F\oplus N.$ Let $E$ be the cokernel
+$(F\oplus N)/K.$ Prove that the epimorphism $(\pi ,\allowbreak 0):F\oplus N\rightarrow M$ factors through
+this cokernel, defining an epimorphism $E\twoheadrightarrow M.$
+\[
+\bookbox{352.242}{14.769}{3.479}{%
+  \bookrun{cmsy10}{9.9626}{190.238}{6.099}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.459}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{3.459}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.002}{3.459}{v}%
+  \bookrun{cmr10}{9.9626}{30.982}{3.459}{e}%
+  \bookrun{cmr10}{9.9626}{37.882}{3.459}{that}%
+  \bookrun{cmr10}{9.9626}{58.586}{3.459}{the}%
+  \bookrun{cmr10}{9.9626}{74.852}{3.459}{natural}%
+  \bookrun{cmr10}{9.9626}{108.830}{3.459}{monomorphism}%
+  \bookrun{cmmi10}{9.9626}{178.361}{3.459}{N}%
+  \bookrun{cmr10}{9.9626}{200.738}{3.459}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{206.138}{3.459}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{214.298}{3.459}{N}%
+  \bookrun{cmmi10}{9.9626}{226.238}{3.459}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{227.318}{3.459}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{240.038}{3.459}{F}%
+  \bookrun{cmsy10}{9.9626}{248.318}{3.459}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{256.479}{3.459}{N}%
+  \bookrun{cmr10}{9.9626}{268.059}{3.459}{de\char12{}nes}%
+  \bookrun{cmr10}{9.9626}{299.839}{3.459}{a}%
+  \bookrun{cmr10}{9.9626}{307.279}{3.459}{monomor\char45{}}%
+  \bookrun{cmr10}{9.9626}{190.238}{2.979}{\char61{}}%
+}
+\]
+phism \bookbox{37.820}{11.649}{2.979}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{12.520}{2.979}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{13.601}{2.979}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{26.381}{2.979}{E}%
+  \bookrun{cmr10}{9.9626}{34.361}{2.979}{\char44{}}%
+} identifying $N$ with the kernel of $E\rightarrow M.$
+$\bullet$ We let $e(\kappa )$ be the extension
+\[
+\bookbox{159.143}{11.372}{5.399}{%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{71.742}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{71.742}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{109.662}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{109.662}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{150.402}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{150.402}{5.439}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.682}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{74.742}{2.979}{E}%
+  \bookrun{cmmi10}{9.9626}{112.722}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{153.462}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.682,5.679) rectangle (32.622,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.802,5.679) rectangle (71.742,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(85.722,5.679) rectangle (109.662,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(126.522,5.679) rectangle (150.462,5.259);}%
+}
+\]
+
+that we have obtained. Prove that different choices in the procedure lead to
+isomorphic extensions.
+$\bullet$ Prove that $e(\epsilon (\mathscr{E}))$ is isomorphic to $\mathscr{E}$ and that $\epsilon (e(\kappa ))=\kappa .$
+\[
+\bookbox{360.034}{39.928}{4.703}{%
+  \bookrun{cmr7}{6.9739}{266.920}{33.843}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{0.703}{29.523}{The}%
+  \bookrun{cmr10}{9.9626}{21.943}{29.523}{upshot}%
+  \bookrun{cmr10}{9.9626}{55.472}{29.523}{is}%
+  \bookrun{cmr10}{9.9626}{66.271}{29.523}{that}%
+  \bookrun{cmr10}{9.9626}{88.660}{29.523}{there}%
+  \bookrun{cmr10}{9.9626}{114.926}{29.523}{is}%
+  \bookrun{cmr10}{9.9626}{125.724}{29.523}{a}%
+  \bookrun{cmr10}{9.9626}{134.784}{29.523}{natural}%
+  \bookrun{cmti10}{9.9626}{170.443}{29.523}{bije}%
+  \bookrun{cmti10}{9.9626}{185.203}{29.523}{ction}%
+  \bookrun{cmr10}{9.9626}{211.723}{29.523}{bet}%
+  \bookrun{cmr10}{9.9626}{225.584}{29.523}{w}%
+  \bookrun{cmr10}{9.9626}{232.484}{29.523}{een}%
+  \bookrun{cmr10}{9.9626}{250.965}{29.523}{Ext}%
+  \bookrun{cmr10}{9.9626}{273.400}{29.523}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{277.300}{29.523}{M}%
+  \bookrun{cmmi10}{9.9626}{287.500}{29.523}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{291.940}{29.523}{N}%
+  \bookrun{cmr10}{9.9626}{301.000}{29.523}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{308.971}{29.523}{and}%
+  \bookrun{cmr10}{9.9626}{329.132}{29.523}{the}%
+  \bookrun{cmr10}{9.9626}{347.081}{29.523}{set}%
+  \bookrun{cmmi7}{6.9739}{266.920}{27.063}{R}%
+  \bookrun{cmmi7}{6.9739}{352.780}{21.423}{i}%
+  \bookrun{cmr10}{9.9626}{0.702}{17.043}{of}%
+  \bookrun{cmr10}{9.9626}{12.280}{17.043}{isomorphism}%
+  \bookrun{cmr10}{9.9626}{70.895}{17.043}{classes}%
+  \bookrun{cmr10}{9.9626}{102.875}{17.043}{of}%
+  \bookrun{cmr10}{9.9626}{114.516}{17.043}{extensions}%
+  \bookrun{cmr10}{9.9626}{162.755}{17.043}{of}%
+  \bookrun{cmmi10}{9.9626}{174.403}{17.043}{M}%
+  \bookrun{cmr10}{9.9626}{188.743}{17.043}{b}%
+  \bookrun{cmr10}{9.9626}{193.963}{17.043}{y}%
+  \bookrun{cmmi10}{9.9626}{202.843}{17.043}{N}%
+  \bookrun{cmr10}{9.9626}{211.903}{17.043}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{220.003}{17.043}{Hence}%
+  \bookrun{cmr10}{9.9626}{249.882}{17.043}{the}%
+  \bookrun{cmr10}{9.9626}{267.333}{17.043}{name\char46{}}%
+  \bookrun{cmr10}{9.9626}{298.680}{17.043}{\char96{}Higher\char39{}}%
+  \bookrun{cmr10}{9.9626}{336.917}{17.043}{Ext}%
+  \bookrun{cmmi7}{6.9739}{352.780}{14.583}{R}%
+  \bookrun{cmr7}{6.9739}{238.000}{9.123}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{4.743}{i}%
+  \bookrun{cmmi10}{9.9626}{10.720}{4.743}{\char62{}}%
+  \bookrun{cmr10}{9.9626}{21.281}{4.743}{\char49{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{33.107}{4.743}{ma}%
+  \bookrun{cmr10}{9.9626}{46.092}{4.743}{y}%
+  \bookrun{cmr10}{9.9626}{54.372}{4.743}{also}%
+  \bookrun{cmr10}{9.9626}{74.027}{4.743}{be}%
+  \bookrun{cmr10}{9.9626}{87.287}{4.743}{treated}%
+  \bookrun{cmr10}{9.9626}{121.202}{4.743}{similarly\char58{}}%
+  \bookrun{cmr10}{9.9626}{165.776}{4.743}{for}%
+  \bookrun{cmr10}{9.9626}{180.646}{4.743}{example\char44{}}%
+  \bookrun{cmr10}{9.9626}{222.180}{4.743}{Ext}%
+  \bookrun{cmr10}{9.9626}{244.540}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{248.440}{4.743}{M}%
+  \bookrun{cmmi10}{9.9626}{258.640}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{263.080}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{272.140}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{278.981}{4.743}{can}%
+  \bookrun{cmr10}{9.9626}{296.928}{4.743}{be}%
+  \bookrun{cmr10}{9.9626}{310.129}{4.743}{analyzed}%
+  \bookrun{cmr10}{9.9626}{351.039}{4.743}{in}%
+  \bookrun{cmmi7}{6.9739}{238.000}{2.283}{R}%
+}
+\]
+terms of two-step extensions consisting of exact sequences
+\[
+\bookbox{207.678}{12.182}{6.329}{%
+  \bookrun{xycmat10}{9.9626}{32.680}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{71.738}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{71.738}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{113.618}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{113.618}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{155.438}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{155.438}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{196.178}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{196.178}{6.309}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.738}{3.789}{N}%
+  \bookrun{cmmi10}{9.9626}{74.798}{3.789}{E}%
+  \bookrun{cmmi10}{9.9626}{116.678}{3.789}{E}%
+  \bookrun{cmmi10}{9.9626}{158.498}{3.789}{M}%
+  \bookrun{cmr10}{9.9626}{199.238}{3.789}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{204.219}{3.789}{\char59{}}%
+  \bookrun{cmr7}{6.9739}{82.178}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{124.058}{2.289}{\char50{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.738,6.549) rectangle (32.678,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.858,6.549) rectangle (71.798,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.678,6.549) rectangle (113.618,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(131.498,6.129) -- (155.438,6.129)  -- (155.438,6.549)  -- (131.498,6.549);}%
+  \bookpath{draw=none,fill=black!87.20}{(172.298,6.549) rectangle (196.238,6.129);}%
+}
+\]
+
+where two such extensions are `isomorphic' if there is a diagram
+\[
+\bookbox{204.921}{51.302}{45.349}{%
+  \bookrun{xycmat10}{9.9626}{32.681}{45.370}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.681}{45.370}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{71.799}{45.369}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{71.799}{45.369}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{113.620}{45.369}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{113.620}{45.369}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{155.440}{45.369}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{155.440}{45.369}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{196.179}{45.369}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{196.179}{45.369}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{42.910}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{42.909}{N}%
+  \bookrun{cmmi10}{9.9626}{74.800}{42.909}{E}%
+  \bookrun{cmmi10}{9.9626}{116.680}{42.909}{E}%
+  \bookrun{cmmi10}{9.9626}{158.500}{42.909}{M}%
+  \bookrun{cmr10}{9.9626}{199.240}{42.909}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{82.180}{41.409}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{124.060}{41.409}{\char50{}}%
+  \bookrun{xycmat10}{9.9626}{80.740}{15.309}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{80.740}{15.309}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{122.560}{15.309}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{122.560}{15.309}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{82.780}{8.349}{\char48{}}%
+  \bookrun{cmsy7}{6.9739}{124.660}{8.349}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{7.209}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{7.209}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{71.799}{7.209}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{71.799}{7.209}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{113.620}{7.209}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{113.620}{7.209}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{155.440}{7.209}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{155.440}{7.209}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{196.179}{7.209}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{196.179}{7.209}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.750}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{4.749}{N}%
+  \bookrun{cmmi10}{9.9626}{74.800}{4.749}{E}%
+  \bookrun{cmmi10}{9.9626}{116.680}{4.749}{E}%
+  \bookrun{cmmi10}{9.9626}{158.500}{4.749}{M}%
+  \bookrun{cmr10}{9.9626}{199.240}{4.749}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{82.180}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{124.060}{2.289}{\char50{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,45.609) rectangle (32.680,45.189);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.860,45.609) rectangle (71.800,45.189);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.680,45.609) rectangle (113.620,45.189);}%
+  \bookpath{draw=none,fill=black!87.20}{(131.560,45.189) -- (155.500,45.189)  -- (155.500,45.609)  -- (131.560,45.609);}%
+  \bookpath{draw=none,fill=black!87.20}{(172.300,45.609) rectangle (196.240,45.189);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.080,39.849) rectangle (41.500,14.589);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.040,39.849) rectangle (39.460,14.589);}%
+  \bookpath{draw=none,fill=black!87.20}{(164.680,39.849) rectangle (165.100,14.589);}%
+  \bookpath{draw=none,fill=black!87.20}{(162.700,39.849) rectangle (163.120,14.589);}%
+  \bookpath{draw=none,fill=black!87.20}{(80.560,38.409) rectangle (80.980,15.309);}%
+  \bookpath{draw=none,fill=black!87.20}{(122.380,38.409) rectangle (122.800,15.309);}%
+  \bookpath{draw=none,fill=black!87.20}{(131.560,7.029) -- (155.500,7.029)  -- (155.500,7.449)  -- (131.560,7.449);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,7.449) rectangle (32.680,7.029);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.860,7.449) rectangle (71.800,7.029);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.680,7.449) rectangle (113.620,7.029);}%
+  \bookpath{draw=none,fill=black!87.20}{(172.300,7.449) rectangle (196.240,7.029);}%
+}
+\]
+This approach to $\mathrm{Ex}\mathrm{t}$ is attributed to Nobuo Yoneda.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

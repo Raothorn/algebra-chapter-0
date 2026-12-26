@@ -1,0 +1,326 @@
+% !TeX root = ../../main.tex
+
+\subsection{The category \texorpdfstring{$\mathsf{Ring}$}{Ring}}
+
+% Source: Aluffi, Chapter III, Exercise 2.1; book page(s) 136.
+\begin{exercise}[2.1]
+$\triangleright$ Prove that if there is a homomorphism from a zero-ring to a ring $R,\allowbreak $ then $R$
+is a zero-ring $[\mathsection 2.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.2; book page(s) 136.
+\begin{exercise}[2.2]
+Let $R$ and $S$ be rings, and let $\varphi :R\rightarrow S$ be a function preserving both
+operations $+,\allowbreak \cdot .$
+
+$\bullet$ Prove that if $\varphi$ is \textit{surjective,} then necessarily $\varphi (1_{R})=1_{S}.$
+$\bullet$ Prove that if $\varphi \not =0$ and $S$ is an integral domain, then $\varphi (1_{R})=1_{S}.$
+
+(Therefore, in both cases $\varphi$ is in fact a ring homomorphism).
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.3; book page(s) 136.
+\begin{exercise}[2.3]
+Let $S$ be a set, and consider the power set ring $\mathscr{P}(S)$ (Exercise $1.2)$ and
+the ring $(\mathbb{Z}/2\mathbb{Z})^{S}$ you constructed in Exercise $1.3.$ Prove that these two rings are
+isomorphic. (Cf. Exercise I.2.11.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.4; book page(s) 136.
+\begin{exercise}[2.4]
+\[
+\bookbox{333.525}{95.589}{86.878}{%
+  \bookrun{cmr10}{9.9626}{0.700}{86.918}{De\char12{}ne}%
+  \bookrun{cmr10}{9.9626}{31.539}{86.918}{functions}%
+  \bookrun{msbm10}{9.9626}{74.501}{86.918}{H}%
+  \bookrun{cmsy10}{9.9626}{85.001}{86.918}{\char33{}}%
+  \bookrun{eufm10}{9.9626}{97.721}{86.918}{gl}%
+  \bookrun{cmr10}{9.9626}{110.019}{86.919}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{113.920}{86.919}{R}%
+  \bookrun{cmr10}{9.9626}{121.120}{86.919}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{128.260}{86.919}{and}%
+  \bookrun{msbm10}{9.9626}{147.640}{86.919}{H}%
+  \bookrun{cmsy10}{9.9626}{158.140}{86.919}{\char33{}}%
+  \bookrun{eufm10}{9.9626}{170.860}{86.919}{gl}%
+  \bookrun{cmr10}{9.9626}{183.159}{86.919}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{187.060}{86.919}{C}%
+  \bookrun{cmr10}{9.9626}{194.260}{86.919}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{201.400}{86.919}{\char40{}cf\char46{}}%
+  \bookrun{cmr10}{9.9626}{218.832}{86.919}{Exercises}%
+  \bookrun{cmr10}{9.9626}{261.947}{86.919}{\char49{}\char46{}\char52{}}%
+  \bookrun{cmr10}{9.9626}{278.037}{86.919}{and}%
+  \bookrun{cmr10}{9.9626}{297.431}{86.919}{\char49{}\char46{}\char49{}\char50{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{322.355}{86.919}{b}%
+  \bookrun{cmr10}{9.9626}{327.575}{86.919}{y}%
+  \bookrun{cmr7}{6.9739}{105.519}{85.419}{\char52{}}%
+  \bookrun{cmr7}{6.9739}{178.659}{85.419}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{147.639}{77.798}{\char48{}}%
+  \bookrun{cmex10}{9.9626}{238.298}{77.798}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{164.079}{70.178}{a}%
+  \bookrun{cmmi10}{9.9626}{187.598}{70.178}{b}%
+  \bookrun{cmmi10}{9.9626}{210.518}{70.178}{c}%
+  \bookrun{cmmi10}{9.9626}{233.080}{70.178}{d}%
+  \bookrun{cmex10}{9.9626}{147.639}{60.278}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{238.298}{60.278}{\char67{}}%
+  \bookrun{cmsy10}{9.9626}{156.819}{57.998}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{164.559}{57.998}{b}%
+  \bookrun{cmmi10}{9.9626}{187.059}{57.998}{a}%
+  \bookrun{cmsy10}{9.9626}{202.359}{57.998}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{210.099}{57.998}{d}%
+  \bookrun{cmmi10}{9.9626}{233.499}{57.998}{c}%
+  \bookrun{cmex10}{9.9626}{147.639}{54.338}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{238.298}{54.338}{\char67{}}%
+  \bookrun{cmmi10}{9.9626}{62.981}{51.818}{a}%
+  \bookrun{cmr10}{9.9626}{70.421}{51.818}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{80.380}{51.818}{bi}%
+  \bookrun{cmr10}{9.9626}{90.340}{51.818}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{100.299}{51.818}{cj}%
+  \bookrun{cmr10}{9.9626}{111.460}{51.818}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{121.419}{51.818}{dk}%
+  \bookrun{cmsy10}{9.9626}{134.919}{51.818}{\char55{}\char33{}}%
+  \bookrun{cmmi10}{9.9626}{248.678}{51.818}{\char59{}}%
+  \bookrun{cmex10}{9.9626}{147.639}{47.918}{\char64{}}%
+  \bookrun{cmex10}{9.9626}{238.298}{47.918}{\char65{}}%
+  \bookrun{cmsy10}{9.9626}{156.819}{45.758}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{164.559}{45.758}{c}%
+  \bookrun{cmmi10}{9.9626}{187.120}{45.758}{d}%
+  \bookrun{cmmi10}{9.9626}{210.039}{45.758}{a}%
+  \bookrun{cmsy10}{9.9626}{225.759}{45.758}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{233.499}{45.758}{b}%
+  \bookrun{cmsy10}{9.9626}{156.399}{33.578}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{164.139}{33.578}{d}%
+  \bookrun{cmsy10}{9.9626}{179.799}{33.578}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{187.539}{33.578}{c}%
+  \bookrun{cmmi10}{9.9626}{210.519}{33.578}{b}%
+  \bookrun{cmmi10}{9.9626}{233.018}{33.578}{a}%
+  \bookrun{cmex10}{9.9626}{158.197}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{233.555}{23.078}{\char19{}}%
+  \bookrun{cmmi10}{9.9626}{173.257}{15.159}{a}%
+  \bookrun{cmr10}{9.9626}{180.756}{15.159}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{190.716}{15.159}{bi}%
+  \bookrun{cmmi10}{9.9626}{208.416}{15.159}{c}%
+  \bookrun{cmr10}{9.9626}{214.956}{15.159}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{224.916}{15.159}{di}%
+  \bookrun{cmmi10}{9.9626}{73.539}{9.039}{a}%
+  \bookrun{cmr10}{9.9626}{80.979}{9.039}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{90.939}{9.039}{bi}%
+  \bookrun{cmr10}{9.9626}{100.898}{9.039}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{110.858}{9.039}{cj}%
+  \bookrun{cmr10}{9.9626}{122.078}{9.039}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{132.037}{9.039}{dk}%
+  \bookrun{cmsy10}{9.9626}{145.478}{9.039}{\char55{}\char33{}}%
+  \bookrun{cmsy10}{9.9626}{165.575}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{173.315}{2.979}{c}%
+  \bookrun{cmr10}{9.9626}{179.795}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{189.815}{2.979}{di}%
+  \bookrun{cmmi10}{9.9626}{208.415}{2.979}{a}%
+  \bookrun{cmsy10}{9.9626}{215.856}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{225.815}{2.979}{bi}%
+}
+\]
+for all $a,\allowbreak b,\allowbreak c,\allowbreak d\in \mathbb{R}.$ Prove that both functions are injective ring homomorphisms.
+Thus, quaternions may be viewed as real or complex matrices.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.5; book page(s) 136.
+\begin{exercise}[2.5]
+$\neg$ The \textit{norm} of a quaternion $w=a+bi+cj+dk,\allowbreak $ with $a,\allowbreak b,\allowbreak c,\allowbreak d\in \mathbb{R},\allowbreak $ is the
+real number $N(w)=a^{2}+b^{2}+c^{2}+d^{2}.$
+Prove that the function from the multiplicative group $\mathbb{H}^{\ast }$ of nonzero quaternions
+to the multiplicative group $\mathbb{R}^{+}$ of positive real numbers, defined by assigning to
+each nonzero quaternion its norm, is a homomorphism. Prove that the kernel of
+this homomorphism is isomorphic to SU(2) (cf. Exercise II.6.3). $[4.10,\allowbreak $ IV.5.17,
+\[
+\bookbox{32.238}{11.363}{2.979}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{V\char46{}\char54{}\char46{}\char49{}\char57{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.6; book page(s) 137.
+\begin{exercise}[2.6]
+$\triangleright$ Verify the `extension property' of polynomial rings, stated in Example $2.3.$
+\[
+\bookbox{24.079}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char50{}\char46{}\char50{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.7; book page(s) 137.
+\begin{exercise}[2.7]
+$\triangleright$ Let $R=\mathbb{Z}/2\mathbb{Z},\allowbreak $ and let $f(x)=x^{2}-x;$ note $f(x)\not =0.$ What is the polynomial
+function $R\rightarrow R$ determined by $f(x)?[\mathsection 2.2,\allowbreak \mathsection$V.4.2, $\mathsection$V.5.1]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.8; book page(s) 137.
+\begin{exercise}[2.8]
+Prove that every subring of a field is an integral domain.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.9; book page(s) 137.
+\begin{exercise}[2.9]
+$\neg$ The \textit{center} of a ring $R$ consists of the elements $a$ such that $ar=ra$ for
+all $r\in R.$ Prove that the center is a subring of $R.$
+Prove that the center of a division ring is a field. $[2.11,\allowbreak $ IV.2.17, VII.5.14,
+VII.5.16]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.10; book page(s) 137.
+\begin{exercise}[2.10]
+$\neg$ The \textit{centralizer} of an element $a$ of a ring $R$ consists of the elements $r\in R$
+such that $ar=ra.$ Prove that the centralizer of $a$ is a subring of $R,\allowbreak $ for every $a\in R.$
+Prove that the center of $R$ is the intersection of all its centralizers.
+Prove that every centralizer in a division ring is a division ring. $[2.11,\allowbreak $ IV.2.17,
+VII.5.16]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.11; book page(s) 137.
+\begin{exercise}[2.11]
+$\neg$ Let $R$ be a division ring consisting of $p^{2}$ elements, where $p$ is a prime.
+Prove that $R$ is commutative, as follows:
+
+$\bullet$ If $R$ is not commutative, then its center $C$ (Exercise $2.9)$ is a proper subring
+of $R.$ Prove that $C$ would then consist of $p$ elements.
+$\bullet$ Let $r\in R,\allowbreak r\not \in C.$ Prove that the centralizer of $r$ (Exercise $2.10)$ contains both
+$r$ and $C.$
+$\bullet$ Deduce that the centralizer of $r$ is the whole of $R.$
+$\bullet$ Derive a contradiction, and conclude that $R$ had to be commutative (hence, a
+field).
+
+This is a particular case of Wedderburn's theorem: every finite division ring is a
+field. [IV.2.17, VII.5.16]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.12; book page(s) 137.
+\begin{exercise}[2.12]
+$\triangleright$ Consider the inclusion map \bookbox{50.480}{11.649}{2.940}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{7.840}{2.979}{\char58{}}%
+  \bookrun{msbm10}{9.9626}{14.260}{2.979}{Z}%
+  \bookrun{cmmi10}{9.9626}{24.521}{2.979}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{25.601}{2.979}{\char33{}}%
+  \bookrun{msbm10}{9.9626}{39.280}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{47.020}{2.979}{\char46{}}%
+} Describe the cokernel of $\iota$ in $\mathsf{Ab}$
+and its cokernel in $\mathsf{Ri}\mathsf{ng}$ (as defined by the appropriate universal property in the
+style of the one given in $\mathsection$II.8.6). $[\mathsection 2.3,\allowbreak \mathsection 5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.13; book page(s) 137.
+\begin{exercise}[2.13]
+$\triangleright$ Verify that the `componentwise' product $R_{1}\times R_{2}$ of two rings satisfies the
+universal property for products in a category, given in $\mathsection$I.5.4. $[\mathsection 2.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.14; book page(s) 137.
+\begin{exercise}[2.14]
+$\triangleright$ Verify that $\mathbb{Z}[x_{1},\allowbreak x_{2}]$ (along with the evident morphisms) satisfies the universal property for the coproduct of two copies of $\mathbb{Z}[x]$ in the category of \textit{commu-}
+\textit{tative} rings. Explain why it does not satisfy it in $\mathsf{Ri}\mathsf{ng}.[\mathsection 2.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.15; book page(s) 137, 138.
+\begin{exercise}[2.15]
+$\triangleright$ For $m>1,\allowbreak $ the abelian groups $(\mathbb{Z},\allowbreak +)$ and $(m\mathbb{Z},\allowbreak +)$ are manifestly isomorphic: the function $\varphi :\mathbb{Z}\rightarrow m\mathbb{Z},\allowbreak n\mapstochar \rightarrow mn$ is a group isomorphism. Use this
+isomorphism to transfer the structure of `ring without identity' $(m\mathbb{Z},\allowbreak +,\allowbreak \cdot )$ back
+onto $\mathbb{Z}:$ give an explicit formula for the `multiplication' $\bullet$ this defines on $\mathbb{Z}$ (that
+is, such that $\varphi (a\bullet b)=\varphi (a)\cdot \varphi (b)).$ Explain why structures induced by different
+positive integers $m$ are nonisomorphic as `rings without $1\bookglyph{cmr10}{39}.$
+
+(This shows that there are many different ways to give a structure of ring
+without identity to the \textit{group} $(\mathbb{Z},\allowbreak +).$ Compare this observation with Exercise $2.16.)$
+\[
+\bookbox{24.079}{11.649}{2.939}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char50{}\char46{}\char49{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.16; book page(s) 138.
+\begin{exercise}[2.16]
+$\triangleright$ Prove that there is (up to isomorphism) only one structure of ring \textit{with}
+\textit{identity} on the abelian group $(\mathbb{Z},\allowbreak +).$ (Hint: Let $R$ be a ring whose underlying
+group is $\mathbb{Z}.$ By Proposition $2.7,\allowbreak $ there is an injective ring homomorphism $\lambda :R\rightarrow$
+$\mathrm{En}\mathrm{d}_{\mathsf{Ab}}(R),\allowbreak $ and the latter is isomorphic to $\mathbb{Z}$ by Proposition $2.6.$ Prove that $\lambda$ is
+surjective.) $[\mathsection 2.1,\allowbreak 2.15]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.17; book page(s) 138.
+\begin{exercise}[2.17]
+$\neg$ Let $R$ be a ring, and let $E=\mathrm{En}\mathrm{d}_{\mathsf{Ab}}(R)$ be the ring of endomorphisms
+of the underlying abelian group $(R,\allowbreak +).$ Prove that the center of $E$ is isomorphic
+to a subring of the center of $R.$ (Prove that if $\alpha \in E$ commutes with all rightmultiplications by elements of $R,\allowbreak $ then $\alpha$ is left-multiplication by an element of $R;$
+then use Proposition $2.7.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.18; book page(s) 138.
+\begin{exercise}[2.18]
+$\triangleright$ Verify the statements made about right-multiplication $\mu ,\allowbreak $ following Proposition $2.7.[\mathsection 2.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 2.19; book page(s) 138.
+\begin{exercise}[2.19]
+Prove that for $n\in \mathbb{Z}$ a positive integer, $\mathrm{En}\mathrm{d}_{\mathsf{Ab}}(\mathbb{Z}/n\mathbb{Z})$ is isomorphic to $\mathbb{Z}/n\mathbb{Z}$
+\textit{as} \textit{a} \textit{ring.}
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

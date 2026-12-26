@@ -1,0 +1,573 @@
+% !TeX root = ../../main.tex
+
+\subsection{A little Galois theory}
+
+% Source: Aluffi, Chapter VII, Exercise 6.1; book page(s) 466.
+\begin{exercise}[6.1]
+$\triangleright$ Prove Lemma $6.3.[\mathsection 6.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.2; book page(s) 466.
+\begin{exercise}[6.2]
+Prove that quadratic extensions in characteristic$\not =2$ are Galois.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.3; book page(s) 466.
+\begin{exercise}[6.3]
+$\triangleright$ Let $k\subseteq F$ be a Galois extension, and let $E$ be an intermediate field. Prove
+that $E\subseteq F$ is a Galois extension. $[\mathsection 6.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.4; book page(s) 466.
+\begin{exercise}[6.4]
+$\triangleright$ Let $k\subseteq E$ be a finite separable extension. Prove that $E$ may be identified
+with an intermediate field of a Galois extension $k\subseteq F$ of $k.$
+In fact, prove that there is a \textit{smallest} such extension $k\subseteq F,\allowbreak $ in the sense that
+if $k\subseteq E\subseteq K,\allowbreak $ with $k\subseteq K$ Galois, then there exists an embedding of $F$ in $K$ which
+is the identity on $E.$ (The extension $k\subseteq F$ is the \textit{Galois} \textit{closure} of the extension
+$k\subseteq E.$ It is clearly uniquely determined up to isomorphism.) $[\mathsection 6.3,\allowbreak 6.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.5; book page(s) 466.
+\begin{exercise}[6.5]
+We have proved (Proposition $5.19)$ that all finite separable extensions $k\subseteq E$
+are simple. Let $k\subseteq F$ be a Galois closure of $k\subseteq E$ (Exercise $6.4).$ For $\alpha \in E,\allowbreak $
+prove that $E=k(\alpha )$ if and only if $\alpha$ is moved by all $\sigma \in \mathrm{Au}\mathrm{t}_{k}(F)\smallsetminus \mathrm{Au}\mathrm{t}_{E}(F).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.6; book page(s) 466.
+\begin{exercise}[6.6]
+\[
+\bookbox{352.384}{93.819}{45.629}{%
+  \bookrun{cmex10}{9.9626}{115.059}{85.149}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{142.178}{83.529}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{23.500}{75.309}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{33.460}{75.309}{Pro}%
+  \bookrun{cmr10}{9.9626}{48.810}{75.309}{v}%
+  \bookrun{cmr10}{9.9626}{53.791}{75.309}{e}%
+  \bookrun{cmr10}{9.9626}{61.171}{75.309}{that}%
+  \bookrun{msbm10}{9.9626}{82.360}{75.309}{Q}%
+  \bookrun{cmsy10}{9.9626}{92.921}{75.309}{\char18{}}%
+  \bookrun{msbm10}{9.9626}{103.420}{75.309}{Q}%
+  \bookrun{cmr10}{9.9626}{111.160}{75.309}{\char40{}}%
+  \bookrun{cmr10}{9.9626}{125.019}{75.309}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{132.219}{75.309}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{150.459}{75.309}{\char50{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{162.284}{75.309}{is}%
+  \bookrun{cmr10}{9.9626}{171.888}{75.309}{Galois\char44{}}%
+  \bookrun{cmr10}{9.9626}{205.010}{75.309}{with}%
+  \bookrun{cmr10}{9.9626}{227.244}{75.309}{cyclic}%
+  \bookrun{cmr10}{9.9626}{254.273}{75.309}{Galois}%
+  \bookrun{cmr10}{9.9626}{284.486}{75.309}{group\char46{}}%
+  \bookrun{cmr10}{9.9626}{316.502}{75.309}{\char40{}Cf\char46{}}%
+  \bookrun{cmr10}{9.9626}{336.251}{75.309}{Ex\char45{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{63.069}{ercise}%
+  \bookrun{cmr10}{9.9626}{37.822}{63.069}{\char49{}\char46{}\char50{}\char53{}\char46{}\char41{}}%
+  \bookrun{cmex10}{9.9626}{96.340}{55.509}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{123.458}{53.889}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{45.610}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{45.610}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.010}{45.610}{v}%
+  \bookrun{cmr10}{9.9626}{30.990}{45.610}{e}%
+  \bookrun{cmr10}{9.9626}{39.391}{45.610}{that}%
+  \bookrun{msbm10}{9.9626}{61.600}{45.610}{Q}%
+  \bookrun{cmsy10}{9.9626}{73.181}{45.610}{\char18{}}%
+  \bookrun{msbm10}{9.9626}{84.701}{45.610}{Q}%
+  \bookrun{cmr10}{9.9626}{92.441}{45.610}{\char40{}}%
+  \bookrun{cmr10}{9.9626}{106.299}{45.609}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{113.499}{45.609}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{131.799}{45.609}{\char53{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{144.579}{45.609}{is}%
+  \bookrun{cmr10}{9.9626}{155.198}{45.609}{Galois}%
+  \bookrun{cmr10}{9.9626}{186.406}{45.609}{and}%
+  \bookrun{cmr10}{9.9626}{206.454}{45.609}{its}%
+  \bookrun{cmr10}{9.9626}{220.939}{45.609}{Galois}%
+  \bookrun{cmr10}{9.9626}{252.087}{45.609}{group}%
+  \bookrun{cmr10}{9.9626}{281.011}{45.609}{is}%
+  \bookrun{cmr10}{9.9626}{291.631}{45.609}{isomorphic}%
+  \bookrun{cmr10}{9.9626}{342.803}{45.609}{to}%
+  \bookrun{cmr10}{9.9626}{10.659}{33.429}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{14.560}{33.429}{Z}%
+  \bookrun{cmmi10}{9.9626}{21.220}{33.429}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{26.200}{33.429}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{31.180}{33.429}{Z}%
+  \bookrun{cmr10}{9.9626}{37.840}{33.429}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{43.841}{33.429}{\char2{}}%
+  \bookrun{cmr10}{9.9626}{53.800}{33.429}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{57.701}{33.429}{Z}%
+  \bookrun{cmmi10}{9.9626}{64.361}{33.429}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{69.341}{33.429}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{74.321}{33.429}{Z}%
+  \bookrun{cmr10}{9.9626}{80.981}{33.429}{\char41{}\char46{}}%
+  \bookrun{cmex10}{9.9626}{98.980}{25.869}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{126.098}{24.249}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.701}{15.969}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{15.969}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.011}{15.969}{v}%
+  \bookrun{cmr10}{9.9626}{30.991}{15.969}{e}%
+  \bookrun{cmr10}{9.9626}{39.871}{15.969}{that}%
+  \bookrun{msbm10}{9.9626}{62.561}{15.969}{Q}%
+  \bookrun{cmsy10}{9.9626}{74.981}{15.969}{\char18{}}%
+  \bookrun{msbm10}{9.9626}{87.341}{15.969}{Q}%
+  \bookrun{cmr10}{9.9626}{95.081}{15.969}{\char40{}}%
+  \bookrun{cmr10}{9.9626}{108.939}{15.969}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{116.139}{15.969}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{134.379}{15.969}{\char50{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{147.699}{15.969}{is}%
+  \bookrun{cmti10}{9.9626}{158.799}{15.969}{not}%
+  \bookrun{cmr10}{9.9626}{178.179}{15.969}{Galois\char44{}}%
+  \bookrun{cmr10}{9.9626}{212.957}{15.969}{and}%
+  \bookrun{cmr10}{9.9626}{233.426}{15.969}{compute}%
+  \bookrun{cmr10}{9.9626}{274.933}{15.969}{its}%
+  \bookrun{cmr10}{9.9626}{289.959}{15.969}{Galois}%
+  \bookrun{cmr10}{9.9626}{321.652}{15.969}{closure}%
+  \bookrun{cmsy10}{9.9626}{137.499}{6.429}{\char24{}}%
+  \bookrun{msbm10}{9.9626}{10.659}{3.789}{Q}%
+  \bookrun{cmsy10}{9.9626}{21.159}{3.789}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{31.658}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{39.458}{3.789}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{46.658}{3.789}{Pro}%
+  \bookrun{cmr10}{9.9626}{62.019}{3.789}{v}%
+  \bookrun{cmr10}{9.9626}{67.000}{3.789}{e}%
+  \bookrun{cmr10}{9.9626}{74.799}{3.789}{that}%
+  \bookrun{cmr10}{9.9626}{96.341}{3.789}{Aut}%
+  \bookrun{cmr10}{9.9626}{119.139}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{123.039}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{130.839}{3.789}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{147.998}{3.789}{D}%
+  \bookrun{cmr10}{9.9626}{160.719}{3.789}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{167.919}{3.789}{\char40{}Use}%
+  \bookrun{cmr10}{9.9626}{190.902}{3.789}{Exercise}%
+  \bookrun{cmr10}{9.9626}{230.178}{3.789}{IV\char46{}\char50{}\char46{}\char49{}\char54{}\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{137.499}{3.249}{\char61{}}%
+  \bookrun{msbm7}{6.9739}{113.259}{2.289}{Q}%
+  \bookrun{cmr7}{6.9739}{156.219}{2.289}{\char56{}}%
+  \bookpath{draw=none,fill=black!87.20}{(125.019,85.569) rectangle (155.499,85.149);}%
+  \bookpath{draw=none,fill=black!87.20}{(150.459,83.949) rectangle (155.499,83.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(106.299,55.929) rectangle (136.779,55.509);}%
+  \bookpath{draw=none,fill=black!87.20}{(131.799,54.309) rectangle (136.839,53.889);}%
+  \bookpath{draw=none,fill=black!87.20}{(108.939,26.289) rectangle (139.419,25.869);}%
+  \bookpath{draw=none,fill=black!87.20}{(134.379,24.669) rectangle (139.419,24.249);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.7; book page(s) 466.
+\begin{exercise}[6.7]
+Let $p>0$ be prime, and let $d\mid e$ be positive integers, so that there is an
+extension $\mathbb{F}^{d}_{p}\subseteq \mathbb{F}^{e}_{p}.$ Prove that \bookbox{46.529}{14.525}{5.855}{%
+  \bookrun{cmmi5}{4.9813}{42.456}{6.395}{e}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.855}{Aut}%
+  \bookrun{msbm10}{9.9626}{32.316}{5.855}{F}%
+  \bookrun{msbm7}{6.9739}{17.556}{4.355}{F}%
+  \bookrun{cmmi7}{6.9739}{38.376}{4.355}{p}%
+  \bookrun{cmmi5}{4.9813}{25.476}{3.275}{d}%
+  \bookrun{cmmi5}{4.9813}{21.816}{1.835}{p}%
+} is cyclic, and describe a generator of
+this group. (This generalizes Proposition $5.8;$ use Galois theory.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.8; book page(s) 466.
+\begin{exercise}[6.8]
+Let $k\subseteq F$ be a Galois extension of degree $n,\allowbreak $ and let $E$ be an intermediate
+field. Assume that $[E:k]$ is the smallest prime dividing $n.$ Prove $k\subseteq E$ is Galois.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.9; book page(s) 466.
+\begin{exercise}[6.9]
+Let $k\subseteq F$ be a Galois extension of degree $75.$ Prove that there exists an
+intermediate field $E,\allowbreak $ with $k\subsetneq E\subsetneq F,\allowbreak $ such that the extension $k\subseteq E$ is Galois.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.10; book page(s) 467.
+\begin{exercise}[6.10]
+Let $k\subseteq F$ be a Galois extension and $E$ an intermediate field. Prove that the
+normalizer of $\mathrm{Au}\mathrm{t}_{E}(F)$ in $\mathrm{Au}\mathrm{t}_{k}(F)$ is the set of $\sigma \in \mathrm{Au}\mathrm{t}_{k}(F)$ such that $\sigma (E)\subseteq E.$
+Use this to give an alternative proof of the fact that $E$ is Galois over $k$ if and
+only if $\mathrm{Au}\mathrm{t}_{E}(F)$ is normal in $\mathrm{Au}\mathrm{t}_{k}(F).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.11; book page(s) 467.
+\begin{exercise}[6.11]
+Let $k\subseteq E$ and $E\subseteq F$ be Galois extensions.
+
+$\bullet$ Find an example showing that $k\subseteq F$ is not necessarily Galois.
+$\bullet$ Prove that if every $\sigma \in \mathrm{Au}\mathrm{t}_{k}(E)$ is the restriction of an element of $\mathrm{Au}\mathrm{t}_{k}(F),\allowbreak $
+then $k\subseteq F$ \textit{is} Galois.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.12; book page(s) 467.
+\begin{exercise}[6.12]
+Find two algebraic extensions $k\subseteq F,\allowbreak k\subseteq K$ and embeddings $F\subseteq k,\allowbreak $
+$\sigma _{1}:K\subseteq k,\allowbreak \sigma _{2}:K\subseteq k$ extending $k\subseteq k,\allowbreak $ such that the composites $F\sigma _{1}(K),\allowbreak $
+$F\sigma _{2}(K)$ are \textit{not} isomorphic.
+Prove that no such example exists if $F$ and $K$ are Galois over $k.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.13; book page(s) 467.
+\begin{exercise}[6.13]
+$\triangleright$ Let $k\subseteq F$ and $k\subseteq K$ be Galois extensions, and assume $F$ and $K$ are
+subfields of a larger field. Prove that $k\subseteq FK$ and $k\subseteq F\cap K$ are both Galois
+extensions. $[\mathsection 6.4,\allowbreak \mathsection 7.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.14; book page(s) 467.
+\begin{exercise}[6.14]
+$\triangleright$ Let $k\subseteq F$ be a field extension, and let $\varphi _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \varphi _{m}\in \mathrm{Au}\mathrm{t}_{k}(F)$ be pairwise
+distinct automorphisms. Prove that $\varphi _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \varphi _{m}$ are linearly independent over $F.$
+(Recycle/adapt the hint for Exercise VI.6.15.) $[\mathsection 6.4,\allowbreak 6.16,\allowbreak \mathsection$IX.7.6]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.15; book page(s) 467.
+\begin{exercise}[6.15]
+\[
+\bookbox{275.659}{43.205}{34.575}{%
+  \bookrun{cmr10}{9.9626}{0.700}{34.535}{Let}%
+  \bookrun{cmmi10}{9.9626}{18.580}{34.535}{k}%
+  \bookrun{cmsy10}{9.9626}{26.800}{34.535}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{37.360}{34.535}{F}%
+  \bookrun{cmr10}{9.9626}{48.461}{34.535}{be}%
+  \bookrun{cmr10}{9.9626}{62.021}{34.535}{a}%
+  \bookrun{cmr10}{9.9626}{70.301}{34.535}{Galois}%
+  \bookrun{cmr10}{9.9626}{100.911}{34.535}{extension\char44{}}%
+  \bookrun{cmr10}{9.9626}{147.691}{34.535}{and}%
+  \bookrun{cmr10}{9.9626}{167.082}{34.535}{let}%
+  \bookrun{cmmi10}{9.9626}{181.481}{34.535}{\char11{}}%
+  \bookrun{cmsy10}{9.9626}{190.661}{34.535}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{200.081}{34.535}{F}%
+  \bookrun{cmr10}{9.9626}{207.880}{34.535}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{215.020}{34.535}{Pro}%
+  \bookrun{cmr10}{9.9626}{230.383}{34.535}{v}%
+  \bookrun{cmr10}{9.9626}{235.363}{34.535}{e}%
+  \bookrun{cmr10}{9.9626}{243.163}{34.535}{that}%
+  \bookrun{cmex10}{9.9626}{94.659}{24.756}{\char89{}}%
+  \bookrun{cmex10}{9.9626}{222.879}{24.756}{\char88{}}%
+  \bookrun{cmmi10}{9.9626}{28.118}{15.276}{N}%
+  \bookrun{cmr10}{9.9626}{53.379}{15.275}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{57.279}{15.275}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{63.699}{15.275}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{70.299}{15.275}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{122.799}{15.275}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{128.859}{15.275}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{132.759}{15.275}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{139.179}{15.275}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{143.080}{15.275}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{157.420}{15.275}{tr}%
+  \bookrun{cmr10}{9.9626}{182.439}{15.275}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{186.339}{15.275}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{192.759}{15.275}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{199.359}{15.275}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{251.919}{15.275}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{257.979}{15.275}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{261.879}{15.275}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{268.299}{15.275}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{272.200}{15.275}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{36.099}{13.775}{k}%
+  \bookrun{cmsy7}{6.9739}{40.539}{13.775}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{46.780}{13.775}{F}%
+  \bookrun{cmmi7}{6.9739}{165.219}{13.775}{k}%
+  \bookrun{cmsy7}{6.9739}{169.659}{13.775}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{175.900}{13.775}{F}%
+  \bookrun{cmmi7}{6.9739}{80.859}{2.915}{\char27{}}%
+  \bookrun{cmsy7}{6.9739}{85.720}{2.915}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{91.060}{2.915}{Aut}%
+  \bookrun{cmr7}{6.9739}{108.819}{2.915}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{111.939}{2.915}{F}%
+  \bookrun{cmr7}{6.9739}{118.059}{2.915}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{209.919}{2.915}{\char27{}}%
+  \bookrun{cmsy7}{6.9739}{214.779}{2.915}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{220.119}{2.915}{Aut}%
+  \bookrun{cmr7}{6.9739}{237.879}{2.915}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{240.999}{2.915}{F}%
+  \bookrun{cmr7}{6.9739}{247.119}{2.915}{\char41{}}%
+  \bookrun{cmmi5}{4.9813}{104.439}{1.835}{k}%
+  \bookrun{cmmi5}{4.9813}{233.499}{1.835}{k}%
+}
+\]
+
+(Exercise $4.19.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.16; book page(s) 467.
+\begin{exercise}[6.16]
+$\triangleright$ Let $k\subseteq F$ be a cyclic Galois extension of degree $d,\allowbreak $ and let $\varphi$ be a generator
+of $\mathrm{Au}\mathrm{t}_{k}(F).$ Let $\alpha \in F$ be an element such that $N_{k\subseteq F}(\alpha )=1.$
+$\bullet$ Prove that the automorphisms $\mathrm{id}_{F},\allowbreak \varphi ,\allowbreak ...,\allowbreak \varphi ^{d-1}$ are linearly independent
+over $F.$ (Exercise $6.14.)$
+$\bullet$ Prove that there exists a $\gamma \in F$ such that
+\[
+\bookbox{300.979}{13.398}{2.939}{%
+  \bookrun{cmr7}{6.9739}{113.079}{7.119}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{215.439}{7.119}{d}%
+  \bookrun{cmsy7}{6.9739}{219.580}{7.119}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{225.821}{7.119}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{251.019}{7.119}{d}%
+  \bookrun{cmsy7}{6.9739}{255.160}{7.119}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{261.400}{7.119}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char12{}}%
+  \bookrun{cmr10}{9.9626}{9.640}{2.979}{\char58{}\char61{}}%
+  \bookrun{cmmi10}{9.9626}{22.901}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{30.821}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{40.781}{2.979}{\char11{}\char39{}}%
+  \bookrun{cmr10}{9.9626}{53.741}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{57.641}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{63.341}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{69.401}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{79.361}{2.979}{\char11{}\char39{}}%
+  \bookrun{cmr10}{9.9626}{92.321}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{96.221}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{102.641}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{106.542}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{117.459}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{121.360}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{127.059}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{133.119}{2.979}{\char43{}}%
+  \bookrun{cmsy10}{9.9626}{143.079}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{147.519}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{151.960}{2.979}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{156.879}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{166.839}{2.979}{\char11{}\char39{}}%
+  \bookrun{cmr10}{9.9626}{179.799}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{183.700}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{190.119}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{195.699}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{200.140}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{204.580}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{208.900}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{230.259}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{234.160}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{240.579}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{244.480}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{265.779}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{269.680}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{275.379}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{281.979}{2.979}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{281.979}{2.979}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{292.540}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{297.519}{2.979}{\char58{}}%
+}
+\]
+
+$\bullet$ Prove that $\alpha \varphi (\alpha )\varphi ^{2}(\alpha )\cdot \cdot \cdot \varphi ^{d-1}(\alpha )\varphi ^{d}(\gamma )=\gamma ,\allowbreak $ and deduce that $\alpha =\beta /\varphi (\beta ).$
+
+Together with the result of Exercise $4.20,\allowbreak $ the conclusion is that an element $\alpha$ of
+a cyclic Galois extension as above has norm $1$ if \textit{and} \textit{only} \textit{if} there exists a $\beta$ such
+that $\alpha =\beta /\varphi (\beta ).$
+This is \textit{Hilbert's} \textit{theorem} $90$ (the 90-th theorem in Hilbert's \textit{Zahlbericht,} a report
+on the state of number theory at the end of the nineteenth century commissioned
+by the German Mathematical Society). $[6.17,\allowbreak \mathsection$IX.7.6, IX.7.18]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.17; book page(s) 467, 468.
+\begin{exercise}[6.17]
+Exercise $6.16$ should remind the reader of the proof of Proposition $6.19,\allowbreak $ and
+for good reasons. Assume that $k\subseteq F$ is a cyclic Galois extension of degree $m$ and
+that $k$ contains a primitive $m$-th root $\zeta$ of $1.$ Use Hilbert's theorem $90$ to prove
+
+that $F=k(\delta )$ for a $\delta$ such that $\delta ^{m}\in k,\allowbreak $ thereby recovering one direction of the
+statement of Proposition $6.19.$ (Hint: What is $N_{k\subseteq F}(\zeta ^{-1})?)$
+The case of Hilbert's theorem $90$ needed here is due to Kummer.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.18; book page(s) 468.
+\begin{exercise}[6.18]
+Use Hilbert's theorem $90$ to find all rational roots $a,\allowbreak b$ of the equation $a^{2}+$
+\[
+\bookbox{360.038}{27.154}{17.409}{%
+  \bookrun{cmr7}{6.9739}{4.959}{21.069}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{297.939}{21.069}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{319.179}{21.069}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{17.409}{b}%
+  \bookrun{cmmi10}{9.9626}{9.399}{17.409}{d}%
+  \bookrun{cmr10}{9.9626}{17.799}{17.409}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{28.719}{17.409}{\char49{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{40.119}{17.409}{where}%
+  \bookrun{cmmi10}{9.9626}{69.159}{17.409}{d}%
+  \bookrun{cmr10}{9.9626}{77.920}{17.409}{is}%
+  \bookrun{cmr10}{9.9626}{88.243}{17.409}{a}%
+  \bookrun{cmr10}{9.9626}{96.763}{17.409}{positiv}%
+  \bookrun{cmr10}{9.9626}{125.875}{17.409}{e}%
+  \bookrun{cmr10}{9.9626}{133.914}{17.409}{in}%
+  \bookrun{cmr10}{9.9626}{141.894}{17.409}{teger}%
+  \bookrun{cmr10}{9.9626}{167.075}{17.409}{that}%
+  \bookrun{cmr10}{9.9626}{188.903}{17.409}{is}%
+  \bookrun{cmr10}{9.9626}{199.226}{17.409}{not}%
+  \bookrun{cmr10}{9.9626}{217.185}{17.409}{a}%
+  \bookrun{cmr10}{9.9626}{225.765}{17.409}{square\char46{}}%
+  \bookrun{cmr10}{9.9626}{261.714}{17.409}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{281.074}{17.409}{t\char58{}}%
+  \bookrun{cmmi10}{9.9626}{292.661}{17.409}{a}%
+  \bookrun{cmr10}{9.9626}{304.779}{17.409}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{314.919}{17.409}{b}%
+  \bookrun{cmmi10}{9.9626}{323.679}{17.409}{d}%
+  \bookrun{cmr10}{9.9626}{332.439}{17.409}{equals}%
+  \bookrun{cmsy10}{9.9626}{74.979}{13.149}{\char112{}}%
+  \bookrun{cmsy7}{6.9739}{28.839}{7.809}{\char112{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{5.049}{N}%
+  \bookrun{cmr10}{9.9626}{49.419}{5.049}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{53.319}{5.049}{a}%
+  \bookrun{cmr10}{9.9626}{60.759}{5.049}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{70.719}{5.049}{b}%
+  \bookrun{cmsy10}{9.9626}{83.319}{5.049}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{91.059}{5.049}{d}%
+  \bookrun{cmr10}{9.9626}{96.218}{5.049}{\char41{}\char59{}}%
+  \bookrun{cmr10}{9.9626}{106.155}{5.049}{cf\char46{}}%
+  \bookrun{cmr10}{9.9626}{119.699}{5.049}{Exercise}%
+  \bookrun{cmr10}{9.9626}{158.961}{5.049}{\char49{}\char46{}\char49{}\char50{}\char46{}\char41{}}%
+  \bookrun{msbm7}{6.9739}{8.679}{2.289}{Q}%
+  \bookrun{cmsy7}{6.9739}{14.079}{2.289}{\char18{}}%
+  \bookrun{msbm7}{6.9739}{20.320}{2.289}{Q}%
+  \bookrun{cmr7}{6.9739}{25.720}{2.289}{\char40{}}%
+  \bookrun{cmsy7}{6.9739}{35.439}{2.289}{\char0{}}%
+  \bookrun{cmmi7}{6.9739}{41.679}{2.289}{d}%
+  \bookrun{cmr7}{6.9739}{45.759}{2.289}{\char41{}}%
+  \bookpath{draw=none,fill=black!87.20}{(83.319,13.569) rectangle (96.279,13.149);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.439,8.169) rectangle (45.819,7.809);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 6.19; book page(s) 468.
+\begin{exercise}[6.19]
+$\neg$ Let $k\subseteq F$ be a cyclic Galois extension of degree $d,\allowbreak $ and let $\varphi$ be a generator
+of $\mathrm{Au}\mathrm{t}_{k}(F).$ Let $\alpha \in F$ be an element such that tr\bookbox{54.263}{12.176}{3.823}{%
+  \bookrun{cmr10}{9.9626}{17.980}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{21.880}{3.783}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{28.300}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{35.080}{3.783}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{45.819}{3.783}{\char48{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{F}%
+} Prove an `additive
+version' of Hilbert's theorem $90:$
+
+$\bullet$ Prove that there exists a $\gamma \in F$ such that tr\bookbox{53.120}{12.176}{3.783}{%
+  \bookrun{cmr10}{9.9626}{17.980}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{21.880}{3.783}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{27.580}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{34.180}{3.783}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{34.180}{3.783}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{44.680}{3.783}{\char48{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{F}%
+}
+$\bullet$ Stare at the expression
+\[
+\bookbox{303.499}{13.398}{2.979}{%
+  \bookrun{cmr7}{6.9739}{92.919}{7.119}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{232.359}{7.119}{d}%
+  \bookrun{cmsy7}{6.9739}{236.499}{7.119}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{242.740}{7.119}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{271.839}{7.119}{d}%
+  \bookrun{cmsy7}{6.9739}{275.979}{7.119}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{282.219}{7.119}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char11{}\char39{}}%
+  \bookrun{cmr10}{9.9626}{13.660}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{17.561}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{23.260}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{29.333}{2.979}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{39.280}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{43.181}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{51.760}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{61.720}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{68.260}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{72.161}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{78.581}{2.979}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{86.380}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{97.239}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{101.139}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{106.839}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{112.959}{2.979}{\char43{}}%
+  \bookrun{cmsy10}{9.9626}{122.918}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{127.359}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{131.799}{2.979}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{136.718}{2.979}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{146.678}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{150.578}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{159.218}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{169.178}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{175.718}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{179.618}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{186.038}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{192.039}{2.979}{\char43{}}%
+  \bookrun{cmsy10}{9.9626}{201.998}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{206.439}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{210.879}{2.979}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{215.858}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{225.818}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{247.179}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{251.079}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{257.499}{2.979}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{265.299}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{286.539}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{290.439}{2.979}{\char13{}}%
+  \bookrun{cmr10}{9.9626}{296.139}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{300.039}{2.979}{\char58{}}%
+}
+\]
+
+$\bullet$ Prove that there exists a $\beta \in F$ such that $\alpha =\beta -\varphi (\beta ).$
+
+Together with Exercise $4.20,\allowbreak $ this says that an element $\alpha$ of a cyclic Galois extension
+as above has trace $0$ if and only if there exists a $\beta$ such that $\alpha =\beta -\varphi (\beta ).$ For an
+application, see Exercise $7.15.[7.15]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

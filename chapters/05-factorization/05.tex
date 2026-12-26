@@ -1,0 +1,268 @@
+% !TeX root = ../../main.tex
+
+\subsection{Irreducibility of polynomials}
+
+% Source: Aluffi, Chapter V, Exercise 5.1; book page(s) 289.
+\begin{exercise}[5.1]
+$\neg$ Let $f(x)\in \mathbb{C}[x].$ Prove that $a\in \mathbb{C}$ is a root of $f$ with multiplicity $r$ if and
+only if $f(a)=f^{\prime }(a)=\cdot \cdot \cdot =f^{(r-1)}(a)=0$ and $f^{(r)}(a)\not =0,\allowbreak $ where $f^{(k)}(a)$ denotes
+the value of the $k$-th derivative of $f$ at $a.$ Deduce that $f(x)\in \mathbb{C}[x]$ has multiple
+roots if and only if gcd($f(x),\allowbreak f^{\prime }(x))\not =1.[5.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.2; book page(s) 289.
+\begin{exercise}[5.2]
+Let $F$ be a subfield of $\mathbb{C},\allowbreak $ and let $f(x)$ be an irreducible polynomial in $F[x].$
+Prove that $f(x)$ has no multiple roots in $\mathbb{C}.$ (Use Exercises $2.22$ and $5.1.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.3; book page(s) 289.
+\begin{exercise}[5.3]
+Let $R$ be a ring, and let $f(x)=a_{2n}x^{2n}+a_{2n-2}x^{2n-2}+\cdot \cdot \cdot +a_{2}x^{2}+a_{0}\in R[x]$
+be a polynomial only involving \textit{even} powers of $x.$ Prove that if $g(x)$ is a factor of
+$f(x),\allowbreak $ so is $g(-x).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.4; book page(s) 289.
+\begin{exercise}[5.4]
+Show that $x^{4}+x^{2}+1$ is reducible in $\mathbb{Z}[x].$ Prove that it has \textit{no} rational roots,
+without finding its (complex) roots.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.5; book page(s) 289.
+\begin{exercise}[5.5]
+$\triangleright$ Prove Proposition $5.3.[\mathsection 5.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.6; book page(s) 289.
+\begin{exercise}[5.6]
+$\triangleright$ Construct fields with $27$ elements and with $121$ elements. $[\mathsection 5.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.7; book page(s) 290.
+\begin{exercise}[5.7]
+Let $R$ be an integral domain, and let $f(x)\in R[x]$ be a polynomial of degree $d.$
+Prove that $f(x)$ is determined by its value at any $d+1$ distinct elements of $R.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.8; book page(s) 290.
+\begin{exercise}[5.8]
+$\neg$ Let $K$ be a field, and let $a_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak a_{d}$ be distinct elements of $K.$ Given any
+elements $b_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak b_{d}$ in $K,\allowbreak $ construct explicitly a polynomial $f(x)\in K[x]$ of degree
+at most $d$ such that $f(a_{0})=b_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak f(a_{d})=b_{d},\allowbreak $ and show that this polynomial is
+unique. (Hint: First solve the problem assuming that only one $b_{i}$ is not equal to
+zero.) This process is called \textit{Lagrange} \textit{interpolation.} $[5.9]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.9; book page(s) 290.
+\begin{exercise}[5.9]
+$\neg$ Pretend you can factor integers, and then use Lagrange interpolation (cf. Exercise $5.8)$ to give a finite algorithm to factor \textit{polynomials}\textsuperscript{22} with integer coefficients
+over $\mathbb{Q}[x].$ Use your algorithm to factor $(x-1)(x-2)(x-3)(x-4)+1.[5.10]$
+
+% Source footnote 22.
+\[
+\bookbox{263.265}{10.652}{0.000}{%
+  \bookrun{cmr6}{5.9776}{0.700}{5.336}{\char50{}\char50{}}%
+  \bookrun{cmr8}{7.9701}{8.560}{2.516}{It}%
+  \bookrun{cmr8}{7.9701}{17.677}{2.516}{is}%
+  \bookrun{cmr8}{7.9701}{26.220}{2.516}{in}%
+  \bookrun{cmr8}{7.9701}{36.144}{2.516}{fact}%
+  \bookrun{cmr8}{7.9701}{52.815}{2.516}{m}%
+  \bookrun{cmr8}{7.9701}{59.656}{2.516}{uc}%
+  \bookrun{cmr8}{7.9701}{67.878}{2.516}{h}%
+  \bookrun{cmr8}{7.9701}{75.440}{2.516}{harder}%
+  \bookrun{cmr8}{7.9701}{102.267}{2.516}{to}%
+  \bookrun{cmr8}{7.9701}{112.591}{2.516}{factor}%
+  \bookrun{cmr8}{7.9701}{136.808}{2.516}{in}%
+  \bookrun{cmr8}{7.9701}{143.611}{2.516}{tegers}%
+  \bookrun{cmr8}{7.9701}{168.195}{2.516}{than}%
+  \bookrun{cmr8}{7.9701}{187.923}{2.516}{in}%
+  \bookrun{cmr8}{7.9701}{194.726}{2.516}{teger}%
+  \bookrun{cmr8}{7.9701}{215.940}{2.516}{polynomials\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.10; book page(s) 290.
+\begin{exercise}[5.10]
+Prove that the polynomial $(x-1)(x-2)\cdot \cdot \cdot (x-n)-1$ is irreducible in $\mathbb{Q}[x]$
+for all $n\geq 1.$ (Hint: Think along the lines of Exercise $5.9.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.11; book page(s) 290.
+\begin{exercise}[5.11]
+$\triangleright$ Let $F$ be a finite field. Prove that there are irreducible polynomials in $F[x]$
+of arbitrarily high degree. (Hint: Exercise $2.24.)[\mathsection 5.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.12; book page(s) 290.
+\begin{exercise}[5.12]
+Prove that applying the construction in Proposition $5.7$ to an irreducible
+\textit{linear} polynomial in $k[x]$ produces a field isomorphic to $k.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.13; book page(s) 290.
+\begin{exercise}[5.13]
+$\triangleright$ Let $k$ be a field, and let $f\in k[x]$ be any polynomial. Prove that there is an
+extension $k\subseteq F$ in which $f$ factors completely as a product of linear terms. $[\mathsection 5.2,\allowbreak $
+$\mathsection$VI.7.3]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.14; book page(s) 290.
+\begin{exercise}[5.14]
+How many different embeddings of the field $\mathbb{Q}[t]/(t^{3}-2)$ are there in $\mathbb{R}?$
+How many in $\mathbb{C}?$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.15; book page(s) 290.
+\begin{exercise}[5.15]
+Prove Lemma $5.10.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.16; book page(s) 290.
+\begin{exercise}[5.16]
+$\triangleright$ If you know about the `maximum modulus principle' in complex analysis:
+formulate and prove the `minimum modulus principle' used in the sketch of the
+proof of the fundamental theorem of algebra. $[\mathsection 5.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.17; book page(s) 290.
+\begin{exercise}[5.17]
+$\triangleright$ Let $f\in \mathbb{R}[x]$ be a polynomial of \textit{odd} degree. Use the intermediate value
+theorem to give an `algebra-free' proof of the fact that $f$ has real roots. $[\mathsection 5.3,\allowbreak $
+$\mathsection$VII.7.1]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.18; book page(s) 290.
+\begin{exercise}[5.18]
+Let $f\in \mathbb{Z}[x]$ be a cubic polynomial such that $f(0)$ and $f(1)$ are odd and
+with odd leading coefficient. Prove that $f$ is irreducible in $\mathbb{Q}[x].$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.19; book page(s) 290.
+\begin{exercise}[5.19]
+\[
+\bookbox{332.241}{19.869}{2.980}{%
+  \bookrun{cmsy10}{9.9626}{122.499}{11.199}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{Giv}%
+  \bookrun{cmr10}{9.9626}{16.255}{2.979}{e}%
+  \bookrun{cmr10}{9.9626}{23.214}{2.979}{a}%
+  \bookrun{cmr10}{9.9626}{30.714}{2.979}{proof}%
+  \bookrun{cmr10}{9.9626}{55.975}{2.979}{of}%
+  \bookrun{cmr10}{9.9626}{66.539}{2.979}{the}%
+  \bookrun{cmr10}{9.9626}{82.838}{2.979}{fact}%
+  \bookrun{cmr10}{9.9626}{101.666}{2.979}{that}%
+  \bookrun{cmr10}{9.9626}{130.784}{2.980}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{138.284}{2.980}{is}%
+  \bookrun{cmr10}{9.9626}{147.523}{2.980}{not}%
+  \bookrun{cmr10}{9.9626}{164.386}{2.980}{rational}%
+  \bookrun{cmr10}{9.9626}{200.667}{2.980}{b}%
+  \bookrun{cmr10}{9.9626}{205.887}{2.980}{y}%
+  \bookrun{cmr10}{9.9626}{213.748}{2.980}{using}%
+  \bookrun{cmr10}{9.9626}{239.055}{2.980}{Eisenstein\char39{}s}%
+  \bookrun{cmr10}{9.9626}{292.224}{2.980}{criterion\char46{}}%
+  \bookpath{draw=none,fill=black!87.20}{(130.784,11.620) rectangle (135.824,11.200);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.20; book page(s) 290.
+\begin{exercise}[5.20]
+Prove that $x^{6}+4x^{3}+1$ is irreducible by using Eisenstein's criterion.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.21; book page(s) 290.
+\begin{exercise}[5.21]
+Prove that $1+x+x^{2}+\cdot \cdot \cdot +x^{n-1}$ is \textit{re}ducible over $\mathbb{Z}$ if $n$ is \textit{not} prime.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.22; book page(s) 290.
+\begin{exercise}[5.22]
+Let $R$ be a UFD, and let $a\in R$ be an element that is not divisible by
+the square of some irreducible element in its factorization. Prove that $x^{n}-a$ is
+irreducible for every integer $n\geq 1.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.23; book page(s) 290.
+\begin{exercise}[5.23]
+Decide whether $y^{5}+x^{2}y^{3}+x^{3}y^{2}+x$ is reducible or irreducible in $\mathbb{C}[x,\allowbreak y].$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 5.24; book page(s) 291.
+\begin{exercise}[5.24]
+Prove that $\mathbb{C}[x,\allowbreak y,\allowbreak z,\allowbreak w]/(xw-yz)$ is an integral domain, by using Eisenstein's
+criterion. (I used this ring as an example in $\mathsection 2.2,\allowbreak $ but I did not have the patience
+to prove that it was a domain back then!)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

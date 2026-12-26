@@ -1,0 +1,446 @@
+% !TeX root = ../../main.tex
+
+\subsection{Canonical forms}
+
+% Source: Aluffi, Chapter VI, Exercise 7.1; book page(s) 381.
+\begin{exercise}[7.1]
+$\triangleright$ Complete the proof of Lemma $7.2.[\mathsection 7.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.2; book page(s) 381.
+\begin{exercise}[7.2]
+$\triangleright$ Prove that the characteristic polynomial of the companion matrix of a monic
+polynomial $f(t)$ equals $f(t).[\mathsection 7.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.3; book page(s) 381.
+\begin{exercise}[7.3]
+$\triangleright$ Prove that two linear transformations of a vector space of dimension $\leq 3$ are
+similar if and only if they have the same characteristic and minimal polynomials.
+Is this true in dimension $4?[\mathsection 6.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.4; book page(s) 381.
+\begin{exercise}[7.4]
+$\triangleright$ Let $k$ be a field, and let $K$ be a field containing $k.$ Two square matrices
+$A,\allowbreak B\in \mathcal{M}_{n}(k)$ may be viewed as matrices with entries in the larger field $K.$ Prove
+that $A$ and $B$ are similar over $k$ if and only if they are similar over $K.[\mathsection 7.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.5; book page(s) 381.
+\begin{exercise}[7.5]
+\[
+\bookbox{235.119}{71.687}{63.323}{%
+  \bookrun{cmr10}{9.9626}{0.700}{63.303}{Find}%
+  \bookrun{cmr10}{9.9626}{24.367}{63.303}{the}%
+  \bookrun{cmr10}{9.9626}{41.504}{63.303}{rational}%
+  \bookrun{cmr10}{9.9626}{78.569}{63.303}{canonical}%
+  \bookrun{cmr10}{9.9626}{122.321}{63.303}{form}%
+  \bookrun{cmr10}{9.9626}{145.880}{63.303}{of}%
+  \bookrun{cmr10}{9.9626}{157.222}{63.303}{a}%
+  \bookrun{cmr10}{9.9626}{165.502}{63.303}{diagonal}%
+  \bookrun{cmr10}{9.9626}{205.363}{63.303}{matrix}%
+  \bookrun{cmex10}{9.9626}{109.299}{54.243}{\char48{}}%
+  \bookrun{cmex10}{9.9626}{191.978}{54.243}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{118.000}{46.863}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{140.918}{46.863}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{158.498}{46.863}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{162.938}{46.863}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{167.378}{46.863}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{184.358}{46.863}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{123.818}{45.363}{\char49{}}%
+  \bookrun{cmex10}{9.9626}{109.299}{36.723}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{191.978}{36.723}{\char67{}}%
+  \bookrun{cmr10}{9.9626}{120.638}{34.623}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{138.278}{34.623}{\char21{}}%
+  \bookrun{cmmi10}{9.9626}{158.498}{34.623}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{162.938}{34.623}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{167.378}{34.623}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{184.358}{34.623}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{144.098}{33.123}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{109.299}{30.722}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{191.978}{30.723}{\char67{}}%
+  \bookrun{cmmi10}{9.9626}{202.358}{25.263}{\char59{}}%
+  \bookrun{cmex10}{9.9626}{109.299}{24.783}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{191.978}{24.783}{\char67{}}%
+  \bookrun{cmr10}{9.9626}{121.778}{23.943}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{141.998}{23.943}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{185.497}{23.943}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{159.878}{22.923}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{121.778}{19.983}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{141.998}{19.983}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{163.778}{19.983}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{185.497}{19.983}{\char46{}}%
+  \bookrun{cmex10}{9.9626}{109.299}{18.363}{\char64{}}%
+  \bookrun{cmex10}{9.9626}{191.978}{18.363}{\char65{}}%
+  \bookrun{cmr10}{9.9626}{167.618}{16.983}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{121.778}{15.963}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{141.998}{15.963}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{185.497}{15.963}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{120.638}{3.783}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{140.918}{3.783}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{158.498}{3.783}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{162.938}{3.783}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{167.378}{3.783}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{181.719}{3.783}{\char21{}}%
+  \bookrun{cmmi7}{6.9739}{187.538}{2.283}{r}%
+}
+\]
+assuming that the $\lambda _{i}$ are all distinct.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.6; book page(s) 382.
+\begin{exercise}[7.6]
+\[
+\bookbox{213.257}{45.323}{15.179}{%
+  \bookrun{cmr10}{9.9626}{0.700}{36.939}{Let}%
+  \bookrun{cmex10}{9.9626}{122.619}{35.139}{\char48{}}%
+  \bookrun{cmex10}{9.9626}{199.417}{35.139}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{135.219}{27.399}{\char54{}}%
+  \bookrun{cmsy10}{9.9626}{153.999}{27.399}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{161.738}{27.399}{\char49{}\char48{}}%
+  \bookrun{cmsy10}{9.9626}{181.718}{27.399}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{189.458}{27.399}{\char49{}\char48{}}%
+  \bookrun{cmex10}{9.9626}{122.619}{17.199}{\char64{}}%
+  \bookrun{cmex10}{9.9626}{199.417}{17.199}{\char65{}}%
+  \bookrun{cmmi10}{9.9626}{101.859}{15.159}{A}%
+  \bookrun{cmr10}{9.9626}{112.120}{15.159}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{135.218}{15.159}{\char51{}}%
+  \bookrun{cmsy10}{9.9626}{156.518}{15.159}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{164.258}{15.159}{\char53{}}%
+  \bookrun{cmsy10}{9.9626}{184.178}{15.159}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{191.918}{15.159}{\char54{}}%
+  \bookrun{cmmi10}{9.9626}{209.797}{15.159}{\char58{}}%
+  \bookrun{cmsy10}{9.9626}{131.318}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{139.058}{2.979}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{160.358}{2.979}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{188.078}{2.979}{\char51{}}%
+}
+\]
+
+$\bullet$ Compute the characteristic polynomial of $A.$
+$\bullet$ Find the minimal polynomial of $A$ (use the Cayley-Hamilton theorem!).
+$\bullet$ Find the invariant factors of $A.$
+$\bullet$ Find the rational canonical form of $A.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.7; book page(s) 382.
+\begin{exercise}[7.7]
+Let $V$ be a $k$-vector space of dimension $n,\allowbreak $ and let $\alpha \in \mathrm{En}\mathrm{d}_{k}(V).$ Prove that
+the minimal and characteristic polynomials of $\alpha$ coincide if and only if there is a
+vector \textbf{v} $\in V$ such that
+\[
+\bookbox{122.084}{13.338}{2.979}{%
+  \bookrun{cmmi7}{6.9739}{91.778}{7.059}{n}%
+  \bookrun{cmsy7}{6.9739}{96.699}{7.059}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{102.940}{7.059}{\char49{}}%
+  \bookrun{cmbx10}{9.9626}{0.700}{2.979}{v}%
+  \bookrun{cmmi10}{9.9626}{6.940}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{21.280}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{27.700}{2.979}{\char40{}}%
+  \bookrun{cmbx10}{9.9626}{31.600}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{37.840}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{41.740}{2.979}{\char59{}}%
+  \bookrun{cmsy10}{9.9626}{56.020}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{60.461}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{64.901}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{70.960}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{85.360}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{107.378}{2.979}{\char40{}}%
+  \bookrun{cmbx10}{9.9626}{111.279}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{117.518}{2.979}{\char41{}}%
+}
+\]
+
+is a basis of $V.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.8; book page(s) 382.
+\begin{exercise}[7.8]
+Let $V$ be a $k$-vector space of dimension $n,\allowbreak $ and let $\alpha \in \mathrm{En}\mathrm{d}_{k}(V).$ Prove that the
+characteristic polynomial $P_{\alpha }(t)$ divides a power of the minimal polynomial $m_{\alpha }(t).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.9; book page(s) 382.
+\begin{exercise}[7.9]
+What is the number of distinct similarity classes of linear transformations on
+an $n$-dimensional vector space with one fixed eigenvalue $\lambda$ with algebraic multiplicity $n?$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.10; book page(s) 382.
+\begin{exercise}[7.10]
+Classify all square matrices $A\in \mathcal{M}_{n}(k)$ such that $A^{2}=A,\allowbreak $ up to similarity.
+Describe the action of such matrices `geometrically'.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.11; book page(s) 382.
+\begin{exercise}[7.11]
+A square matrix $A\in \mathcal{M}_{n}(k)$ is \textit{nilpotent} (cf. Exercise V.4.19) if $A^{k}=0$ for
+some integer $k.$
+
+$\bullet$ Characterize nilpotent matrices in terms of their Jordan canonical form.
+$\bullet$ Prove that if $A^{k}=0$ for some integer $k,\allowbreak $ then $A^{k}=0$ for some integer $k$ no
+larger than $n(=$ the size of the matrix).
+$\bullet$ Prove that the trace of a nilpotent matrix is $0.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.12; book page(s) 382.
+\begin{exercise}[7.12]
+$\neg$ Let $V$ be a finite-dimensional $k$-vector space, and let $\alpha \in \mathrm{En}\mathrm{d}_{k}(V)$ be a
+diagonalizable linear transformation. Assume that $W\subseteq V$ is an invariant subspace,
+so that $\alpha$ induces a linear transformation $\alpha \mid _{W}\in \mathrm{En}\mathrm{d}_{k}(W).$ Prove that $\alpha \mid _{W}$ is also
+diagonalizable. (Use Proposition $7.18.)[7.14]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.13; book page(s) 382.
+\begin{exercise}[7.13]
+$\neg$ Let $R$ be an integral domain. Assume that $A\in \mathcal{M}_{n}(R)$ is diagonalizable,
+with distinct eigenvalues. Let $B\in \mathcal{M}_{n}(R)$ be such that $AB=BA.$ Prove that
+$B$ is also diagonalizable, and in fact it is diagonal w.r.t. a basis of eigenvectors
+of $A.$ (If $P$ is such that $PAP^{-1}$ is diagonal, note that $PAP^{-1}$ and $PBP^{-1}$ also
+commute.) $[7.14]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.14; book page(s) 382.
+\begin{exercise}[7.14]
+Prove that `commuting transformations may be simultaneously diagonalized',
+in the following sense. Let $V$ be a finite-dimensional vector space, and let $\alpha ,\allowbreak \beta \in$
+$\mathrm{En}\mathrm{d}_{k}(V)$ be diagonalizable transformations. Assume that $\alpha \beta =\beta \alpha .$ Prove that $V$
+has a basis consisting of eigenvectors of both $\alpha$ and $\beta .$ (Argue as in Exercise $7.13$
+to reduce to the case in which $V$ is an eigenspace for $\alpha ;$ then use Exercise $7.12.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.15; book page(s) 383.
+\begin{exercise}[7.15]
+A \textit{complete} \textit{flag} of subspaces of a vector space $V$ of dimension $n$ is a sequence
+of nested subspaces
+\[
+\bookbox{156.789}{12.459}{3.809}{%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{8.500}{3.789}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{19.000}{3.789}{V}%
+  \bookrun{msbm10}{9.9626}{32.020}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{42.581}{3.789}{V}%
+  \bookrun{msbm10}{9.9626}{55.600}{3.789}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{66.100}{3.789}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{70.540}{3.789}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{74.981}{3.789}{\char1{}}%
+  \bookrun{msbm10}{9.9626}{80.500}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{90.999}{3.789}{V}%
+  \bookrun{msbm10}{9.9626}{115.240}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{125.740}{3.789}{V}%
+  \bookrun{cmr10}{9.9626}{139.720}{3.789}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{150.281}{3.789}{V}%
+  \bookrun{cmr7}{6.9739}{24.820}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{48.400}{2.289}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{96.820}{2.289}{n}%
+  \bookrun{cmsy7}{6.9739}{101.741}{2.289}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{107.982}{2.289}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{131.560}{2.289}{n}%
+}
+\]
+with dim $V_{i}=i.$ In other words, a complete flag is a composition series in the sense
+of Exercise $1.16.$
+Let $V$ be a finite-dimensional vector space over an algebraically closed field.
+Prove that every linear transformation $\alpha$ of $V$ preserves a complete flag: that is,
+there is a complete flag as above and such that $\alpha (V_{i})\subseteq V_{i}.$
+Find a linear transformation of $\mathbb{R}^{2}$ that does not preserve a complete flag.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.16; book page(s) 383.
+\begin{exercise}[7.16]
+\textit{(Schur} \textit{form)} Let $A\in \mathcal{M}_{n}(\mathbb{C}).$ Prove that there exists a \textit{unitary} matrix
+\[
+\bookbox{269.120}{84.033}{75.323}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{75.363}{P}%
+  \bookrun{cmsy10}{9.9626}{11.200}{75.363}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{20.619}{75.363}{U\char40{}}%
+  \bookrun{cmmi10}{9.9626}{32.019}{75.363}{n}%
+  \bookrun{cmr10}{9.9626}{38.020}{75.363}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{45.160}{75.363}{suc}%
+  \bookrun{cmr10}{9.9626}{58.723}{75.363}{h}%
+  \bookrun{cmr10}{9.9626}{67.603}{75.363}{that}%
+  \bookrun{cmex10}{9.9626}{121.719}{66.303}{\char48{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{66.303}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{130.479}{59.044}{\char21{}}%
+  \bookrun{cmsy10}{9.9626}{153.340}{59.043}{\char3{}}%
+  \bookrun{cmsy10}{9.9626}{175.120}{59.043}{\char3{}}%
+  \bookrun{cmmi10}{9.9626}{198.280}{59.043}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{202.721}{59.043}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{207.161}{59.043}{\char58{}}%
+  \bookrun{cmsy10}{9.9626}{228.700}{59.043}{\char3{}}%
+  \bookrun{cmr7}{6.9739}{136.300}{57.543}{\char49{}}%
+  \bookrun{cmex10}{9.9626}{121.719}{48.783}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{48.783}{\char67{}}%
+  \bookrun{cmr10}{9.9626}{133.120}{46.803}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{150.700}{46.803}{\char21{}}%
+  \bookrun{cmsy10}{9.9626}{175.120}{46.803}{\char3{}}%
+  \bookrun{cmmi10}{9.9626}{198.280}{46.803}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{202.720}{46.803}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{207.161}{46.803}{\char58{}}%
+  \bookrun{cmsy10}{9.9626}{228.700}{46.803}{\char3{}}%
+  \bookrun{cmr7}{6.9739}{156.520}{45.303}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{121.719}{42.783}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{42.784}{\char67{}}%
+  \bookrun{cmex10}{9.9626}{121.719}{36.844}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{36.844}{\char67{}}%
+  \bookrun{cmr10}{9.9626}{134.200}{36.123}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{154.479}{36.123}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{229.839}{36.123}{\char46{}}%
+  \bookrun{cmsy7}{6.9739}{254.980}{35.463}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{261.220}{35.463}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{172.359}{35.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{199.659}{35.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{134.200}{32.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{154.479}{32.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{176.199}{32.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{203.559}{32.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{229.839}{32.163}{\char46{}}%
+  \bookrun{cmmi10}{9.9626}{91.539}{31.323}{A}%
+  \bookrun{cmr10}{9.9626}{101.799}{31.323}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{112.299}{31.323}{P}%
+  \bookrun{cmmi10}{9.9626}{247.180}{31.325}{P}%
+  \bookrun{cmmi10}{9.9626}{265.660}{31.323}{\char58{}}%
+  \bookrun{cmex10}{9.9626}{121.719}{30.844}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{30.844}{\char67{}}%
+  \bookrun{cmr10}{9.9626}{180.099}{29.164}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{207.399}{29.164}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{134.200}{28.143}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{154.479}{28.143}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{229.839}{28.143}{\char46{}}%
+  \bookrun{cmex10}{9.9626}{121.719}{24.845}{\char66{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{24.845}{\char67{}}%
+  \bookrun{cmex10}{9.9626}{121.719}{18.485}{\char64{}}%
+  \bookrun{cmex10}{9.9626}{236.800}{18.485}{\char65{}}%
+  \bookrun{cmr10}{9.9626}{133.119}{15.963}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{153.339}{15.963}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{170.979}{15.963}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{175.419}{15.963}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{179.859}{15.963}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{194.199}{15.963}{\char21{}}%
+  \bookrun{cmsy10}{9.9626}{228.700}{15.963}{\char3{}}%
+  \bookrun{cmmi7}{6.9739}{200.020}{14.463}{n}%
+  \bookrun{cmsy7}{6.9739}{204.941}{14.463}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{211.182}{14.463}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{133.121}{3.783}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{153.341}{3.783}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{170.981}{3.783}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{175.421}{3.783}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{179.861}{3.783}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{202.421}{3.783}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{225.581}{3.783}{\char21{}}%
+  \bookrun{cmmi7}{6.9739}{231.400}{2.283}{n}%
+}
+\]
+So not only is $A$ similar to an upper triangular matrix (this is already guaranteed
+by the Jordan canonical form), but a matrix of change of basis $P$ `triangularizing'
+the matrix $A$ can in fact be chosen to be in U($n).$ (Argue inductively on $n.$ Since
+$\mathbb{C}$ is algebraically closed, $A$ has at least one eigenvector \textbf{v}\bookbox{8.600}{12.173}{3.769}{%
+  \bookrun{cmr10}{9.9626}{5.140}{3.789}{\char44{}}%
+  \bookrun{cmr7}{6.9739}{0.700}{2.289}{\char49{}}%
+} and we may assume
+$($\textbf{v}\bookbox{8.540}{12.182}{3.749}{%
+  \bookrun{cmmi10}{9.9626}{5.080}{3.789}{\char59{}}%
+  \bookrun{cmr7}{6.9739}{0.700}{2.289}{\char49{}}%
+} \textbf{v}\bookbox{30.740}{12.173}{3.749}{%
+  \bookrun{cmr10}{9.9626}{5.140}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{11.800}{3.789}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{22.300}{3.789}{\char49{}\char46{}}%
+  \bookrun{cmr7}{6.9739}{0.700}{2.289}{\char49{}}%
+} For the induction step, consider the complement \textbf{v}\bookbox{11.000}{14.689}{4.769}{%
+  \bookrun{cmsy7}{6.9739}{0.880}{8.409}{\char63{}}%
+  \bookrun{cmr10}{9.9626}{7.540}{4.809}{\char59{}}%
+  \bookrun{cmr7}{6.9739}{0.700}{2.289}{\char49{}}%
+} cf. Exercise $6.17,\allowbreak $
+and keep in mind Exercise $6.18.)$
+The upper triangular matrix is a \textit{Schur} \textit{form} for $A.$ It is (of course) not unique.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.17; book page(s) 383.
+\begin{exercise}[7.17]
+$\neg$ A matrix $M\in \mathcal{M}_{n}(\mathbb{C})$ is \textit{normal} if $MM^{\dagger }=M^{\dagger }M.$ Note that unitary
+matrices and hermitian matrices are both normal.
+Prove that triangular normal matrices are diagonal. $[7.18]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.18; book page(s) 383.
+\begin{exercise}[7.18]
+$\neg$ Prove the \textit{spectral} \textit{theorem} \textit{for} \textit{normal} \textit{operators:} if $M$ is a normal matrix,
+then there exists an orthonormal basis of eigenvectors of $M.$ Therefore, normal
+operators are diagonalizable; they determine a spectral decomposition of the vector
+space on which they act. (Consider the Schur form of $M;$ cf. Exercise $7.16.$ Use
+Exercise $7.17.)[7.19,\allowbreak 7.20]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.19; book page(s) 383.
+\begin{exercise}[7.19]
+Prove that a matrix $M\in \mathcal{M}_{n}(\mathbb{C})$ is normal \textit{if} \textit{and} \textit{only} \textit{if} it admits an
+orthonormal basis of eigenvectors. (Exercise $7.18$ gives one direction; prove the
+converse.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VI, Exercise 7.20; book page(s) 383.
+\begin{exercise}[7.20]
+$\triangleright$ Prove that real symmetric matrices are diagonalizable and admit an orthonormal basis of eigenvectors. (This is an immediate consequence of Exercise $7.18$
+and Exercise $6.22.)[\mathsection 7.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
