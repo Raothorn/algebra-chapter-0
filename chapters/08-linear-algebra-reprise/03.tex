@@ -1,0 +1,832 @@
+% !TeX root = ../../main.tex
+
+\subsection{Base change}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.1; book page(s) 520.
+\begin{exercise}[3.1]
+\[
+\bookbox{360.062}{34.234}{18.123}{%
+  \bookrun{cmex10}{9.9626}{215.079}{25.564}{\char80{}}%
+  \bookrun{cmmi10}{9.9626}{23.380}{18.124}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{31.660}{18.124}{V}%
+  \bookrun{cmr10}{9.9626}{38.320}{18.124}{erify}%
+  \bookrun{cmr10}{9.9626}{60.920}{18.124}{that}%
+  \bookrun{cmr10}{9.9626}{82.382}{18.124}{a}%
+  \bookrun{cmr10}{9.9626}{90.602}{18.124}{com}%
+  \bookrun{cmr10}{9.9626}{108.006}{18.124}{bination}%
+  \bookrun{cmr10}{9.9626}{147.306}{18.124}{of}%
+  \bookrun{cmr10}{9.9626}{158.528}{18.124}{pure}%
+  \bookrun{cmr10}{9.9626}{181.228}{18.124}{tensors}%
+  \bookrun{cmr10}{9.9626}{228.879}{18.123}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{232.779}{18.123}{m}%
+  \bookrun{cmsy10}{9.9626}{246.879}{18.123}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{256.719}{18.123}{n}%
+  \bookrun{cmr10}{9.9626}{266.019}{18.123}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{273.099}{18.123}{is}%
+  \bookrun{cmr10}{9.9626}{283.059}{18.123}{zero}%
+  \bookrun{cmr10}{9.9626}{304.030}{18.123}{in}%
+  \bookrun{cmr10}{9.9626}{315.550}{18.123}{the}%
+  \bookrun{cmr10}{9.9626}{332.663}{18.123}{tensor}%
+  \bookrun{cmmi7}{6.9739}{241.539}{16.623}{i}%
+  \bookrun{cmmi7}{6.9739}{262.719}{16.623}{i}%
+  \bookrun{cmmi7}{6.9739}{225.579}{15.123}{i}%
+  \bookrun{cmex10}{9.9626}{134.079}{12.783}{\char80{}}%
+  \bookrun{cmsy7}{6.9739}{200.319}{8.883}{\char8{}}%
+  \bookrun{cmr7}{6.9739}{206.560}{8.883}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{209.680}{8.883}{M}%
+  \bookrun{cmsy7}{6.9739}{218.021}{8.883}{\char2{}}%
+  \bookrun{cmmi7}{6.9739}{224.262}{8.883}{N}%
+  \bookrun{cmr7}{6.9739}{231.282}{8.883}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.283}{product}%
+  \bookrun{cmmi10}{9.9626}{37.541}{5.283}{M}%
+  \bookrun{cmsy10}{9.9626}{49.421}{5.283}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{64.839}{5.283}{N}%
+  \bookrun{cmr10}{9.9626}{76.719}{5.283}{if}%
+  \bookrun{cmr10}{9.9626}{85.356}{5.283}{and}%
+  \bookrun{cmr10}{9.9626}{104.140}{5.283}{only}%
+  \bookrun{cmr10}{9.9626}{125.503}{5.283}{if}%
+  \bookrun{cmr10}{9.9626}{147.939}{5.283}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{151.839}{5.283}{m}%
+  \bookrun{cmmi10}{9.9626}{163.839}{5.283}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{168.279}{5.283}{n}%
+  \bookrun{cmr10}{9.9626}{177.579}{5.283}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{184.239}{5.283}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{193.659}{5.283}{Z}%
+  \bookrun{cmr10}{9.9626}{237.639}{5.283}{is}%
+  \bookrun{cmr10}{9.9626}{247.124}{5.283}{a}%
+  \bookrun{cmr10}{9.9626}{254.924}{5.283}{com}%
+  \bookrun{cmr10}{9.9626}{272.332}{5.283}{bination}%
+  \bookrun{cmr10}{9.9626}{311.119}{5.283}{of}%
+  \bookrun{cmr10}{9.9626}{321.986}{5.283}{elemen}%
+  \bookrun{cmr10}{9.9626}{351.565}{5.283}{ts}%
+  \bookrun{cmmi7}{6.9739}{57.159}{3.783}{R}%
+  \bookrun{cmmi7}{6.9739}{160.599}{3.783}{i}%
+  \bookrun{cmmi7}{6.9739}{174.279}{3.783}{i}%
+  \bookrun{cmmi7}{6.9739}{144.639}{2.283}{i}%
+}
+\]
+of the form
+\[
+\bookbox{148.099}{43.029}{34.359}{%
+  \bookrun{cmr10}{9.9626}{2.080}{34.358}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{5.980}{34.358}{m\char59{}}%
+  \bookrun{cmmi10}{9.9626}{19.181}{34.358}{n}%
+  \bookrun{cmr10}{9.9626}{31.839}{34.359}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{41.799}{34.359}{n}%
+  \bookrun{cmr10}{9.9626}{52.239}{34.359}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{58.300}{34.359}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{68.259}{34.359}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{72.160}{34.359}{m\char59{}}%
+  \bookrun{cmmi10}{9.9626}{85.360}{34.359}{n}%
+  \bookrun{cmr10}{9.9626}{95.799}{34.359}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{101.860}{34.359}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{111.819}{34.359}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{115.720}{34.359}{m\char59{}}%
+  \bookrun{cmmi10}{9.9626}{128.920}{34.359}{n}%
+  \bookrun{cmr10}{9.9626}{139.359}{34.359}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{143.260}{34.359}{\char59{}}%
+  \bookrun{cmr7}{6.9739}{25.179}{32.859}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{47.799}{32.859}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{91.359}{32.859}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{134.919}{32.859}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{18.639}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{18.639}{m}%
+  \bookrun{cmr10}{9.9626}{20.019}{18.639}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{29.979}{18.639}{m}%
+  \bookrun{cmmi10}{9.9626}{43.179}{18.639}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{47.620}{18.639}{n}%
+  \bookrun{cmr10}{9.9626}{53.619}{18.639}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{59.680}{18.639}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{69.639}{18.639}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{73.539}{18.639}{m}%
+  \bookrun{cmmi10}{9.9626}{86.739}{18.639}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{91.180}{18.639}{n}%
+  \bookrun{cmr10}{9.9626}{97.179}{18.639}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{103.240}{18.639}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{113.199}{18.639}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{117.100}{18.639}{m}%
+  \bookrun{cmmi10}{9.9626}{130.299}{18.639}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{134.740}{18.639}{n}%
+  \bookrun{cmr10}{9.9626}{140.739}{18.639}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{144.640}{18.639}{\char59{}}%
+  \bookrun{cmr7}{6.9739}{13.359}{17.139}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{38.739}{17.139}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{82.299}{17.139}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{125.859}{17.139}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{34.900}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{38.800}{2.979}{r}%
+  \bookrun{cmmi10}{9.9626}{43.600}{2.979}{m\char59{}}%
+  \bookrun{cmmi10}{9.9626}{56.800}{2.979}{n}%
+  \bookrun{cmr10}{9.9626}{62.800}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{68.800}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{78.760}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{82.660}{2.979}{m\char59{}}%
+  \bookrun{cmmi10}{9.9626}{95.861}{2.979}{r}%
+  \bookrun{cmmi10}{9.9626}{100.661}{2.979}{n}%
+  \bookrun{cmr10}{9.9626}{106.660}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{110.561}{2.979}{\char59{}}%
+}
+\]
+
+with $m,\allowbreak m_{1},\allowbreak m_{2}\in M,\allowbreak n,\allowbreak n_{1},\allowbreak n_{2}\in N,\allowbreak r\in R.[\mathsection 3.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.2; book page(s) 520.
+\begin{exercise}[3.2]
+If $f:R\rightarrow S$ is a ring homomorphism and $M,\allowbreak N$ are $S$-modules (hence $R-$
+modules by restriction of scalars), prove that there is a canonical homomorphism
+of $R$-modules $M\otimes _{R}N\rightarrow M\otimes _{S}N.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.3; book page(s) 520.
+\begin{exercise}[3.3]
+$\triangleright$ Let $R,\allowbreak S$ be commutative rings, and let $M$ be an $R$-module, $N$ an $(R,\allowbreak S)-$
+bimodule, and $P$ as $S$-module. Prove that there is an isomorphism of $R$-modules
+\[
+\bookbox{160.458}{15.093}{3.803}{%
+  \bookrun{cmsy10}{9.9626}{75.518}{6.423}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.783}{M}%
+  \bookrun{cmsy10}{9.9626}{13.660}{3.783}{\char10{}}%
+  \bookrun{cmr10}{9.9626}{30.158}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{34.059}{3.783}{N}%
+  \bookrun{cmsy10}{9.9626}{45.339}{3.783}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{61.119}{3.783}{P}%
+  \bookrun{cmr10}{9.9626}{68.918}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{86.018}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{89.918}{3.783}{M}%
+  \bookrun{cmsy10}{9.9626}{102.879}{3.783}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{119.378}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{128.438}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{134.559}{3.783}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{150.279}{3.783}{P}%
+  \bookrun{cmmi10}{9.9626}{156.998}{3.783}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{75.518}{3.303}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{21.399}{2.283}{R}%
+  \bookrun{cmmi7}{6.9739}{53.078}{2.283}{S}%
+  \bookrun{cmmi7}{6.9739}{110.619}{2.283}{R}%
+  \bookrun{cmmi7}{6.9739}{142.298}{2.283}{S}%
+}
+\]
+
+In this sense, $\otimes$ is `associative'. $[3.4,\allowbreak \mathsection 4.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.4; book page(s) 520.
+\begin{exercise}[3.4]
+$\triangleright$ Use the associativity of the tensor product (Exercise $3.3)$ to prove again the
+formulas given in Exercise $2.6.$ (Use Exercise $2.5.)[2.6]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.5; book page(s) 520.
+\begin{exercise}[3.5]
+Let $f:R\rightarrow S$ be a ring homomorphism. Prove that $f^{!}$ commutes with limits,
+$f^{\ast }$ commutes with colimits, and $f_{\ast }$ commutes with both. In particular, deduce that
+these three functors all preserve finite direct sums.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.6; book page(s) 520.
+\begin{exercise}[3.6]
+Let $f:R\rightarrow S$ be a ring homomorphism, and let $\varphi :N_{1}\rightarrow N_{2}$ be a homomorphism of $S$-modules. Prove that $\varphi$ is an isomorphism if and only if $f_{\ast }(\varphi )$ is an
+isomorphism. (Functors with this property are said to be \textit{conservative.}$)$ In fact,
+prove that $f_{\ast }$ is \textit{faithfully} exact: a sequence of $S$-modules
+\[
+\bookbox{158.062}{11.371}{5.439}{%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{69.460}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{69.460}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{110.200}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{110.200}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{149.320}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{149.320}{5.439}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.680}{2.979}{L}%
+  \bookrun{cmmi10}{9.9626}{72.520}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{113.260}{2.979}{N}%
+  \bookrun{cmr10}{9.9626}{152.380}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,5.679) rectangle (32.680,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.520,5.679) rectangle (69.460,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(86.320,5.259) -- (110.260,5.259)  -- (110.260,5.679)  -- (86.320,5.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(125.380,5.679) rectangle (149.320,5.259);}%
+}
+\]
+
+is exact \textit{if} \textit{and} \textit{only} \textit{if} the sequence of $R$-modules
+\[
+\bookbox{209.660}{11.987}{3.575}{%
+  \bookrun{xycmat10}{9.9626}{32.620}{6.054}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{6.054}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{86.619}{6.055}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{86.619}{6.055}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{144.578}{6.055}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{144.578}{6.055}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{200.918}{6.055}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{200.918}{6.055}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.594}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.679}{3.595}{f}%
+  \bookrun{cmr10}{9.9626}{45.159}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{49.059}{3.595}{L}%
+  \bookrun{cmr10}{9.9626}{55.840}{3.595}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{89.679}{3.595}{f}%
+  \bookrun{cmr10}{9.9626}{99.159}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{103.059}{3.595}{M}%
+  \bookrun{cmr10}{9.9626}{113.799}{3.595}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{147.639}{3.595}{f}%
+  \bookrun{cmr10}{9.9626}{157.119}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{161.019}{3.595}{N}%
+  \bookrun{cmr10}{9.9626}{170.079}{3.595}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{203.979}{3.595}{\char48{}}%
+  \bookrun{cmsy7}{6.9739}{40.539}{2.095}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{94.539}{2.095}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{152.499}{2.095}{\char3{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.739,6.295) rectangle (32.679,5.875);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.739,6.295) rectangle (86.679,5.875);}%
+  \bookpath{draw=none,fill=black!87.20}{(120.699,5.875) -- (144.639,5.875)  -- (144.639,6.295)  -- (120.699,6.295);}%
+  \bookpath{draw=none,fill=black!87.20}{(176.979,6.295) rectangle (200.919,5.875);}%
+}
+\]
+
+is exact. In particular, a sequence of $R$-modules is exact if and only if it is exact as
+a sequence of abelian groups. (This is completely trivial but useful nonetheless.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.7; book page(s) 521.
+\begin{exercise}[3.7]
+Let $i:k\subseteq F$ be a finite field extension, and let $W$ be an $F$-vector space of
+finite dimension $n.$ Compute the dimension of $i_{\ast }(W)$ as a $k$-vector space (where $i_{\ast }$
+is restriction of scalars; cf. $\mathsection 3.3).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.8; book page(s) 521.
+\begin{exercise}[3.8]
+Let $i:k\subseteq F$ be a finite field extension, and let $V$ be a $k$-vector space of
+dimension $n.$ Compute the dimension of $i^{\ast }(V)$ and $i^{!}(V)$ as $F$-vector spaces.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.9; book page(s) 521.
+\begin{exercise}[3.9]
+Let $f:R\rightarrow S$ be a ring homomorphism, and let $M$ be an $R$-module. Prove
+that the extension $f^{\ast }(M)$ satisfies the following universal property: if $N$ is an $S-$
+module and $\varphi :M\rightarrow N$ is an $R$-linear map, then there exists a unique $S$-linear
+map \bookbox{68.742}{12.859}{2.999}{%
+  \bookrun{cmsy7}{6.9739}{21.462}{6.579}{\char3{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{2.260}{2.979}{\char126{}}%
+  \bookrun{cmr10}{9.9626}{9.940}{2.979}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{15.520}{2.979}{f}%
+  \bookrun{cmr10}{9.9626}{26.022}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{29.922}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{40.662}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{47.322}{2.979}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{60.042}{2.979}{N}%
+} making the diagram
+\[
+\bookbox{68.439}{54.369}{2.979}{%
+  \bookrun{cmmi7}{6.9739}{37.119}{48.279}{\char39{}}%
+  \bookrun{xycmat10}{9.9626}{56.679}{43.899}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{56.679}{43.899}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{9.819}{41.379}{M}%
+  \bookrun{cmmi10}{9.9626}{59.739}{41.379}{N}%
+  \bookrun{xycmat10}{9.9626}{57.159}{38.379}{\char60{}}%
+  \bookrun{xycmbt10}{9.9626}{57.159}{38.379}{\char60{}}%
+  \bookrun{xydash10}{9.9626}{53.259}{35.258}{\char120{}}%
+  \bookrun{xydash10}{9.9626}{49.779}{32.559}{\char120{}}%
+  \bookrun{xydash10}{9.9626}{46.299}{29.859}{\char120{}}%
+  \bookrun{xydash10}{9.9626}{42.819}{27.099}{\char120{}}%
+  \bookrun{xydash10}{9.9626}{39.339}{24.399}{\char120{}}%
+  \bookrun{cmmi7}{6.9739}{9.219}{23.199}{\char19{}}%
+  \bookrun{xydash10}{9.9626}{35.859}{21.699}{\char120{}}%
+  \bookrun{xydash10}{9.9626}{32.379}{18.940}{\char120{}}%
+  \bookrun{cmsy7}{6.9739}{40.779}{16.779}{\char57{}}%
+  \bookrun{cmr7}{6.9739}{45.280}{16.779}{\char33{}}%
+  \bookrun{cmmi7}{6.9739}{47.560}{16.779}{\char39{}}%
+  \bookrun{cmr7}{6.9739}{48.820}{16.779}{\char126{}}%
+  \bookrun{xydash10}{9.9626}{28.959}{16.240}{\char120{}}%
+  \bookrun{xycmat10}{9.9626}{15.219}{13.539}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{15.219}{13.539}{\char15{}}%
+  \bookrun{xydash10}{9.9626}{25.479}{13.540}{\char120{}}%
+  \bookrun{cmsy7}{6.9739}{6.639}{6.639}{\char3{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{f}%
+  \bookrun{cmr10}{9.9626}{11.199}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{15.100}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{25.839}{2.979}{\char41{}}%
+  \bookpath{draw=none,fill=black!87.20}{(23.619,44.139) rectangle (56.679,43.719);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.979,38.379) rectangle (15.399,13.539);}%
+}
+\]
+
+commute, where $\iota :M\rightarrow f^{\ast }(M)=M\otimes _{R}S$ is defined by $m\mapstochar \rightarrow m\otimes 1.$ (Thus, $f^{\ast }(M)$
+is the `best approximation' to the $R$-module $M$ in the category of $S$-modules.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.10; book page(s) 521.
+\begin{exercise}[3.10]
+\[
+\bookbox{359.982}{24.633}{16.003}{%
+  \bookrun{cmr10}{9.9626}{28.298}{15.963}{Pro}%
+  \bookrun{cmr10}{9.9626}{43.649}{15.963}{v}%
+  \bookrun{cmr10}{9.9626}{48.629}{15.963}{e}%
+  \bookrun{cmr10}{9.9626}{55.469}{15.963}{the}%
+  \bookrun{cmr10}{9.9626}{71.619}{15.963}{follo}%
+  \bookrun{cmr10}{9.9626}{89.838}{15.963}{wing}%
+  \bookrun{cmti10}{9.9626}{112.719}{15.963}{pr}%
+  \bookrun{cmti10}{9.9626}{121.537}{15.963}{oje}%
+  \bookrun{cmti10}{9.9626}{133.770}{15.963}{ction}%
+  \bookrun{cmti10}{9.9626}{158.018}{15.963}{formula\char58{}}%
+  \bookrun{cmr10}{9.9626}{199.060}{15.963}{if}%
+  \bookrun{cmmi10}{9.9626}{207.221}{15.963}{f}%
+  \bookrun{cmr10}{9.9626}{215.921}{15.963}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{221.441}{15.963}{R}%
+  \bookrun{cmsy10}{9.9626}{231.881}{15.963}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{244.601}{15.963}{S}%
+  \bookrun{cmr10}{9.9626}{253.602}{15.963}{is}%
+  \bookrun{cmr10}{9.9626}{262.655}{15.963}{a}%
+  \bookrun{cmr10}{9.9626}{269.975}{15.963}{ring}%
+  \bookrun{cmr10}{9.9626}{289.471}{15.963}{homomorphism\char44{}}%
+  \bookrun{cmsy7}{6.9739}{235.116}{7.383}{\char3{}}%
+  \bookrun{cmsy10}{9.9626}{292.476}{6.423}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{14.920}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{25.178}{3.783}{an}%
+  \bookrun{cmmi10}{9.9626}{39.219}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{46.840}{3.783}{\char45{}module\char44{}}%
+  \bookrun{cmr10}{9.9626}{88.320}{3.783}{and}%
+  \bookrun{cmmi10}{9.9626}{107.920}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{120.520}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{130.719}{3.783}{an}%
+  \bookrun{cmmi10}{9.9626}{144.760}{3.783}{S}%
+  \bookrun{cmr10}{9.9626}{151.480}{3.783}{\char45{}module\char44{}}%
+  \bookrun{cmr10}{9.9626}{193.002}{3.783}{then}%
+  \bookrun{cmmi10}{9.9626}{215.801}{3.783}{f}%
+  \bookrun{cmr10}{9.9626}{225.276}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{229.176}{3.783}{f}%
+  \bookrun{cmr10}{9.9626}{239.676}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{243.576}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{254.316}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{260.496}{3.783}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{276.396}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{285.456}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{303.275}{3.783}{M}%
+  \bookrun{cmsy10}{9.9626}{316.415}{3.783}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{333.036}{3.783}{f}%
+  \bookrun{cmr10}{9.9626}{342.456}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{346.356}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{355.416}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{292.476}{3.243}{\char61{}}%
+  \bookrun{cmsy7}{6.9739}{220.656}{2.283}{\char3{}}%
+  \bookrun{cmmi7}{6.9739}{268.236}{2.283}{S}%
+  \bookrun{cmmi7}{6.9739}{324.156}{2.283}{R}%
+  \bookrun{cmsy7}{6.9739}{337.896}{2.283}{\char3{}}%
+}
+\]
+as $R$-modules.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.11; book page(s) 521.
+\begin{exercise}[3.11]
+Let $f:R\rightarrow S$ be a ring homomorphism, and let $M$ be a \textit{flat} $R$-module.
+Prove that $f^{\ast }(M)$ is a flat $S$-module.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.12; book page(s) 521.
+\begin{exercise}[3.12]
+In `geometric' contexts (such as the one hinted at in Remark $3.7),\allowbreak $ one would
+actually work with categories which are \textit{opposite} to the category of commutative
+rings; cf. Example $1.9.$ A ring homomorphism $f:R\rightarrow S$ corresponds to a morphism
+$f^{\circ }:S^{\circ }\rightarrow R^{\circ }$ in the opposite category, and we can simply define $f^{\circ }_{\ast },\allowbreak $ etc., to be
+$f_{\ast },\allowbreak $ etc.
+For morphisms $f^{\circ }:S^{\circ }\rightarrow R^{\circ }$ and $g^{\circ }:T^{\circ }\rightarrow S^{\circ }$ in the opposite category, prove
+that
+\[
+\bookbox{359.998}{63.429}{3.458}{%
+  \bookrun{cmsy7}{6.9739}{28.239}{55.718}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{47.319}{55.718}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{79.539}{55.718}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{103.239}{55.718}{\char14{}}%
+  \bookrun{cmsy10}{9.9626}{63.099}{54.759}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{8.440}{52.118}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{52.118}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{22.299}{52.118}{f}%
+  \bookrun{cmsy10}{9.9626}{35.019}{52.118}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{42.219}{52.118}{g}%
+  \bookrun{cmr10}{9.9626}{51.879}{52.118}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{73.599}{52.118}{f}%
+  \bookrun{cmsy10}{9.9626}{90.939}{52.118}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{98.139}{52.118}{g}%
+  \bookrun{cmr10}{9.9626}{112.419}{52.118}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{63.099}{51.638}{\char61{}}%
+  \bookrun{cmsy7}{6.9739}{55.779}{50.618}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{84.159}{49.658}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{107.859}{49.658}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{107.859}{41.259}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{83.319}{41.198}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{28.239}{40.418}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{47.319}{40.418}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{55.779}{40.418}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{78.699}{40.418}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{103.239}{40.418}{\char14{}}%
+  \bookrun{cmsy10}{9.9626}{63.099}{39.459}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{36.819}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{36.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{22.299}{36.819}{f}%
+  \bookrun{cmsy10}{9.9626}{35.019}{36.819}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{42.219}{36.819}{g}%
+  \bookrun{cmr10}{9.9626}{51.879}{36.819}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{73.599}{36.818}{g}%
+  \bookrun{cmsy10}{9.9626}{90.099}{36.819}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{97.299}{36.819}{f}%
+  \bookrun{cmr10}{9.9626}{112.419}{36.819}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{63.099}{36.338}{\char61{}}%
+  \bookrun{cmr7}{6.9739}{104.199}{25.418}{\char33{}}%
+  \bookrun{cmr7}{6.9739}{81.459}{25.358}{\char33{}}%
+  \bookrun{cmsy7}{6.9739}{28.239}{24.578}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{47.319}{24.578}{\char14{}}%
+  \bookrun{cmr7}{6.9739}{55.779}{24.578}{\char33{}}%
+  \bookrun{cmsy7}{6.9739}{76.899}{24.578}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{99.579}{24.578}{\char14{}}%
+  \bookrun{cmsy10}{9.9626}{61.299}{23.618}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{20.918}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{20.918}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{22.299}{20.918}{f}%
+  \bookrun{cmsy10}{9.9626}{35.019}{20.918}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{42.219}{20.918}{g}%
+  \bookrun{cmr10}{9.9626}{51.879}{20.918}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{71.799}{20.919}{g}%
+  \bookrun{cmsy10}{9.9626}{86.439}{20.918}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{93.639}{20.918}{f}%
+  \bookrun{cmr10}{9.9626}{106.959}{20.918}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{61.299}{20.438}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{30.040}{6.099}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{where}%
+  \bookrun{cmr10}{9.9626}{41.680}{3.459}{stands}%
+  \bookrun{cmr10}{9.9626}{73.315}{3.459}{for}%
+  \bookrun{cmr10}{9.9626}{89.137}{3.459}{\char96{}naturally}%
+  \bookrun{cmr10}{9.9626}{135.326}{3.459}{isomorphic\char39{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{194.180}{3.459}{\char40{}These}%
+  \bookrun{cmr10}{9.9626}{227.435}{3.459}{are}%
+  \bookrun{cmr10}{9.9626}{244.591}{3.459}{the}%
+  \bookrun{cmr10}{9.9626}{262.328}{3.459}{form}%
+  \bookrun{cmr10}{9.9626}{282.247}{3.459}{ulas}%
+  \bookrun{cmr10}{9.9626}{303.371}{3.459}{suggested}%
+  \bookrun{cmr10}{9.9626}{348.827}{3.459}{b}%
+  \bookrun{cmr10}{9.9626}{354.048}{3.459}{y}%
+  \bookrun{cmr10}{9.9626}{30.040}{2.979}{\char61{}}%
+}
+\]
+the notation: a $\ast$ in the subscript invariably suggests a basic `covariance' property
+of the notation, while modifiers in the superscript usually suggest contravariance.
+The switch to the opposite category is natural in the algebro-geometric context.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.13; book page(s) 521.
+\begin{exercise}[3.13]
+Let $p>0$ be a prime integer, and let $\pi :\mathbb{Z}\rightarrow \mathbb{Z}/p\mathbb{Z}$ be the natural projection. Compute $\pi ^{\ast }(A)$ and $\pi ^{!}(A)$ for all finitely generated abelian groups $A,\allowbreak $ as a
+vector space over $\mathbb{Z}/p\mathbb{Z}.$ Compute $\iota ^{\ast }(A)$ and $\iota ^{!}(A)$ for all finitely generated abelian
+groups $A,\allowbreak $ where \bookbox{44.241}{11.649}{2.979}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{7.000}{2.979}{\char58{}}%
+  \bookrun{msbm10}{9.9626}{12.521}{2.979}{Z}%
+  \bookrun{cmmi10}{9.9626}{21.940}{2.979}{\char44{}}%
+  \bookrun{cmsy10}{9.9626}{23.020}{2.979}{\char33{}}%
+  \bookrun{msbm10}{9.9626}{35.800}{2.979}{Q}%
+} is the natural inclusion.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.14; book page(s) 521, 522.
+\begin{exercise}[3.14]
+\[
+\bookbox{330.902}{14.829}{3.499}{%
+  \bookrun{cmsy10}{9.9626}{258.638}{6.159}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{Let}%
+  \bookrun{cmmi10}{9.9626}{19.360}{3.459}{f}%
+  \bookrun{cmr10}{9.9626}{29.500}{3.459}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{36.460}{3.459}{R}%
+  \bookrun{cmsy10}{9.9626}{48.279}{3.459}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{62.439}{3.459}{S}%
+  \bookrun{cmr10}{9.9626}{73.299}{3.459}{be}%
+  \bookrun{cmr10}{9.9626}{87.699}{3.459}{an}%
+  \bookrun{cmti10}{9.9626}{102.399}{3.459}{onto}%
+  \bookrun{cmr10}{9.9626}{126.280}{3.459}{ring}%
+  \bookrun{cmr10}{9.9626}{147.616}{3.459}{homomorphism\char59{}}%
+  \bookrun{cmr10}{9.9626}{222.017}{3.459}{th}%
+  \bookrun{cmr10}{9.9626}{231.138}{3.459}{us\char44{}}%
+  \bookrun{cmmi10}{9.9626}{247.780}{3.459}{S}%
+  \bookrun{cmmi10}{9.9626}{270.578}{3.459}{R\char61{}I}%
+  \bookrun{cmr10}{9.9626}{292.538}{3.459}{for}%
+  \bookrun{cmr10}{9.9626}{308.598}{3.459}{some}%
+  \bookrun{cmr10}{9.9626}{258.638}{2.979}{\char61{}}%
+}
+\]
+ideal $I$ of $R.$
+
+\[
+\bookbox{352.267}{42.445}{31.115}{%
+  \bookrun{cmr7}{6.9739}{167.800}{34.735}{\char33{}}%
+  \bookrun{cmsy10}{9.9626}{192.520}{33.775}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{31.075}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{31.075}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.028}{31.075}{v}%
+  \bookrun{cmr10}{9.9626}{31.008}{31.075}{e}%
+  \bookrun{cmr10}{9.9626}{39.169}{31.075}{that\char44{}}%
+  \bookrun{cmr10}{9.9626}{64.072}{31.075}{for}%
+  \bookrun{cmr10}{9.9626}{79.790}{31.075}{all}%
+  \bookrun{cmmi10}{9.9626}{94.000}{31.075}{R}%
+  \bookrun{cmr10}{9.9626}{101.620}{31.075}{\char45{}modules}%
+  \bookrun{cmmi10}{9.9626}{144.461}{31.075}{M}%
+  \bookrun{cmr10}{9.9626}{155.200}{31.075}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{161.860}{31.075}{f}%
+  \bookrun{cmr10}{9.9626}{170.560}{31.075}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{174.461}{31.075}{M}%
+  \bookrun{cmr10}{9.9626}{185.200}{31.075}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{203.740}{31.075}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{208.720}{31.075}{m}%
+  \bookrun{cmsy10}{9.9626}{220.960}{31.075}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{231.100}{31.075}{M}%
+  \bookrun{cmsy10}{9.9626}{243.520}{31.075}{\char106{}}%
+  \bookrun{cmsy10}{9.9626}{247.961}{31.075}{\char56{}}%
+  \bookrun{cmmi10}{9.9626}{253.480}{31.075}{a}%
+  \bookrun{cmsy10}{9.9626}{262.240}{31.075}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{272.320}{31.075}{I}%
+  \bookrun{cmmi10}{9.9626}{277.480}{31.075}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{283.600}{31.075}{am}%
+  \bookrun{cmr10}{9.9626}{301.060}{31.075}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{312.340}{31.075}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{317.320}{31.075}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{322.301}{31.075}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{328.901}{31.075}{while}%
+  \bookrun{cmr10}{9.9626}{192.520}{30.595}{\char61{}}%
+  \bookrun{cmsy7}{6.9739}{16.600}{22.495}{\char3{}}%
+  \bookrun{cmsy10}{9.9626}{42.460}{21.535}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{10.661}{18.895}{f}%
+  \bookrun{cmr10}{9.9626}{21.160}{18.895}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{25.061}{18.895}{M}%
+  \bookrun{cmr10}{9.9626}{35.800}{18.895}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{52.960}{18.895}{M}%
+  \bookrun{cmmi10}{9.9626}{63.160}{18.895}{\char61{}I}%
+  \bookrun{cmmi10}{9.9626}{73.299}{18.895}{M}%
+  \bookrun{cmr10}{9.9626}{84.040}{18.895}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{91.240}{18.895}{\char40{}Exercise}%
+  \bookrun{cmr10}{9.9626}{134.331}{18.895}{I}%
+  \bookrun{cmr10}{9.9626}{138.232}{18.895}{I}%
+  \bookrun{cmr10}{9.9626}{142.132}{18.895}{I\char46{}\char55{}\char46{}\char55{}}%
+  \bookrun{cmr10}{9.9626}{164.452}{18.895}{ma}%
+  \bookrun{cmr10}{9.9626}{177.432}{18.895}{y}%
+  \bookrun{cmr10}{9.9626}{186.071}{18.895}{help\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{42.460}{18.415}{\char61{}}%
+  \bookrun{cmr7}{6.9739}{162.400}{7.195}{\char33{}}%
+  \bookrun{cmsy7}{6.9739}{242.440}{7.195}{\char3{}}%
+  \bookrun{cmsy10}{9.9626}{194.201}{6.235}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{276.101}{6.235}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.595}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{3.595}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.028}{3.595}{v}%
+  \bookrun{cmr10}{9.9626}{31.008}{3.595}{e}%
+  \bookrun{cmr10}{9.9626}{38.748}{3.595}{that\char44{}}%
+  \bookrun{cmr10}{9.9626}{63.112}{3.595}{for}%
+  \bookrun{cmr10}{9.9626}{78.349}{3.595}{all}%
+  \bookrun{cmmi10}{9.9626}{92.201}{3.595}{S}%
+  \bookrun{cmr10}{9.9626}{98.920}{3.595}{\char45{}modules}%
+  \bookrun{cmmi10}{9.9626}{141.280}{3.595}{N}%
+  \bookrun{cmr10}{9.9626}{150.340}{3.595}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{156.460}{3.595}{f}%
+  \bookrun{cmmi10}{9.9626}{165.160}{3.595}{f}%
+  \bookrun{cmr10}{9.9626}{174.640}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{178.541}{3.595}{N}%
+  \bookrun{cmr10}{9.9626}{187.601}{3.595}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{204.761}{3.595}{N}%
+  \bookrun{cmr10}{9.9626}{217.181}{3.595}{and}%
+  \bookrun{cmmi10}{9.9626}{236.502}{3.595}{f}%
+  \bookrun{cmmi10}{9.9626}{247.060}{3.595}{f}%
+  \bookrun{cmr10}{9.9626}{256.540}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{260.441}{3.595}{N}%
+  \bookrun{cmr10}{9.9626}{269.501}{3.595}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{286.661}{3.595}{N}%
+  \bookrun{cmr10}{9.9626}{295.721}{3.595}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{194.201}{3.055}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{276.101}{3.055}{\char61{}}%
+  \bookrun{cmsy7}{6.9739}{170.020}{2.095}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{251.920}{2.095}{\char3{}}%
+}
+\]
+$\bullet$ Prove that $f_{\ast }$ is fully faithful (Definition $1.6).$
+$\bullet$ Deduce that if there is an onto homomorphism $R\rightarrow S,\allowbreak $ then $S-\mathsf{Mo}\mathsf{d}$ is equivalent
+to a full subcategory of $R-\mathsf{Mo}\mathsf{d}.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 3.15; book page(s) 522.
+\begin{exercise}[3.15]
+Let $f:R\rightarrow S$ be a homomorphism of (commutative) rings, and assume that
+the functor $f_{\ast }:S-\mathsf{Mo}\mathsf{d}\rightarrow R-\mathsf{Mo}\mathsf{d}$ is an equivalence of categories.
+\[
+\bookbox{352.323}{12.459}{3.809}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.789}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{3.789}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.004}{3.789}{v}%
+  \bookrun{cmr10}{9.9626}{30.984}{3.789}{e}%
+  \bookrun{cmr10}{9.9626}{38.845}{3.789}{that}%
+  \bookrun{cmr10}{9.9626}{60.569}{3.789}{there}%
+  \bookrun{cmr10}{9.9626}{86.108}{3.789}{is}%
+  \bookrun{cmr10}{9.9626}{96.245}{3.789}{a}%
+  \bookrun{cmr10}{9.9626}{104.706}{3.789}{homomorphism}%
+  \bookrun{cmr10}{9.9626}{175.196}{3.789}{of}%
+  \bookrun{cmr10}{9.9626}{186.654}{3.789}{rings}%
+  \bookrun{cmmi10}{9.9626}{211.182}{3.789}{g}%
+  \bookrun{cmr10}{9.9626}{219.282}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{224.982}{3.789}{S}%
+  \bookrun{cmsy10}{9.9626}{234.641}{3.789}{\char33{}}%
+  \bookrun{cmr10}{9.9626}{247.541}{3.789}{End}%
+  \bookrun{cmr10}{9.9626}{274.660}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{278.560}{3.789}{R}%
+  \bookrun{cmr10}{9.9626}{286.181}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{293.500}{3.789}{suc}%
+  \bookrun{cmr10}{9.9626}{307.062}{3.789}{h}%
+  \bookrun{cmr10}{9.9626}{316.063}{3.789}{that}%
+  \bookrun{cmr10}{9.9626}{337.778}{3.789}{the}%
+  \bookrun{cmss8}{6.9739}{265.360}{2.289}{Ab}%
+  \bookpath{draw=none,fill=black!87.20}{(211.180,9.729) rectangle (216.340,9.309);}%
+}
+\]
+composition $R\rightarrow S\rightarrow \mathrm{En}\mathrm{d}_{\mathsf{Ab}}(R)$ is the homomorphism realizing $R$ as a module
+over itself (that is, the homomorphism studied in Proposition III.2.7).
+\[
+\bookbox{352.366}{12.264}{3.635}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.594}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{3.594}{Use}%
+  \bookrun{cmr10}{9.9626}{29.386}{3.594}{the}%
+  \bookrun{cmr10}{9.9626}{46.141}{3.594}{facts}%
+  \bookrun{cmr10}{9.9626}{69.250}{3.594}{that}%
+  \bookrun{cmmi10}{9.9626}{90.460}{3.594}{S}%
+  \bookrun{cmr10}{9.9626}{100.000}{3.594}{is}%
+  \bookrun{cmr10}{9.9626}{109.601}{3.594}{comm}%
+  \bookrun{cmr10}{9.9626}{135.288}{3.594}{utativ}%
+  \bookrun{cmr10}{9.9626}{161.274}{3.594}{e}%
+  \bookrun{cmr10}{9.9626}{168.654}{3.594}{and}%
+  \bookrun{cmmi10}{9.9626}{187.661}{3.594}{f}%
+  \bookrun{cmr10}{9.9626}{200.019}{3.595}{is}%
+  \bookrun{cmr10}{9.9626}{209.624}{3.595}{fully}%
+  \bookrun{cmr10}{9.9626}{231.892}{3.595}{faithful}%
+  \bookrun{cmr10}{9.9626}{266.309}{3.595}{to}%
+  \bookrun{cmr10}{9.9626}{278.039}{3.595}{deduce}%
+  \bookrun{cmr10}{9.9626}{310.879}{3.595}{that}%
+  \bookrun{cmmi10}{9.9626}{332.021}{3.595}{g}%
+  \bookrun{cmr10}{9.9626}{337.181}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{341.081}{3.595}{S}%
+  \bookrun{cmr10}{9.9626}{347.801}{3.595}{\char41{}}%
+  \bookrun{cmsy7}{6.9739}{192.519}{2.095}{\char3{}}%
+  \bookpath{draw=none,fill=black!87.20}{(332.019,9.535) rectangle (337.179,9.115);}%
+}
+\]
+is isomorphic to $R.$ Deduce that $f$ has a left-inverse $g:S\rightarrow R.$
+\[
+\bookbox{352.303}{24.505}{15.855}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{15.835}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{15.835}{Therefore\char44{}}%
+  \bookrun{cmmi10}{9.9626}{59.740}{15.835}{f}%
+  \bookrun{cmsy10}{9.9626}{72.038}{15.835}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{79.837}{15.835}{g}%
+  \bookrun{cmr10}{9.9626}{93.458}{15.835}{is}%
+  \bookrun{cmr10}{9.9626}{104.380}{15.835}{naturally}%
+  \bookrun{cmr10}{9.9626}{148.237}{15.835}{isomorphic}%
+  \bookrun{cmr10}{9.9626}{199.735}{15.835}{to}%
+  \bookrun{cmr10}{9.9626}{212.815}{15.835}{the}%
+  \bookrun{cmr10}{9.9626}{230.947}{15.835}{iden}%
+  \bookrun{cmr10}{9.9626}{248.885}{15.835}{tit}%
+  \bookrun{cmr10}{9.9626}{259.115}{15.835}{y\char59{}}%
+  \bookrun{cmr10}{9.9626}{271.895}{15.835}{in}%
+  \bookrun{cmr10}{9.9626}{284.435}{15.835}{particular\char44{}}%
+  \bookrun{cmmi10}{9.9626}{334.300}{15.835}{f}%
+  \bookrun{cmsy10}{9.9626}{346.598}{15.835}{\char14{}}%
+  \bookrun{cmsy7}{6.9739}{64.598}{14.335}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{84.578}{14.335}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{339.158}{14.335}{\char3{}}%
+  \bookrun{cmsy10}{9.9626}{38.977}{6.295}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{10.659}{3.595}{g}%
+  \bookrun{cmr10}{9.9626}{19.958}{3.595}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{23.858}{3.595}{S}%
+  \bookrun{cmr10}{9.9626}{30.578}{3.595}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{51.277}{3.595}{S}%
+  \bookrun{cmr10}{9.9626}{62.377}{3.595}{as}%
+  \bookrun{cmr10}{9.9626}{75.697}{3.595}{an}%
+  \bookrun{cmmi10}{9.9626}{90.637}{3.595}{R}%
+  \bookrun{cmr10}{9.9626}{98.258}{3.595}{\char45{}module\char46{}}%
+  \bookrun{cmr10}{9.9626}{143.901}{3.595}{Pro}%
+  \bookrun{cmr10}{9.9626}{159.254}{3.595}{v}%
+  \bookrun{cmr10}{9.9626}{164.234}{3.595}{e}%
+  \bookrun{cmr10}{9.9626}{173.054}{3.595}{that}%
+  \bookrun{cmr10}{9.9626}{195.713}{3.595}{this}%
+  \bookrun{cmr10}{9.9626}{216.210}{3.595}{implies}%
+  \bookrun{cmr10}{9.9626}{251.086}{3.595}{that}%
+  \bookrun{cmmi10}{9.9626}{273.759}{3.595}{g}%
+  \bookrun{cmr10}{9.9626}{283.299}{3.595}{is}%
+  \bookrun{cmr10}{9.9626}{294.409}{3.595}{injectiv}%
+  \bookrun{cmr10}{9.9626}{326.266}{3.595}{e\char46{}}%
+  \bookrun{cmr10}{9.9626}{341.080}{3.595}{\char40{}If}%
+  \bookrun{cmr10}{9.9626}{38.977}{3.115}{\char61{}}%
+  \bookrun{cmsy7}{6.9739}{15.398}{2.095}{\char3{}}%
+}
+\]
+$a\in \mathrm{ke}\mathrm{r}g,\allowbreak $ prove that $a$ is in the annihilator of $f_{\ast }\circ g_{\ast }(S).)$
+$\bullet$ Conclude that $f$ is an isomorphism.
+
+Two rings are \textit{Morita} \textit{equivalent} if their categories of left-modules are equivalent. The result of this exercise is a (very) particular case of the fact that two
+\textit{commutative} rings are Morita equivalent if and only if they are isomorphic. In
+fact, this more general statement is perhaps easier $(!)$ to prove than the particular case worked out in this exercise. Recall (Exercise $1.28)$ that if $R$ is any ring,
+then the \textit{center} of $R-\mathsf{Mo}\mathsf{d}$ is isomorphic to the center of $R.$ It is not difficult to
+deduce from this that if $R-\mathsf{Mo}\mathsf{d}$ and $S-\mathsf{Mo}\mathsf{d}$ are equivalent, then the centers of $R$
+and $S$ are isomorphic. So if two commutative rings $R$ and $S$ are Morita equivalent,
+then they must be isomorphic. The commutativity is crucial in this statement:
+for example, it can be shown that any ring $R$ is Morita equivalent to the ring of
+matrices\bookbox{55.981}{13.468}{3.783}{%
+  \bookrun{cmr7}{6.9739}{0.700}{7.383}{\char49{}\char55{}}%
+  \bookrun{cmsy10}{9.9626}{12.460}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{37.120}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{41.020}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{48.641}{3.783}{\char41{}\char44{}}%
+  \bookrun{cmmi7}{6.9739}{24.400}{2.283}{n\char59{}n}%
+} for all $n>0.$
+
+% Source footnote 17.
+\[
+\bookbox{359.973}{20.732}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.580}{15.417}{\char49{}\char55{}}%
+  \bookrun{cmr8}{7.9701}{26.440}{12.657}{I}%
+  \bookrun{cmr8}{7.9701}{31.420}{12.657}{w}%
+  \bookrun{cmr8}{7.9701}{37.301}{12.657}{as}%
+  \bookrun{cmr8}{7.9701}{46.890}{12.657}{once}%
+  \bookrun{cmr8}{7.9701}{65.297}{12.657}{told}%
+  \bookrun{cmr8}{7.9701}{81.883}{12.657}{that}%
+  \bookrun{cmsy8}{7.9701}{99.404}{12.657}{M}%
+  \bookrun{cmr8}{7.9701}{121.420}{12.657}{\char40{}}%
+  \bookrun{msbm10}{7.9701}{124.720}{12.657}{C}%
+  \bookrun{cmr8}{7.9701}{130.480}{12.657}{\char41{}}%
+  \bookrun{cmr8}{7.9701}{135.761}{12.657}{is}%
+  \bookrun{cmr8}{7.9701}{143.440}{12.657}{\char96{}not}%
+  \bookrun{cmr8}{7.9701}{160.011}{12.657}{seriously}%
+  \bookrun{cmr8}{7.9701}{193.861}{12.657}{noncomm}%
+  \bookrun{cmr8}{7.9701}{229.463}{12.657}{utativ}%
+  \bookrun{cmr8}{7.9701}{251.507}{12.657}{e\char39{}}%
+  \bookrun{cmr8}{7.9701}{259.607}{12.657}{since}%
+  \bookrun{cmr8}{7.9701}{279.476}{12.657}{it}%
+  \bookrun{cmr8}{7.9701}{287.105}{12.657}{is}%
+  \bookrun{cmr8}{7.9701}{294.793}{12.657}{Morita}%
+  \bookrun{cmr8}{7.9701}{321.944}{12.657}{equiv}%
+  \bookrun{cmr8}{7.9701}{341.173}{12.657}{alen}%
+  \bookrun{cmr8}{7.9701}{355.982}{12.657}{t}%
+  \bookrun{cmmi6}{5.9776}{109.480}{11.637}{n\char59{}n}%
+  \bookrun{cmr8}{7.9701}{0.700}{2.516}{to}%
+  \bookrun{msbm10}{7.9701}{11.020}{2.516}{C}%
+  \bookrun{cmr8}{7.9701}{16.780}{2.516}{\char44{}}%
+  \bookrun{cmr8}{7.9701}{21.940}{2.516}{whic}%
+  \bookrun{cmr8}{7.9701}{38.632}{2.516}{h}%
+  \bookrun{cmr8}{7.9701}{46.193}{2.516}{is}%
+  \bookrun{cmr8}{7.9701}{54.713}{2.516}{comm}%
+  \bookrun{cmr8}{7.9701}{76.674}{2.516}{utativ}%
+  \bookrun{cmr8}{7.9701}{98.747}{2.516}{e\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

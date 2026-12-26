@@ -1,0 +1,267 @@
+% !TeX root = ../../main.tex
+
+\subsection{Intermezzo: Zorn's lemma}
+
+% Source: Aluffi, Chapter V, Exercise 3.1; book page(s) 265.
+\begin{exercise}[3.1]
+Prove that every well-ordering is total.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.2; book page(s) 265.
+\begin{exercise}[3.2]
+Prove that a totally ordered set $(Z,\allowbreak \preceq )$ is a woset if and only if every descending
+chain
+\[
+\bookbox{80.180}{12.459}{3.769}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.789}{z}%
+  \bookrun{cmsy10}{9.9626}{12.580}{3.789}{\char23{}}%
+  \bookrun{cmmi10}{9.9626}{23.080}{3.789}{z}%
+  \bookrun{cmsy10}{9.9626}{34.960}{3.789}{\char23{}}%
+  \bookrun{cmmi10}{9.9626}{45.460}{3.789}{z}%
+  \bookrun{cmsy10}{9.9626}{57.340}{3.789}{\char23{}}%
+  \bookrun{cmsy10}{9.9626}{67.840}{3.789}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{72.280}{3.789}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{76.721}{3.789}{\char1{}}%
+  \bookrun{cmr7}{6.9739}{5.320}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{27.700}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{50.080}{2.289}{\char51{}}%
+}
+\]
+in $Z$ stabilizes.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.3; book page(s) 265.
+\begin{exercise}[3.3]
+Prove that the axiom of choice is equivalent to the statement that a setfunction is surjective if and only if it has a right-inverse (cf. Exercise I.2.2).
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.4; book page(s) 265.
+\begin{exercise}[3.4]
+$\triangleright$ Construct explicitly a well-ordering on $\mathbb{Z}.$ Explain why you know that $\mathbb{Q}$
+can be well-ordered, even without performing an explicit construction. $[\mathsection 3.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.5; book page(s) 265.
+\begin{exercise}[3.5]
+$\triangleright$ Prove that the (ordinary) principle of induction is equivalent to the statement that $\leq$ is a well-ordering on $\mathbb{Z}^{>0}.$ (To prove by induction that $(\mathbb{Z}^{>0},\allowbreak \leq )$
+is well-ordered, assume it is known that $1$ is the least element of $\mathbb{Z}^{>0}$ and that
+$\forall n\in \mathbb{Z}^{>0}$ there are no integers between $n$ and $n+1.)[\mathsection 3.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.6; book page(s) 265, 266.
+\begin{exercise}[3.6]
+In this exercise assume the truth of Zorn's lemma and the conventional settheoretic constructions; you will be proving the well-ordering theorem.
+
+Let $Z$ be a nonempty set, and let $\mathscr{Z}$ be the set of pairs $(S,\allowbreak \leq )$ consisting of a
+subset $S$ of $Z$ and of a \textit{well-ordering} $\leq$ on $S.$ Note that $\mathscr{Z}$ is not empty (singletons
+can be well-ordered). Define a relation $\preceq$ on $\mathscr{Z}$ by prescribing
+\[
+\bookbox{70.067}{13.398}{2.939}{%
+  \bookrun{cmsy7}{6.9739}{62.741}{7.119}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{2.979}{S\char59{}}%
+  \bookrun{cmsy10}{9.9626}{15.161}{2.979}{\char20{}}%
+  \bookrun{cmr10}{9.9626}{22.901}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{29.501}{2.979}{\char22{}}%
+  \bookrun{cmr10}{9.9626}{40.000}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{43.901}{2.979}{T}%
+  \bookrun{cmmi10}{9.9626}{50.561}{2.979}{\char59{}}%
+  \bookrun{cmsy10}{9.9626}{55.001}{2.979}{\char20{}}%
+  \bookrun{cmr10}{9.9626}{65.501}{2.979}{\char41{}}%
+}
+\]
+
+if and only if $S\subseteq T,\allowbreak \leq$ is the restriction of $\leq ^{\prime }$ to $S,\allowbreak $ and every element of $S$ precedes
+every element of $T\smallsetminus S$ w.r.t. $\leq ^{\prime }.$
+
+$\bullet$ Prove that $\preceq$ is an order relation in $\mathscr{Z}.$
+$\bullet$ Prove that every chain in $\mathscr{Z}$ has an upper bound in $\mathscr{Z}.$
+$\bullet$ Use Zorn's lemma to obtain a maximal element $(M,\allowbreak \leq )$ in $\mathscr{Z}.$ Prove that
+\[
+\bookbox{35.659}{11.371}{2.958}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{M}%
+  \bookrun{cmr10}{9.9626}{14.200}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{24.700}{2.979}{Z}%
+  \bookrun{cmr10}{9.9626}{32.200}{2.979}{\char46{}}%
+}
+\]
+
+Thus every set admits a well-ordering, as stated in Theorem $3.3.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.7; book page(s) 266.
+\begin{exercise}[3.7]
+In this exercise assume the truth of the axiom of choice and the conventional
+set-theoretic constructions; you will be proving the well-ordering theorem\bookbox{12.620}{12.724}{2.999}{%
+  \bookrun{cmr7}{6.9739}{0.700}{6.639}{\char49{}\char53{}}%
+  \bookrun{cmr10}{9.9626}{9.160}{2.979}{\char46{}}%
+}
+Let $Z$ be a nonempty set. Use the axiom of choice to choose an element
+$\gamma (S)\not \in S$ for each proper subset $S\subsetneq Z.$ Call a pair $(S,\allowbreak \leq )$ a $\gamma$\textit{-woset} if $S\subseteq Z,\allowbreak \leq$
+is a well-ordering on $S,\allowbreak $ and for every $a\in S,\allowbreak a=\gamma (\{b\in S,\allowbreak b<a\}).$
+
+$\bullet$ Show how to begin constructing a $\gamma$-woset, and show that all $\gamma$-wosets must
+begin in the same way.
+
+Define an ordering on $\gamma$-wosets by prescribing that $(U,\allowbreak \leq ^{\prime \prime })\preceq (T,\allowbreak \leq ^{\prime })$ if and only if
+$U\subseteq T$ and $\leq ^{\prime \prime }$ is the restriction of $\leq ^{\prime }.$
+
+$\bullet$ Prove that if $(U,\allowbreak \leq ^{\prime \prime })\prec (T,\allowbreak \leq ^{\prime }),\allowbreak $ then $\gamma (U)\in T.$
+$\bullet$ For two $\gamma$-wosets $(S,\allowbreak \leq )$ and $(T,\allowbreak \leq ^{\prime }),\allowbreak $ prove that there is a maximal $\gamma$-woset
+$(U,\allowbreak \leq ^{\prime \prime })$ preceding both w.r.t. $\preceq .$ (Note: There is no need to use Zorn's lemma!)
+$\bullet$ Prove that the maximal $\gamma$-woset found in the previous point in fact equals
+$(S,\allowbreak \leq )$ or $(T,\allowbreak \leq ^{\prime }).$ Thus, $\preceq$ is a total ordering.
+$\bullet$ Prove that there is a maximal $\gamma$-woset $(M,\allowbreak \leq )$ w.r.t. $\preceq .$ (Again, Zorn's lemma
+need not and should not be invoked.)
+$\bullet$ Prove that $M=Z.$
+
+Thus every set admits a well-ordering, as stated in Theorem $3.3.$
+
+% Source footnote 15.
+\[
+\bookbox{186.502}{10.652}{0.000}{%
+  \bookrun{cmr6}{5.9776}{0.700}{5.336}{\char49{}\char53{}}%
+  \bookrun{cmr8}{7.9701}{8.560}{2.516}{I}%
+  \bookrun{cmr8}{7.9701}{14.381}{2.516}{learned}%
+  \bookrun{cmr8}{7.9701}{44.014}{2.516}{this}%
+  \bookrun{cmr8}{7.9701}{60.606}{2.516}{proof}%
+  \bookrun{cmr8}{7.9701}{82.687}{2.516}{from}%
+  \bookrun{cmr8}{7.9701}{102.728}{2.516}{notes}%
+  \bookrun{cmr8}{7.9701}{124.857}{2.516}{of}%
+  \bookrun{cmr8}{7.9701}{134.504}{2.516}{Dan}%
+  \bookrun{cmr8}{7.9701}{152.729}{2.516}{Gra}%
+  \bookrun{cmr8}{7.9701}{166.723}{2.516}{yson\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.8; book page(s) 266.
+\begin{exercise}[3.8]
+Prove that every nontrivial finitely generated group has a maximal proper
+subgroup. Prove that $(\mathbb{Q},\allowbreak +)$ has no maximal proper subgroup.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.9; book page(s) 266.
+\begin{exercise}[3.9]
+$\triangleright$ Consider the rng $(=$ ring without $1;$ cf. $\mathsection$III.1.1) consisting of the abelian
+group $(\mathbb{Q},\allowbreak +)$ endowed with the trivial multiplication $qr=0$ for all $q,\allowbreak r\in \mathbb{Q}.$ Prove
+that this rng has no maximal ideals. $[\mathsection 3.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.10; book page(s) 266, 267.
+\begin{exercise}[3.10]
+$\neg$ As shown in Exercise III.4.17, every maximal ideal in the ring of continuous
+real-valued functions on a \textit{compact} topological space $K$ consists of the functions
+vanishing at a point of $K.$
+
+Prove that there are maximal ideals in the ring of continuous real-valued functions on the \textit{real} \textit{line} that do not correspond to points of the real line in the same
+fashion. (Hint: Produce a proper ideal that is not contained in any maximal ideal
+corresponding to a point, and apply Proposition $3.5.)$ [III.4.17]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.11; book page(s) 267.
+\begin{exercise}[3.11]
+Prove that a UFD $R$ is a PID if and only if every nonzero prime ideal in $R$ is
+maximal. (Hint: One direction is Proposition III.4.13. For the other, assume that
+every nonzero prime ideal in a UFD $R$ is maximal, and prove that every maximal
+ideal in $R$ is principal; then use Proposition $3.5$ to relate arbitrary ideals to maximal
+ideals, and prove that every ideal of $R$ is principal.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.12; book page(s) 267.
+\begin{exercise}[3.12]
+$\neg$ Let $R$ be a commutative ring, and let $I\subseteq R$ be a proper ideal. Prove that
+the set of prime ideals containing $I$ has minimal elements. (These are the \textit{minimal}
+\textit{primes} of $I.)[1.9]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.13; book page(s) 267.
+\begin{exercise}[3.13]
+$\neg$ Let $R$ be a commutative ring, and let $N$ be its nilradical (Exercise III.3.12).
+Let $r\not \in N.$
+
+$\bullet$ Consider the family $\mathscr{F}$ of ideals of $R$ that do not contain any power $r^{k}$ of $r$ for
+$k>0.$ Prove that $\mathscr{F}$ has maximal elements.
+$\bullet$ Let $I$ be a maximal element of $\mathscr{F}.$ Prove that $I$ is prime.
+$\bullet$ Conclude \bookbox{59.593}{11.649}{3.019}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{r}%
+  \bookrun{cmsy10}{9.9626}{8.200}{2.979}{\char54{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{17.619}{2.979}{N}%
+  \bookrun{cmr10}{9.9626}{32.260}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{38.320}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{54.399}{2.979}{r}%
+} is not in the intersection of all prime ideals of $R.$
+
+Together with Exercise III.4.18, this shows that the nilradical of a commutative
+ring $R$ equals the intersection of all prime ideals of $R.$ [III.4.18, VII.2.8]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.14; book page(s) 267.
+\begin{exercise}[3.14]
+$\neg$ The \textit{Jacobson} \textit{radical} of a commutative ring $R$ is the intersection of the
+maximal ideals in $R.$ (Thus, the Jacobson radical contains the nilradical.) Prove
+that $r$ is in the Jacobson radical if and only if $1+rs$ is invertible for every $s\in R.$
+[VI.3.8]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 3.15; book page(s) 267.
+\begin{exercise}[3.15]
+Recall that a (commutative) ring $R$ is Noetherian if every ideal of $R$ is finitely
+generated. Assume the seemingly weaker condition that every \textit{prime} ideal of $R$ is
+finitely generated. Let $\mathscr{F}$ be the family of ideals that are not finitely generated
+in $R.$ You will prove $\mathscr{F}=\emptyset .$
+
+$\bullet$ If $\mathscr{F}\not =\emptyset ,\allowbreak $ prove that it has a maximal element $I.$
+$\bullet$ Prove that $R/I$ is Noetherian.
+$\bullet$ Prove that there are ideals $J_{1},\allowbreak J_{2}$ containing $I,\allowbreak $ such that $J_{1}J_{2}\subseteq I.$
+$\bullet$ Give a structure of $R/I$ module to $I/J_{1}J_{2}$ and $J_{1}/J_{1}J_{2}.$
+$\bullet$ Prove that $I/J_{1}J_{2}$ is a finitely generated $R/I$-module.
+$\bullet$ Prove that $I$ is finitely generated, thereby reaching a contradiction.
+
+Thus, a ring is Noetherian if and only if its \textit{prime} ideals are finitely generated.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

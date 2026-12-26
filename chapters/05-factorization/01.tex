@@ -1,0 +1,546 @@
+% !TeX root = ../../main.tex
+
+\subsection{Chain conditions and existence of factorizations}
+
+% Source: Aluffi, Chapter V, Exercise 1.1; book page(s) 249.
+\begin{exercise}[1.1]
+$\triangleright$ Let $R$ be a Noetherian ring, and let $I$ be an ideal of $R.$ Prove that $R/I$ is a
+Noetherian ring. $[\mathsection 1.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.2; book page(s) 249.
+\begin{exercise}[1.2]
+Prove that if $R[x]$ is Noetherian, so is $R.$ (This is a `converse' to Hilbert's
+basis theorem.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.3; book page(s) 249.
+\begin{exercise}[1.3]
+Let $k$ be a field, and let $f\in k[x],\allowbreak f\not \in k.$ For every subring $R$ of $k[x]$ containing
+$k$ and $f,\allowbreak $ define a homomorphism $\varphi :k[t]\rightarrow R$ by extending the identity on $k$ and
+mapping $t$ to $f.$ This makes every such $R$ a $k[t$]-algebra (Example III.5.6).
+
+$\bullet$ Prove that $k[x]$ is finitely generated as a $k[t$]-module.
+$\bullet$ Prove that every subring $R$ as above is finitely generated as a $k[t$]-module.
+$\bullet$ Prove that every subring of $k[x]$ containing $k$ is a Noetherian ring.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.4; book page(s) 249.
+\begin{exercise}[1.4]
+Let $R$ be the ring of real-valued continuous functions on the interval $[0,\allowbreak 1].$
+Prove that $R$ is not Noetherian.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.5; book page(s) 249.
+\begin{exercise}[1.5]
+Determine for which sets $S$ the power set ring $\mathscr{P}(S)$ is Noetherian. (Cf. Exercise III.3.16.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.6; book page(s) 250.
+\begin{exercise}[1.6]
+$\triangleright$ Let $I$ be an ideal of $R[x],\allowbreak $ and let $A\subseteq R$ be the set defined in the proof of
+Theorem $1.2.$ Prove that $A$ is an ideal of $R.[\mathsection 1.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.7; book page(s) 250.
+\begin{exercise}[1.7]
+\[
+\bookbox{360.064}{36.596}{16.003}{%
+  \bookrun{cmr10}{9.9626}{24.340}{28.203}{Pro}%
+  \bookrun{cmr10}{9.9626}{39.691}{28.203}{v}%
+  \bookrun{cmr10}{9.9626}{44.671}{28.203}{e}%
+  \bookrun{cmr10}{9.9626}{53.850}{28.203}{that}%
+  \bookrun{cmr10}{9.9626}{76.841}{28.203}{if}%
+  \bookrun{cmmi10}{9.9626}{87.401}{28.203}{R}%
+  \bookrun{cmr10}{9.9626}{99.821}{28.203}{is}%
+  \bookrun{cmr10}{9.9626}{111.226}{28.203}{a}%
+  \bookrun{cmr10}{9.9626}{120.947}{28.203}{Noetherian}%
+  \bookrun{cmr10}{9.9626}{173.857}{28.203}{ring\char44{}}%
+  \bookrun{cmr10}{9.9626}{198.966}{28.203}{then}%
+  \bookrun{cmr10}{9.9626}{223.062}{28.203}{the}%
+  \bookrun{cmr10}{9.9626}{241.589}{28.203}{ring}%
+  \bookrun{cmr10}{9.9626}{263.570}{28.203}{of}%
+  \bookrun{cmr10}{9.9626}{276.290}{28.203}{po}%
+  \bookrun{cmr10}{9.9626}{286.791}{28.203}{w}%
+  \bookrun{cmr10}{9.9626}{293.691}{28.203}{er}%
+  \bookrun{cmr10}{9.9626}{306.821}{28.203}{series}%
+  \bookrun{cmmi10}{9.9626}{334.902}{28.203}{R}%
+  \bookrun{cmr10}{9.9626}{342.523}{28.203}{\char91{}\char91{}}%
+  \bookrun{cmmi10}{9.9626}{348.043}{28.203}{x}%
+  \bookrun{cmr10}{9.9626}{353.743}{28.203}{\char93{}\char93{}}%
+  \bookrun{cmex10}{9.9626}{289.839}{23.463}{\char80{}}%
+  \bookrun{cmsy7}{6.9739}{300.340}{21.003}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{329.680}{19.623}{i}%
+  \bookrun{cmr10}{9.9626}{0.700}{15.963}{\char40{}cf\char46{}}%
+  \bookrun{cmsy10}{9.9626}{17.680}{15.963}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{22.120}{15.963}{I}%
+  \bookrun{cmr10}{9.9626}{26.020}{15.963}{I}%
+  \bookrun{cmr10}{9.9626}{29.920}{15.963}{I\char46{}\char49{}\char46{}\char51{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{55.745}{15.963}{is}%
+  \bookrun{cmr10}{9.9626}{65.345}{15.963}{also}%
+  \bookrun{cmr10}{9.9626}{84.943}{15.963}{Noetherian\char46{}}%
+  \bookrun{cmr10}{9.9626}{140.208}{15.963}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{159.544}{15.963}{t\char58{}}%
+  \bookrun{cmr10}{9.9626}{170.375}{15.963}{The}%
+  \bookrun{cmr10}{9.9626}{190.430}{15.963}{order}%
+  \bookrun{cmr10}{9.9626}{216.056}{15.963}{of}%
+  \bookrun{cmr10}{9.9626}{226.983}{15.963}{a}%
+  \bookrun{cmr10}{9.9626}{234.903}{15.963}{po}%
+  \bookrun{cmr10}{9.9626}{245.403}{15.963}{w}%
+  \bookrun{cmr10}{9.9626}{252.303}{15.963}{er}%
+  \bookrun{cmr10}{9.9626}{263.573}{15.963}{series}%
+  \bookrun{cmmi10}{9.9626}{315.400}{15.963}{a}%
+  \bookrun{cmmi10}{9.9626}{323.980}{15.963}{x}%
+  \bookrun{cmr10}{9.9626}{335.920}{15.963}{is}%
+  \bookrun{cmr10}{9.9626}{345.527}{15.963}{the}%
+  \bookrun{cmmi7}{6.9739}{320.680}{14.463}{i}%
+  \bookrun{cmmi7}{6.9739}{300.340}{13.023}{i}%
+  \bookrun{cmr7}{6.9739}{303.160}{13.023}{\char61{}\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{3.783}{smallest}%
+  \bookrun{cmmi10}{9.9626}{38.922}{3.783}{i}%
+  \bookrun{cmr10}{9.9626}{45.582}{3.783}{for}%
+  \bookrun{cmr10}{9.9626}{60.748}{3.783}{whic}%
+  \bookrun{cmr10}{9.9626}{80.383}{3.783}{h}%
+  \bookrun{cmmi10}{9.9626}{89.202}{3.783}{a}%
+  \bookrun{cmsy10}{9.9626}{100.540}{3.783}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{100.540}{3.783}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{111.040}{3.783}{\char48{}\char59{}}%
+  \bookrun{cmr10}{9.9626}{122.080}{3.783}{the}%
+  \bookrun{cmti10}{9.9626}{139.120}{3.783}{dominant}%
+  \bookrun{cmti10}{9.9626}{183.584}{3.783}{c}%
+  \bookrun{cmti10}{9.9626}{187.664}{3.783}{o}%
+  \bookrun{cmti10}{9.9626}{192.284}{3.783}{e\char14{}cient}%
+  \bookrun{cmr10}{9.9626}{230.981}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{240.891}{3.783}{then}%
+  \bookrun{cmmi10}{9.9626}{263.501}{3.783}{a}%
+  \bookrun{cmr10}{9.9626}{272.080}{3.783}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{279.280}{3.783}{Let}%
+  \bookrun{cmmi10}{9.9626}{297.040}{3.783}{A}%
+  \bookrun{cmsy10}{9.9626}{310.600}{3.783}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{321.100}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{332.020}{3.783}{be}%
+  \bookrun{cmr10}{9.9626}{345.520}{3.783}{the}%
+  \bookrun{cmmi7}{6.9739}{94.480}{2.283}{i}%
+  \bookrun{cmmi7}{6.9739}{268.780}{2.283}{i}%
+  \bookrun{cmmi7}{6.9739}{304.540}{2.283}{i}%
+}
+\]
+set of dominant coefficients of series of order $i$ in $I,\allowbreak $ together with $0.$ Prove that
+$A_{i}$ is an ideal of $R$ and $A_{0}\subseteq A_{1}\subseteq A_{2}\subseteq \cdot \cdot \cdot .$ This sequence stabilizes since $R$ is
+Noetherian, and each $A_{i}$ is finitely generated for the same reason. Now adapt the
+proof of Lemma $1.3.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.8; book page(s) 250.
+\begin{exercise}[1.8]
+Prove that every ideal in a Noetherian ring $R$ contains a finite product of prime
+ideals. (Hint: Let $\mathscr{F}$ be the family of ideals that do not contain finite products of
+prime ideals. If $\mathscr{F}$ is nonempty, it has a maximal element $M$ since $R$ is Noetherian.
+Since $M\in \mathscr{F},\allowbreak M$ is not itself prime, so $\exists a,\allowbreak b\in R$ s.t. $a\not \in M,\allowbreak b\not \in M,\allowbreak $ yet $ab\in M.$
+What's wrong with this?)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.9; book page(s) 250.
+\begin{exercise}[1.9]
+$\neg$ Let $R$ be a commutative ring, and let $I\subseteq R$ be a proper ideal. The reader
+will prove in Exercise $3.12$ that the set of prime ideals containing $I$ has minimal
+elements (the \textit{minimal} \textit{primes} of $I).$ Prove that if $R$ is Noetherian, then the set
+of minimal primes of $I$ is finite. (Hint: Let $\mathscr{F}$ be the family of ideals that do \textit{not}
+have finitely many minimal primes. If $\mathscr{F}\not =\emptyset ,\allowbreak $ note that $\mathscr{F}$ must have a maximal
+element $I,\allowbreak $ and $I$ is not prime itself. Find ideals $J_{1},\allowbreak J_{2}$ strictly larger than $I,\allowbreak $ such
+that $J_{1}J_{2}\subseteq I,\allowbreak $ and deduce a contradiction.) [VI.4.10]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.10; book page(s) 250.
+\begin{exercise}[1.10]
+$\neg$ By Proposition $1.1,\allowbreak $ a ring $R$ is Noetherian if and only if it satisfies the
+a.c.c. for ideals. A ring is \textit{Artinian} if it satisfies the d.c.c. (descending chain condition) for ideals. Prove that if $R$ is Artinian and $I\subseteq R$ is an ideal, then $R/I$ is
+Artinian. Prove that if $R$ is an Artinian integral domain, then it is a field. (Hint:
+Let $r\in R,\allowbreak r\not =0.$ The ideals $(r^{n})$ form a descending sequence; hence $(r^{n})=(r^{n+1})$
+for some $n.$ Therefore... $.)$ Prove that Artinian rings have Krull dimension $0$ (that
+is, prime ideals are maximal in Artinian rings\bookbox{40.236}{12.663}{3.019}{%
+  \bookrun{cmr7}{6.9739}{0.700}{6.579}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{5.200}{2.979}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{16.273}{2.979}{\char91{}\char50{}\char46{}\char49{}\char49{}\char93{}}%
+}
+
+% Source footnote 4.
+\[
+\bookbox{360.055}{30.572}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.580}{25.257}{\char52{}}%
+  \bookrun{cmr8}{7.9701}{22.780}{22.437}{One}%
+  \bookrun{cmr8}{7.9701}{40.920}{22.437}{can}%
+  \bookrun{cmr8}{7.9701}{56.619}{22.437}{pro}%
+  \bookrun{cmr8}{7.9701}{68.655}{22.437}{v}%
+  \bookrun{cmr8}{7.9701}{72.856}{22.437}{e}%
+  \bookrun{cmr8}{7.9701}{79.756}{22.437}{that}%
+  \bookrun{cmr8}{7.9701}{98.306}{22.437}{Artinian}%
+  \bookrun{cmr8}{7.9701}{132.738}{22.437}{rings}%
+  \bookrun{cmr8}{7.9701}{153.765}{22.437}{are}%
+  \bookrun{cmr8}{7.9701}{168.091}{22.437}{necessarily}%
+  \bookrun{cmr8}{7.9701}{210.436}{22.437}{Noetherian\char59{}}%
+  \bookrun{cmr8}{7.9701}{256.917}{22.437}{in}%
+  \bookrun{cmr8}{7.9701}{266.998}{22.437}{fact\char44{}}%
+  \bookrun{cmr8}{7.9701}{286.331}{22.437}{a}%
+  \bookrun{cmr8}{7.9701}{293.591}{22.437}{ring}%
+  \bookrun{cmr8}{7.9701}{311.330}{22.437}{is}%
+  \bookrun{cmr8}{7.9701}{320.030}{22.437}{Artinian}%
+  \bookrun{cmr8}{7.9701}{354.433}{22.437}{if}%
+  \bookrun{cmr8}{7.9701}{0.700}{12.476}{and}%
+  \bookrun{cmr8}{7.9701}{17.320}{12.476}{only}%
+  \bookrun{cmr8}{7.9701}{36.102}{12.476}{if}%
+  \bookrun{cmr8}{7.9701}{44.083}{12.476}{it}%
+  \bookrun{cmr8}{7.9701}{52.783}{12.476}{is}%
+  \bookrun{cmr8}{7.9701}{61.483}{12.476}{Noetherian}%
+  \bookrun{cmr8}{7.9701}{105.442}{12.476}{and}%
+  \bookrun{cmr8}{7.9701}{122.068}{12.476}{has}%
+  \bookrun{cmr8}{7.9701}{137.375}{12.476}{Krull}%
+  \bookrun{cmr8}{7.9701}{159.680}{12.476}{dimension}%
+  \bookrun{cmr8}{7.9701}{199.953}{12.476}{\char48{}\char46{}}%
+  \bookrun{cmr8}{7.9701}{210.873}{12.476}{Th}%
+  \bookrun{cmr8}{7.9701}{221.433}{12.476}{us\char44{}}%
+  \bookrun{cmr8}{7.9701}{234.913}{12.476}{the}%
+  \bookrun{cmr8}{7.9701}{249.747}{12.476}{d\char46{}c\char46{}c\char46{}}%
+  \bookrun{cmr8}{7.9701}{272.053}{12.476}{implies}%
+  \bookrun{cmr8}{7.9701}{300.973}{12.476}{the}%
+  \bookrun{cmr8}{7.9701}{315.816}{12.476}{a\char46{}c\char46{}c\char46{}\char44{}}%
+  \bookrun{cmr8}{7.9701}{340.026}{12.476}{while}%
+  \bookrun{cmr8}{7.9701}{0.700}{2.516}{the}%
+  \bookrun{cmr8}{7.9701}{15.289}{2.516}{a\char46{}c\char46{}c\char46{}}%
+  \bookrun{cmr8}{7.9701}{36.866}{2.516}{implies}%
+  \bookrun{cmr8}{7.9701}{65.594}{2.516}{the}%
+  \bookrun{cmr8}{7.9701}{80.195}{2.516}{d\char46{}c\char46{}c\char46{}}%
+  \bookrun{cmr8}{7.9701}{102.332}{2.516}{if}%
+  \bookrun{cmr8}{7.9701}{110.081}{2.516}{and}%
+  \bookrun{cmr8}{7.9701}{126.571}{2.516}{only}%
+  \bookrun{cmr8}{7.9701}{145.195}{2.516}{if}%
+  \bookrun{cmr8}{7.9701}{152.936}{2.516}{all}%
+  \bookrun{cmr8}{7.9701}{164.694}{2.516}{prime}%
+  \bookrun{cmr8}{7.9701}{188.690}{2.516}{ideals}%
+  \bookrun{cmr8}{7.9701}{212.280}{2.516}{are}%
+  \bookrun{cmr8}{7.9701}{226.367}{2.516}{maximal\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.11; book page(s) 250.
+\begin{exercise}[1.11]
+Prove that the `associate' relation is an equivalence relation.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.12; book page(s) 250.
+\begin{exercise}[1.12]
+$\triangleright$ Let $R$ be an integral domain. Prove that a nonzero $a\in R$ is irreducible if
+and only if $(a)$ is maximal among proper principal ideals of $R.[\mathsection 1.2,\allowbreak \mathsection 2.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.13; book page(s) 250.
+\begin{exercise}[1.13]
+$\triangleright$ Prove that, for nonzero elements, prime \bookbox{19.642}{11.363}{2.712}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.692}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{8.980}{2.692}{\char41{}}%
+} irreducible in $\mathbb{Z}.[\mathsection 1.2,\allowbreak \mathsection 2.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.14; book page(s) 250.
+\begin{exercise}[1.14]
+For $a,\allowbreak b$ in a commutative ring $R,\allowbreak $ prove that the class of $a$ in $R/(b)$ is prime
+if and only if the class of $b$ in $R/(a)$ is prime.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.15; book page(s) 250.
+\begin{exercise}[1.15]
+$\triangleright$ Identify $S=\mathbb{Z}[x_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak x_{n}]$ in the natural way with a subring of the polynomial ring in countably infinitely many variables $R=\mathbb{Z}[x_{1},\allowbreak x_{2},\allowbreak x_{3},\allowbreak \ldotp \ldotp \ldotp ].$ Prove
+that if $f\in S$ and $(f)\subseteq (g)$ in $R,\allowbreak $ then $g\in S$ as well. Conclude that the ascending chain condition for principal ideals holds in $R,\allowbreak $ and hence $R$ is a domain with
+factorizations. $[\mathsection 1.3,\allowbreak \mathsection 4.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.16; book page(s) 251.
+\begin{exercise}[1.16]
+\[
+\bookbox{212.660}{36.413}{4.969}{%
+  \bookrun{cmr10}{9.9626}{0.700}{28.029}{Let}%
+  \bookrun{msbm10}{9.9626}{125.979}{18.489}{Z}%
+  \bookrun{cmr10}{9.9626}{132.639}{18.489}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{135.398}{18.489}{x}%
+  \bookrun{cmmi10}{9.9626}{145.540}{18.489}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{149.980}{18.489}{x}%
+  \bookrun{cmmi10}{9.9626}{160.120}{18.489}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{164.560}{18.489}{x}%
+  \bookrun{cmmi10}{9.9626}{174.700}{18.489}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{179.140}{18.489}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{183.581}{18.489}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{188.021}{18.489}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{192.401}{18.489}{\char93{}}%
+  \bookrun{cmr7}{6.9739}{141.100}{16.989}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{155.680}{16.989}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{170.260}{16.989}{\char51{}}%
+  \bookrun{cmmi10}{9.9626}{90.999}{11.769}{R}%
+  \bookrun{cmr10}{9.9626}{101.439}{11.769}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{209.201}{11.769}{\char58{}}%
+  \bookrun{cmr7}{6.9739}{145.060}{8.349}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{181.960}{8.349}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{113.140}{4.929}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{117.040}{4.929}{x}%
+  \bookrun{cmsy10}{9.9626}{129.400}{4.929}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{139.360}{4.929}{x}%
+  \bookrun{cmmi10}{9.9626}{149.500}{4.929}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{153.940}{4.929}{x}%
+  \bookrun{cmsy10}{9.9626}{166.300}{4.929}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{176.260}{4.929}{x}%
+  \bookrun{cmmi10}{9.9626}{186.460}{4.929}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{190.900}{4.929}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{195.341}{4.929}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{199.781}{4.929}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{204.161}{4.929}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{122.740}{3.429}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{159.640}{3.429}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{145.060}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{181.960}{2.289}{\char51{}}%
+  \bookpath{draw=none,fill=black!87.20}{(113.140,14.469) rectangle (208.060,14.049);}%
+}
+\]
+Does the ascending chain condition for principal ideals hold in $R?$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter V, Exercise 1.17; book page(s) 251.
+\begin{exercise}[1.17]
+\[
+\bookbox{221.839}{29.410}{20.779}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{20.739}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{8.980}{20.739}{Consider}%
+  \bookrun{cmr10}{9.9626}{50.642}{20.739}{the}%
+  \bookrun{cmr10}{9.9626}{67.776}{20.739}{subring}%
+  \bookrun{cmr10}{9.9626}{103.259}{20.739}{of}%
+  \bookrun{msbm10}{9.9626}{114.640}{20.739}{C}%
+  \bookrun{cmr10}{9.9626}{121.840}{20.739}{\char58{}}%
+  \bookrun{cmsy10}{9.9626}{161.198}{11.679}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{91.298}{11.259}{\char112{}}%
+  \bookrun{msbm10}{9.9626}{81.878}{2.979}{Z}%
+  \bookrun{cmr10}{9.9626}{88.538}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{99.579}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{107.319}{2.979}{\char53{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{117.819}{2.979}{\char58{}\char61{}}%
+  \bookrun{cmsy10}{9.9626}{131.139}{2.979}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{136.120}{2.979}{a}%
+  \bookrun{cmr10}{9.9626}{143.560}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{153.519}{2.979}{bi}%
+  \bookrun{cmr10}{9.9626}{169.539}{2.979}{\char53{}}%
+  \bookrun{cmsy10}{9.9626}{176.199}{2.979}{\char106{}}%
+  \bookrun{cmmi10}{9.9626}{180.639}{2.979}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{190.360}{2.979}{b}%
+  \bookrun{cmsy10}{9.9626}{197.379}{2.979}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{206.739}{2.979}{Z}%
+  \bookrun{cmsy10}{9.9626}{213.399}{2.979}{\char103{}}%
+  \bookrun{cmmi10}{9.9626}{218.379}{2.979}{\char58{}}%
+  \bookpath{draw=none,fill=black!87.20}{(169.539,12.099) rectangle (174.579,11.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.579,11.679) rectangle (112.359,11.259);}%
+}
+\]
+
+$\bullet$ Prove that this ring is isomorphic to $\mathbb{Z}[t]/(t^{2}+5).$
+\[
+\bookbox{352.308}{82.689}{15.159}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{74.019}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{74.019}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.021}{74.019}{v}%
+  \bookrun{cmr10}{9.9626}{31.002}{74.019}{e}%
+  \bookrun{cmr10}{9.9626}{38.758}{74.019}{that}%
+  \bookrun{cmr10}{9.9626}{60.358}{74.019}{it}%
+  \bookrun{cmr10}{9.9626}{70.317}{74.019}{is}%
+  \bookrun{cmr10}{9.9626}{80.335}{74.019}{a}%
+  \bookrun{cmr10}{9.9626}{88.650}{74.019}{Noetherian}%
+  \bookrun{cmr10}{9.9626}{140.132}{74.019}{in}%
+  \bookrun{cmr10}{9.9626}{148.112}{74.019}{tegral}%
+  \bookrun{cmr10}{9.9626}{176.434}{74.019}{domain\char46{}}%
+  \bookrun{cmsy10}{9.9626}{230.380}{66.819}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{117.939}{66.399}{\char112{}}%
+  \bookrun{cmr7}{6.9739}{266.740}{62.199}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{292.840}{62.199}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{58.539}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{58.539}{De\char12{}ne}%
+  \bookrun{cmr10}{9.9626}{41.656}{58.539}{a}%
+  \bookrun{cmr10}{9.9626}{50.116}{58.539}{\char96{}norm\char39{}}%
+  \bookrun{cmmi10}{9.9626}{81.881}{58.539}{N}%
+  \bookrun{cmr10}{9.9626}{94.480}{58.539}{on}%
+  \bookrun{msbm10}{9.9626}{108.521}{58.539}{Z}%
+  \bookrun{cmr10}{9.9626}{115.181}{58.539}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{126.220}{58.539}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{133.960}{58.539}{\char53{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{145.188}{58.539}{b}%
+  \bookrun{cmr10}{9.9626}{150.408}{58.539}{y}%
+  \bookrun{cmr10}{9.9626}{159.228}{58.539}{setting}%
+  \bookrun{cmmi10}{9.9626}{192.101}{58.539}{N}%
+  \bookrun{cmr10}{9.9626}{201.161}{58.539}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{205.061}{58.539}{a}%
+  \bookrun{cmr10}{9.9626}{212.621}{58.539}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{222.701}{58.539}{bi}%
+  \bookrun{cmr10}{9.9626}{238.720}{58.539}{\char53{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{250.660}{58.539}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{261.460}{58.539}{a}%
+  \bookrun{cmr10}{9.9626}{273.520}{58.539}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{283.600}{58.539}{\char53{}}%
+  \bookrun{cmmi10}{9.9626}{288.580}{58.539}{b}%
+  \bookrun{cmr10}{9.9626}{297.340}{58.539}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{305.020}{58.539}{Pro}%
+  \bookrun{cmr10}{9.9626}{320.381}{58.539}{v}%
+  \bookrun{cmr10}{9.9626}{325.362}{58.539}{e}%
+  \bookrun{cmr10}{9.9626}{333.342}{58.539}{that}%
+  \bookrun{cmmi10}{9.9626}{10.661}{46.359}{N}%
+  \bookrun{cmr10}{9.9626}{19.721}{46.359}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{23.621}{46.359}{z}%
+  \bookrun{cmmi10}{9.9626}{28.661}{46.359}{w}%
+  \bookrun{cmr10}{9.9626}{36.042}{46.359}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{42.702}{46.359}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{53.262}{46.359}{N}%
+  \bookrun{cmr10}{9.9626}{62.322}{46.359}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{66.222}{46.359}{z}%
+  \bookrun{cmr10}{9.9626}{71.262}{46.359}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{75.163}{46.359}{N}%
+  \bookrun{cmr10}{9.9626}{84.223}{46.359}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{88.123}{46.359}{w}%
+  \bookrun{cmr10}{9.9626}{95.503}{46.359}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{106.578}{46.359}{\char40{}Cf\char46{}}%
+  \bookrun{cmr10}{9.9626}{126.702}{46.359}{Exercise}%
+  \bookrun{cmr10}{9.9626}{166.016}{46.359}{I}%
+  \bookrun{cmr10}{9.9626}{169.916}{46.359}{I}%
+  \bookrun{cmr10}{9.9626}{173.816}{46.359}{I\char46{}\char52{}\char46{}\char49{}\char48{}\char46{}\char41{}}%
+  \bookrun{cmsy10}{9.9626}{123.522}{38.738}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.703}{30.939}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.663}{30.939}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.019}{30.939}{v}%
+  \bookrun{cmr10}{9.9626}{31.000}{30.939}{e}%
+  \bookrun{cmr10}{9.9626}{38.740}{30.939}{that}%
+  \bookrun{cmr10}{9.9626}{60.356}{30.939}{the}%
+  \bookrun{cmr10}{9.9626}{77.529}{30.939}{units}%
+  \bookrun{cmr10}{9.9626}{102.484}{30.939}{in}%
+  \bookrun{msbm10}{9.9626}{114.104}{30.939}{Z}%
+  \bookrun{cmr10}{9.9626}{120.764}{30.939}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{131.800}{30.939}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{139.540}{30.939}{\char53{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{150.642}{30.939}{are}%
+  \bookrun{cmsy10}{9.9626}{167.260}{30.939}{\char6{}}%
+  \bookrun{cmr10}{9.9626}{175.000}{30.939}{\char49{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{187.185}{30.939}{\char40{}Use}%
+  \bookrun{cmr10}{9.9626}{210.199}{30.939}{the}%
+  \bookrun{cmr10}{9.9626}{227.342}{30.939}{preceding}%
+  \bookrun{cmr10}{9.9626}{272.154}{30.939}{poin}%
+  \bookrun{cmr10}{9.9626}{290.943}{30.939}{t\char46{}\char41{}}%
+  \bookrun{cmsy10}{9.9626}{105.279}{23.379}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{146.199}{23.379}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{15.159}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{15.159}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.021}{15.159}{v}%
+  \bookrun{cmr10}{9.9626}{31.001}{15.159}{e}%
+  \bookrun{cmr10}{9.9626}{39.190}{15.159}{that}%
+  \bookrun{cmr10}{9.9626}{61.151}{15.159}{\char50{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{72.657}{15.159}{\char51{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{84.163}{15.159}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{91.662}{15.159}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{101.860}{15.159}{i}%
+  \bookrun{cmr10}{9.9626}{113.560}{15.159}{\char53{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{125.140}{15.159}{\char49{}}%
+  \bookrun{cmsy10}{9.9626}{132.580}{15.159}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{142.780}{15.159}{i}%
+  \bookrun{cmr10}{9.9626}{154.540}{15.159}{\char53{}}%
+  \bookrun{cmr10}{9.9626}{163.179}{15.159}{are}%
+  \bookrun{cmr10}{9.9626}{180.215}{15.159}{all}%
+  \bookrun{cmr10}{9.9626}{194.436}{15.159}{irreducible}%
+  \bookrun{cmr10}{9.9626}{244.101}{15.159}{nonassociate}%
+  \bookrun{cmr10}{9.9626}{302.442}{15.159}{elemen}%
+  \bookrun{cmr10}{9.9626}{332.009}{15.159}{ts}%
+  \bookrun{cmr10}{9.9626}{343.529}{15.159}{of}%
+  \bookrun{cmsy10}{9.9626}{20.080}{10.778}{\char112{}}%
+  \bookrun{msbm10}{9.9626}{10.660}{2.979}{Z}%
+  \bookrun{cmr10}{9.9626}{17.320}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{28.360}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{36.100}{2.979}{\char53{}\char93{}\char46{}}%
+  \bookpath{draw=none,fill=black!87.20}{(238.720,67.239) rectangle (243.760,66.819);}%
+  \bookpath{draw=none,fill=black!87.20}{(126.220,66.819) rectangle (139.000,66.399);}%
+  \bookpath{draw=none,fill=black!87.20}{(131.800,39.159) rectangle (144.580,38.739);}%
+  \bookpath{draw=none,fill=black!87.20}{(113.560,23.799) rectangle (118.600,23.379);}%
+  \bookpath{draw=none,fill=black!87.20}{(154.540,23.799) rectangle (159.580,23.379);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.360,11.199) rectangle (41.140,10.779);}%
+}
+\]
+$\bullet$ Prove that no element listed in the preceding point is prime. (Prove that the
+rings obtained by mod-ing out the ideals generated by these elements are not
+\[
+\bookbox{165.687}{44.602}{20.799}{%
+  \bookrun{cmr10}{9.9626}{18.399}{36.219}{in}%
+  \bookrun{cmr10}{9.9626}{26.378}{36.219}{tegral}%
+  \bookrun{cmr10}{9.9626}{54.580}{36.219}{domains\char46{}\char41{}}%
+  \bookrun{cmsy10}{9.9626}{77.499}{28.598}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{20.798}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{20.798}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.749}{20.798}{v}%
+  \bookrun{cmr10}{9.9626}{38.730}{20.798}{e}%
+  \bookrun{cmr10}{9.9626}{46.470}{20.798}{that}%
+  \bookrun{msbm10}{9.9626}{68.080}{20.798}{Z}%
+  \bookrun{cmr10}{9.9626}{74.740}{20.798}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{85.780}{20.799}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{93.520}{20.799}{\char53{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{104.625}{20.799}{is}%
+  \bookrun{cmr10}{9.9626}{114.648}{20.799}{not}%
+  \bookrun{cmr10}{9.9626}{132.367}{20.799}{a}%
+  \bookrun{cmr10}{9.9626}{140.647}{20.799}{UFD\char46{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char50{}\char46{}\char50{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{26.679}{2.979}{\char50{}\char46{}\char49{}\char56{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{50.499}{2.979}{\char54{}\char46{}\char49{}\char52{}\char93{}}%
+  \bookpath{draw=none,fill=black!87.20}{(85.779,29.019) rectangle (98.559,28.599);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

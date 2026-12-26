@@ -1,0 +1,1094 @@
+% !TeX root = ../../main.tex
+
+\subsection{Field extensions, I}
+
+% Source: Aluffi, Chapter VII, Exercise 1.1; book page(s) 397.
+\begin{exercise}[1.1]
+$\triangleright$ Prove that if $k\subseteq K$ is a field extension, then char $k=$ char $K.$ Prove that
+the category $\mathsf{Fl}\mathsf{d}$ has no initial object. $[\mathsection 1.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.2; book page(s) 397.
+\begin{exercise}[1.2]
+Define carefully the category $\mathsf{Fl}\mathsf{d}_{k}$ of extensions of $k.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.3; book page(s) 397.
+\begin{exercise}[1.3]
+$\triangleright$ Let $k\subseteq F$ be a field extension, and let $\alpha \in F.$ Prove that the field $k(\alpha )$
+consists of all the elements of $F$ which may be written as rational functions in $\alpha ,\allowbreak $
+with coefficients in $k.$ Why does this \textit{not} give (in general) an onto homomorphism
+\[
+\bookbox{108.441}{11.649}{3.019}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{6.161}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{10.061}{2.979}{t}%
+  \bookrun{cmr10}{9.9626}{13.661}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{20.262}{2.979}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{33.042}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{38.502}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{42.402}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{48.822}{2.979}{\char41{}\char63{}}%
+  \bookrun{cmr10}{9.9626}{61.783}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{64.542}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{68.982}{2.979}{\char49{}\char46{}\char50{}\char44{}}%
+  \bookrun{cmsy10}{9.9626}{87.822}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{92.262}{2.979}{\char49{}\char46{}\char51{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.4; book page(s) 397.
+\begin{exercise}[1.4]
+Let $k\subseteq k(\alpha )$ be a simple extension, with $\alpha$ transcendental over $k.$ Let $E$ be a
+subfield of $k(\alpha )$ properly containing $k.$ Prove that $k(\alpha )$ is a finite extension of $E.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.5; book page(s) 397.
+\begin{exercise}[1.5]
+$\triangleright$ (Cf. Example $1.4.)$
+
+$\bullet$ Prove that there is exactly one subfield of $\mathbb{R}$ isomorphic to $\mathbb{Q}[t]/(t^{2}-2).$
+$\bullet$ Prove that there are exactly three subfields of $\mathbb{C}$ isomorphic to $\mathbb{Q}[t]/(t^{3}-2).$
+
+From a `topological' point of view, one of these copies of $\mathbb{Q}[t]/(t^{3}-2)$ looks very
+different from the other two: it is not dense in $\mathbb{C},\allowbreak $ but the others are. $[\mathsection 1.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.6; book page(s) 397.
+\begin{exercise}[1.6]
+$\triangleright$ Let $k\subseteq F$ be a field extension, and let $f(x)\in k[x]$ be a polynomial. Prove
+that $\mathrm{Au}\mathrm{t}_{k}(F)$ acts on the set of roots of $f(x)$ contained in $F.$ Provide examples
+showing that this action need not be transitive or faithful. $[\mathsection 1.2,\allowbreak \mathsection 1.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.7; book page(s) 397.
+\begin{exercise}[1.7]
+Let $k\subseteq F$ be a field extension, and let $\alpha \in F$ be algebraic over $k.$
+
+$\bullet$ Suppose $p(x)\in k[x]$ is an irreducible monic polynomial such that $p(\alpha )=0;$
+prove that $p(x)$ is the minimal polynomial of $\alpha$ over $k,\allowbreak $ in the sense of Proposition $1.3.$
+$\bullet$ Let $f(x)\in k[x].$ Prove that $f(\alpha )=0$ if and only if $p(x)\mid f(x).$
+$\bullet$ Show that the minimal polynomial of $\alpha$ is the minimal polynomial of a certain
+$k$-linear transformation of $F,\allowbreak $ in the sense of Definition VI.6.12.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.8; book page(s) 397.
+\begin{exercise}[1.8]
+$\neg$ Let $f(x)\in k[x]$ be a polynomial over a field $k$ of degree $d,\allowbreak $ and let $\alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \alpha _{d}$
+\[
+\bookbox{360.091}{35.791}{27.359}{%
+  \bookrun{cmr10}{9.9626}{0.700}{27.399}{be}%
+  \bookrun{cmr10}{9.9626}{14.200}{27.399}{the}%
+  \bookrun{cmr10}{9.9626}{31.307}{27.399}{roots}%
+  \bookrun{cmr10}{9.9626}{56.549}{27.399}{of}%
+  \bookrun{cmmi10}{9.9626}{67.840}{27.399}{f}%
+  \bookrun{cmr10}{9.9626}{73.780}{27.399}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{77.680}{27.399}{x}%
+  \bookrun{cmr10}{9.9626}{83.380}{27.399}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{90.531}{27.399}{in}%
+  \bookrun{cmr10}{9.9626}{102.105}{27.399}{an}%
+  \bookrun{cmr10}{9.9626}{115.901}{27.399}{extension}%
+  \bookrun{cmr10}{9.9626}{159.942}{27.399}{of}%
+  \bookrun{cmmi10}{9.9626}{171.281}{27.399}{k}%
+  \bookrun{cmr10}{9.9626}{180.041}{27.399}{where}%
+  \bookrun{cmr10}{9.9626}{208.786}{27.399}{the}%
+  \bookrun{cmr10}{9.9626}{225.961}{27.399}{polynomial}%
+  \bookrun{cmr10}{9.9626}{277.424}{27.399}{factors}%
+  \bookrun{cmr10}{9.9626}{309.846}{27.399}{completely\char46{}}%
+  \bookrun{cmex10}{9.9626}{227.320}{22.659}{\char80{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{15.218}{F}%
+  \bookrun{cmr10}{9.9626}{6.340}{15.218}{or}%
+  \bookrun{cmr10}{9.9626}{18.941}{15.218}{a}%
+  \bookrun{cmr10}{9.9626}{27.580}{15.218}{subset}%
+  \bookrun{cmmi10}{9.9626}{58.541}{15.218}{I}%
+  \bookrun{cmsy10}{9.9626}{67.061}{15.218}{\char18{}}%
+  \bookrun{cmsy10}{9.9626}{78.221}{15.218}{\char102{}}%
+  \bookrun{cmr10}{9.9626}{83.201}{15.218}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{88.182}{15.218}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{92.622}{15.218}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{97.062}{15.218}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{101.503}{15.218}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{105.882}{15.218}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{110.322}{15.218}{d}%
+  \bookrun{cmsy10}{9.9626}{115.482}{15.218}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{120.462}{15.218}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{127.003}{15.218}{denote}%
+  \bookrun{cmr10}{9.9626}{159.464}{15.218}{b}%
+  \bookrun{cmr10}{9.9626}{164.684}{15.218}{y}%
+  \bookrun{cmmi10}{9.9626}{173.683}{15.218}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{188.320}{15.219}{the}%
+  \bookrun{cmr10}{9.9626}{205.818}{15.219}{sum}%
+  \bookrun{cmmi10}{9.9626}{252.220}{15.219}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{261.940}{15.219}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{270.220}{15.219}{Assume}%
+  \bookrun{cmr10}{9.9626}{307.563}{15.219}{that}%
+  \bookrun{cmmi10}{9.9626}{329.500}{15.219}{\char11{}}%
+  \bookrun{cmsy10}{9.9626}{343.780}{15.219}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{353.800}{15.219}{k}%
+  \bookrun{cmmi7}{6.9739}{180.040}{13.719}{I}%
+  \bookrun{cmmi7}{6.9739}{258.580}{13.719}{i}%
+  \bookrun{cmmi7}{6.9739}{335.860}{13.719}{I}%
+  \bookrun{cmmi7}{6.9739}{237.820}{12.219}{i}%
+  \bookrun{cmsy7}{6.9739}{240.640}{12.219}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{245.981}{12.219}{I}%
+  \bookrun{cmr10}{9.9626}{0.702}{2.979}{only}%
+  \bookrun{cmr10}{9.9626}{22.558}{2.979}{for}%
+  \bookrun{cmmi10}{9.9626}{37.782}{2.979}{I}%
+  \bookrun{cmr10}{9.9626}{45.702}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{56.202}{2.979}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{64.541}{2.979}{and}%
+  \bookrun{cmmi10}{9.9626}{83.922}{2.979}{I}%
+  \bookrun{cmr10}{9.9626}{91.842}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{102.341}{2.979}{\char102{}}%
+  \bookrun{cmr10}{9.9626}{107.322}{2.979}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{112.302}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{116.742}{2.979}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{121.183}{2.979}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{125.623}{2.979}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{130.003}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{134.443}{2.979}{d}%
+  \bookrun{cmsy10}{9.9626}{139.603}{2.979}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{144.583}{2.979}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{151.843}{2.979}{Pro}%
+  \bookrun{cmr10}{9.9626}{167.204}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{172.184}{2.979}{e}%
+  \bookrun{cmr10}{9.9626}{179.924}{2.979}{that}%
+  \bookrun{cmmi10}{9.9626}{201.523}{2.979}{f}%
+  \bookrun{cmr10}{9.9626}{207.463}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{211.363}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{217.063}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{224.203}{2.979}{is}%
+  \bookrun{cmr10}{9.9626}{234.222}{2.979}{irreducible}%
+  \bookrun{cmr10}{9.9626}{283.562}{2.979}{o}%
+  \bookrun{cmr10}{9.9626}{288.242}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{293.223}{2.979}{er}%
+  \bookrun{cmmi10}{9.9626}{304.903}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{310.363}{2.979}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{317.623}{2.979}{\char91{}\char55{}\char46{}\char49{}\char52{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.9; book page(s) 397.
+\begin{exercise}[1.9]
+Let $k$ be a finite field. Prove that the order $\mid k\mid$ is a power of a prime integer.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.10; book page(s) 397.
+\begin{exercise}[1.10]
+$\neg$ Let $k$ be a field. Prove that the ring of square $n\times n$ matrices $\mathcal{M}_{n}(k)$
+contains an isomorphic copy of every extension of $k$ of degree $\leq n.$ (Hint: If $k\subseteq F$
+is an extension of degree $n$ and $\alpha \in F,\allowbreak $ then `multiplication by $\alpha \bookglyph{cmr10}{39}$ is a $k$-linear
+transformation of $F.)[5.20]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.11; book page(s) 397, 398.
+\begin{exercise}[1.11]
+$\neg$ Let $k\subseteq F$ be a finite field extension, and let $p(x)$ be the characteristic
+polynomial of the $k$-linear transformation of $F$ given by multiplication by $\alpha .$ Prove
+that $p(\alpha )=0.$
+
+\[
+\bookbox{360.046}{23.543}{15.199}{%
+  \bookrun{cmr10}{9.9626}{18.580}{15.159}{This}%
+  \bookrun{cmr10}{9.9626}{41.694}{15.159}{giv}%
+  \bookrun{cmr10}{9.9626}{54.423}{15.159}{es}%
+  \bookrun{cmr10}{9.9626}{66.423}{15.159}{an}%
+  \bookrun{cmr10}{9.9626}{80.583}{15.159}{e\char11{}ectiv}%
+  \bookrun{cmr10}{9.9626}{111.304}{15.159}{e}%
+  \bookrun{cmr10}{9.9626}{119.344}{15.159}{w}%
+  \bookrun{cmr10}{9.9626}{126.244}{15.159}{a}%
+  \bookrun{cmr10}{9.9626}{130.924}{15.159}{y}%
+  \bookrun{cmr10}{9.9626}{139.865}{15.159}{to}%
+  \bookrun{cmr10}{9.9626}{152.314}{15.159}{\char12{}nd}%
+  \bookrun{cmr10}{9.9626}{172.621}{15.159}{a}%
+  \bookrun{cmr10}{9.9626}{181.200}{15.159}{polynomial}%
+  \bookrun{cmr10}{9.9626}{233.074}{15.159}{satis\char12{}ed}%
+  \bookrun{cmr10}{9.9626}{271.663}{15.159}{b}%
+  \bookrun{cmr10}{9.9626}{276.883}{15.159}{y}%
+  \bookrun{cmr10}{9.9626}{285.883}{15.159}{an}%
+  \bookrun{cmr10}{9.9626}{300.044}{15.159}{elemen}%
+  \bookrun{cmr10}{9.9626}{329.626}{15.159}{t}%
+  \bookrun{cmr10}{9.9626}{337.126}{15.159}{of}%
+  \bookrun{cmr10}{9.9626}{348.831}{15.159}{an}%
+  \bookrun{cmsy10}{9.9626}{224.679}{11.199}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{250.480}{11.199}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{extension\char46{}}%
+  \bookrun{cmr10}{9.9626}{49.376}{2.979}{Use}%
+  \bookrun{cmr10}{9.9626}{68.756}{2.979}{it}%
+  \bookrun{cmr10}{9.9626}{79.015}{2.979}{to}%
+  \bookrun{cmr10}{9.9626}{91.435}{2.979}{\char12{}nd}%
+  \bookrun{cmr10}{9.9626}{111.675}{2.979}{a}%
+  \bookrun{cmr10}{9.9626}{120.255}{2.979}{polynomial}%
+  \bookrun{cmr10}{9.9626}{171.985}{2.979}{satis\char12{}ed}%
+  \bookrun{cmr10}{9.9626}{210.555}{2.979}{b}%
+  \bookrun{cmr10}{9.9626}{215.776}{2.979}{y}%
+  \bookrun{cmr10}{9.9626}{232.960}{2.979}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{240.340}{2.979}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{258.760}{2.979}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{267.340}{2.979}{o}%
+  \bookrun{cmr10}{9.9626}{272.020}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{277.001}{2.979}{er}%
+  \bookrun{msbm10}{9.9626}{288.941}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{296.681}{2.979}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{303.160}{2.979}{and}%
+  \bookrun{cmr10}{9.9626}{322.781}{2.979}{compare}%
+  \bookpath{draw=none,fill=black!87.20}{(232.960,11.619) rectangle (238.000,11.199);}%
+  \bookpath{draw=none,fill=black!87.20}{(258.760,11.619) rectangle (263.800,11.199);}%
+}
+\]
+this method with the one used in Example $1.19.[1.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.12; book page(s) 398.
+\begin{exercise}[1.12]
+$\neg$ Let $k\subseteq F$ be a finite field extension, and let $\alpha \in F.$ The \textit{norm} of $\alpha ,\allowbreak $
+$N_{k\subseteq F}(\alpha ),\allowbreak $ is the determinant of the linear transformation of $F$ given by multiplication by $\alpha$ (cf. Exercise $1.11,\allowbreak $ Definition VI.6.4).
+Prove that the norm is multiplicative: for $\alpha ,\allowbreak \beta \in F,\allowbreak $
+\[
+\bookbox{141.681}{12.176}{3.783}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{25.961}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{29.861}{3.783}{\char11{}\char12{}}%
+  \bookrun{cmr10}{9.9626}{42.461}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{49.061}{3.783}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{59.561}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{84.821}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{88.721}{3.783}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{95.141}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{99.042}{3.783}{N}%
+  \bookrun{cmr10}{9.9626}{124.241}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{128.141}{3.783}{\char12{}}%
+  \bookrun{cmr10}{9.9626}{134.321}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{138.222}{3.783}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{8.681}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{13.121}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{19.362}{2.283}{F}%
+  \bookrun{cmmi7}{6.9739}{67.541}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{71.981}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{78.222}{2.283}{F}%
+  \bookrun{cmmi7}{6.9739}{107.021}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{111.461}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{117.702}{2.283}{F}%
+}
+\]
+
+Compute the norm of a complex number viewed as an element of the extension
+\[
+\bookbox{360.078}{24.429}{15.739}{%
+  \bookrun{msbm10}{9.9626}{0.701}{15.759}{R}%
+  \bookrun{cmsy10}{9.9626}{10.661}{15.759}{\char18{}}%
+  \bookrun{msbm10}{9.9626}{21.160}{15.759}{C}%
+  \bookrun{cmr10}{9.9626}{30.580}{15.759}{\char40{}and}%
+  \bookrun{cmr10}{9.9626}{52.779}{15.759}{marv}%
+  \bookrun{cmr10}{9.9626}{74.959}{15.759}{el}%
+  \bookrun{cmr10}{9.9626}{84.431}{15.759}{at}%
+  \bookrun{cmr10}{9.9626}{95.600}{15.759}{the}%
+  \bookrun{cmr10}{9.9626}{111.670}{15.759}{excellen}%
+  \bookrun{cmr10}{9.9626}{145.419}{15.759}{t}%
+  \bookrun{cmr10}{9.9626}{151.539}{15.759}{c}%
+  \bookrun{cmr10}{9.9626}{155.679}{15.759}{hoice}%
+  \bookrun{cmr10}{9.9626}{180.108}{15.759}{of}%
+  \bookrun{cmr10}{9.9626}{190.377}{15.759}{terminology\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{252.904}{15.759}{Do}%
+  \bookrun{cmr10}{9.9626}{267.714}{15.759}{the}%
+  \bookrun{cmr10}{9.9626}{283.844}{15.759}{same}%
+  \bookrun{cmr10}{9.9626}{307.760}{15.759}{for}%
+  \bookrun{cmr10}{9.9626}{321.990}{15.759}{elemen}%
+  \bookrun{cmr10}{9.9626}{351.579}{15.759}{ts}%
+  \bookrun{cmsy10}{9.9626}{79.780}{11.499}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{of}%
+  \bookrun{cmr10}{9.9626}{11.447}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{24.653}{2.979}{extension}%
+  \bookrun{msbm10}{9.9626}{68.141}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{75.881}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{88.059}{2.979}{d}%
+  \bookrun{cmr10}{9.9626}{93.219}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{99.819}{2.979}{of}%
+  \bookrun{msbm10}{9.9626}{110.619}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{118.359}{2.979}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{123.939}{2.979}{where}%
+  \bookrun{cmmi10}{9.9626}{152.139}{2.979}{d}%
+  \bookrun{cmr10}{9.9626}{160.059}{2.979}{is}%
+  \bookrun{cmr10}{9.9626}{169.482}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{182.746}{2.979}{in}%
+  \bookrun{cmr10}{9.9626}{190.729}{2.979}{teger}%
+  \bookrun{cmr10}{9.9626}{215.094}{2.979}{that}%
+  \bookrun{cmr10}{9.9626}{236.052}{2.979}{is}%
+  \bookrun{cmr10}{9.9626}{245.471}{2.979}{not}%
+  \bookrun{cmr10}{9.9626}{262.636}{2.979}{a}%
+  \bookrun{cmr10}{9.9626}{270.316}{2.979}{square\char44{}}%
+  \bookrun{cmr10}{9.9626}{303.951}{2.979}{and}%
+  \bookrun{cmr10}{9.9626}{322.747}{2.979}{compare}%
+  \bookpath{draw=none,fill=black!87.20}{(88.059,11.919) rectangle (93.279,11.499);}%
+}
+\]
+the result with Exercise III.4.10. $[1.13,\allowbreak 1.14,\allowbreak 1.15,\allowbreak 4.19,\allowbreak 6.18,\allowbreak $ VIII.1.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.13; book page(s) 398.
+\begin{exercise}[1.13]
+$\neg$ Define the \textit{trace} tr\bookbox{32.806}{12.176}{3.823}{%
+  \bookrun{cmr10}{9.9626}{17.920}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{21.820}{3.783}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{28.240}{3.783}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{F}%
+} of an element $\alpha$ of a finite extension $F$ of a
+field $k$ by following the lead of Exercise $1.12.$ Prove that the trace is \textit{additive:}
+\[
+\bookbox{360.040}{30.211}{2.939}{%
+  \bookrun{cmr10}{9.9626}{99.459}{21.818}{tr}%
+  \bookrun{cmr10}{9.9626}{124.479}{21.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{128.379}{21.819}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{136.959}{21.819}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{146.918}{21.819}{\char12{}}%
+  \bookrun{cmr10}{9.9626}{153.098}{21.819}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{159.740}{21.819}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{170.258}{21.819}{tr}%
+  \bookrun{cmr10}{9.9626}{195.279}{21.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{199.179}{21.819}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{205.599}{21.819}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{211.671}{21.819}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{221.619}{21.819}{tr}%
+  \bookrun{cmr10}{9.9626}{246.639}{21.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{250.539}{21.819}{\char12{}}%
+  \bookrun{cmr10}{9.9626}{256.719}{21.819}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{107.199}{20.319}{k}%
+  \bookrun{cmsy7}{6.9739}{111.639}{20.319}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{117.879}{20.319}{F}%
+  \bookrun{cmmi7}{6.9739}{178.059}{20.319}{k}%
+  \bookrun{cmsy7}{6.9739}{182.499}{20.319}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{188.740}{20.319}{F}%
+  \bookrun{cmmi7}{6.9739}{229.419}{20.319}{k}%
+  \bookrun{cmsy7}{6.9739}{233.859}{20.319}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{240.099}{20.319}{F}%
+  \bookrun{cmsy10}{9.9626}{314.797}{11.439}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{for}%
+  \bookrun{cmmi10}{9.9626}{16.180}{2.979}{\char11{}\char59{}}%
+  \bookrun{cmmi10}{9.9626}{27.040}{2.979}{\char12{}}%
+  \bookrun{cmsy10}{9.9626}{36.460}{2.979}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{46.300}{2.979}{F}%
+  \bookrun{cmr10}{9.9626}{54.100}{2.979}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{62.139}{2.979}{Compute}%
+  \bookrun{cmr10}{9.9626}{105.663}{2.979}{the}%
+  \bookrun{cmr10}{9.9626}{123.077}{2.979}{trace}%
+  \bookrun{cmr10}{9.9626}{148.298}{2.979}{of}%
+  \bookrun{cmr10}{9.9626}{159.878}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{174.038}{2.979}{elemen}%
+  \bookrun{cmr10}{9.9626}{203.620}{2.979}{t}%
+  \bookrun{cmr10}{9.9626}{211.120}{2.979}{of}%
+  \bookrun{cmr10}{9.9626}{222.765}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{236.871}{2.979}{extension}%
+  \bookrun{msbm10}{9.9626}{281.201}{2.979}{Q}%
+  \bookrun{cmsy10}{9.9626}{292.181}{2.979}{\char18{}}%
+  \bookrun{msbm10}{9.9626}{303.161}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{310.900}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{323.079}{2.979}{d}%
+  \bookrun{cmr10}{9.9626}{328.299}{2.979}{\char41{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{338.608}{2.979}{for}%
+  \bookrun{cmmi10}{9.9626}{354.159}{2.979}{d}%
+  \bookpath{draw=none,fill=black!87.20}{(323.079,11.859) rectangle (328.299,11.439);}%
+}
+\]
+an integer that is not a square. $[1.14,\allowbreak 1.15,\allowbreak 4.19,\allowbreak $ VIII.1.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.14; book page(s) 398.
+\begin{exercise}[1.14]
+$\neg$ Let $k\subseteq k(\alpha )$ be a simple algebraic extension, and let $x^{d}+a_{d-1}x^{d-1}+\cdot \cdot \cdot +a_{0}$
+be the minimal polynomial of $\alpha$ over $k.$ Prove that
+\[
+\bookbox{227.420}{14.260}{4.109}{%
+  \bookrun{cmmi7}{6.9739}{209.620}{8.169}{d}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.089}{tr}%
+  \bookrun{cmr10}{9.9626}{35.440}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{39.340}{4.089}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{45.760}{4.089}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{52.360}{4.089}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{62.860}{4.089}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{70.600}{4.089}{a}%
+  \bookrun{cmr10}{9.9626}{100.660}{4.089}{and}%
+  \bookrun{cmmi10}{9.9626}{126.700}{4.089}{N}%
+  \bookrun{cmr10}{9.9626}{161.620}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{165.520}{4.089}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{171.940}{4.089}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{178.540}{4.089}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{189.101}{4.089}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{193.000}{4.089}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{200.740}{4.089}{\char49{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{214.180}{4.089}{a}%
+  \bookrun{cmmi10}{9.9626}{223.960}{4.089}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{75.880}{2.589}{d}%
+  \bookrun{cmsy7}{6.9739}{80.020}{2.589}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{86.261}{2.589}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{219.460}{2.589}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{8.500}{2.289}{k}%
+  \bookrun{cmsy7}{6.9739}{12.940}{2.289}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{19.180}{2.289}{k}%
+  \bookrun{cmr7}{6.9739}{23.621}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{26.741}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{31.902}{2.289}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{134.680}{2.289}{k}%
+  \bookrun{cmsy7}{6.9739}{139.120}{2.289}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{145.361}{2.289}{k}%
+  \bookrun{cmr7}{6.9739}{149.801}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{152.921}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{158.082}{2.289}{\char41{}}%
+}
+\]
+
+(Cf. Exercises $1.12$ and $1.13.)[4.19]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.15; book page(s) 398.
+\begin{exercise}[1.15]
+$\neg$ Let $k\subseteq F$ be a finite extension, and let $\alpha \in F.$ Assume $[F:k(\alpha )]=r.$
+Prove that
+\[
+\bookbox{254.119}{14.320}{4.089}{%
+  \bookrun{cmmi7}{6.9739}{246.340}{8.229}{r}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.090}{tr}%
+  \bookrun{cmr10}{9.9626}{25.720}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{29.620}{4.089}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{36.040}{4.089}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{42.700}{4.089}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{53.201}{4.089}{r}%
+  \bookrun{cmr10}{9.9626}{59.620}{4.089}{tr}%
+  \bookrun{cmr10}{9.9626}{94.360}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{98.260}{4.089}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{104.680}{4.089}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{118.480}{4.089}{and}%
+  \bookrun{cmmi10}{9.9626}{144.460}{4.089}{N}%
+  \bookrun{cmr10}{9.9626}{169.720}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{173.620}{4.089}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{180.040}{4.089}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{186.640}{4.089}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{197.140}{4.089}{N}%
+  \bookrun{cmr10}{9.9626}{232.120}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{236.020}{4.089}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{242.440}{4.089}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{250.660}{4.089}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{8.500}{2.589}{k}%
+  \bookrun{cmsy7}{6.9739}{12.940}{2.589}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{19.180}{2.589}{F}%
+  \bookrun{cmmi7}{6.9739}{152.440}{2.589}{k}%
+  \bookrun{cmsy7}{6.9739}{156.880}{2.589}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{163.120}{2.589}{F}%
+  \bookrun{cmmi7}{6.9739}{67.420}{2.289}{k}%
+  \bookrun{cmsy7}{6.9739}{71.860}{2.289}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{78.101}{2.289}{k}%
+  \bookrun{cmr7}{6.9739}{82.541}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{85.661}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{90.822}{2.289}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{205.120}{2.289}{k}%
+  \bookrun{cmsy7}{6.9739}{209.560}{2.289}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{215.801}{2.289}{k}%
+  \bookrun{cmr7}{6.9739}{220.241}{2.289}{\char40{}}%
+  \bookrun{cmmi7}{6.9739}{223.361}{2.289}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{228.522}{2.289}{\char41{}}%
+}
+\]
+
+(Cf. Exercises $1.12$ and $1.13.)$ (Hint: If $f_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak f_{r}$ is a basis of $F$ over $k(\alpha )$ and
+\[
+\bookbox{359.989}{20.380}{10.669}{%
+  \bookrun{cmmi7}{6.9739}{147.938}{14.289}{j}%
+  \bookrun{cmmi10}{9.9626}{0.700}{10.689}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{11.260}{10.689}{has}%
+  \bookrun{cmr10}{9.9626}{29.880}{10.689}{degree}%
+  \bookrun{cmmi10}{9.9626}{61.721}{10.689}{d}%
+  \bookrun{cmr10}{9.9626}{71.081}{10.689}{o}%
+  \bookrun{cmr10}{9.9626}{75.776}{10.689}{v}%
+  \bookrun{cmr10}{9.9626}{80.741}{10.689}{er}%
+  \bookrun{cmmi10}{9.9626}{93.281}{10.689}{k}%
+  \bookrun{cmr10}{9.9626}{98.742}{10.689}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{105.942}{10.689}{then}%
+  \bookrun{cmr10}{9.9626}{129.463}{10.689}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{133.362}{10.689}{f}%
+  \bookrun{cmmi10}{9.9626}{141.518}{10.689}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{152.138}{10.689}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{201.998}{10.689}{is}%
+  \bookrun{cmr10}{9.9626}{212.853}{10.689}{a}%
+  \bookrun{cmr10}{9.9626}{222.032}{10.689}{basis}%
+  \bookrun{cmr10}{9.9626}{247.367}{10.689}{of}%
+  \bookrun{cmmi10}{9.9626}{259.538}{10.689}{F}%
+  \bookrun{cmr10}{9.9626}{271.478}{10.689}{o}%
+  \bookrun{cmr10}{9.9626}{276.173}{10.689}{v}%
+  \bookrun{cmr10}{9.9626}{281.137}{10.689}{er}%
+  \bookrun{cmmi10}{9.9626}{293.677}{10.689}{k}%
+  \bookrun{cmr10}{9.9626}{299.138}{10.689}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{308.918}{10.689}{The}%
+  \bookrun{cmr10}{9.9626}{330.218}{10.689}{matrix}%
+  \bookrun{cmmi7}{6.9739}{156.038}{9.489}{i}%
+  \bookrun{cmr7}{6.9739}{158.858}{9.489}{\char61{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{168.939}{9.489}{\char59{}}%
+  \bookrun{cmsy7}{6.9739}{171.279}{9.489}{\char1{}\char1{}\char1{}}%
+  \bookrun{cmmi7}{6.9739}{179.740}{9.489}{\char59{}r}%
+  \bookrun{cmmi7}{6.9739}{138.218}{9.189}{i}%
+  \bookrun{cmmi7}{6.9739}{156.038}{2.289}{j}%
+  \bookrun{cmr7}{6.9739}{159.758}{2.289}{\char61{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{169.839}{2.289}{\char59{}}%
+  \bookrun{cmsy7}{6.9739}{172.179}{2.289}{\char1{}\char1{}\char1{}}%
+  \bookrun{cmmi7}{6.9739}{180.640}{2.289}{\char59{}d}%
+  \bookrun{cmsy7}{6.9739}{187.121}{2.289}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{193.362}{2.289}{\char49{}}%
+}
+\]
+corresponding to multiplication by $\alpha$ with respect to this basis consists of $r$ identical
+square blocks.) $[4.19,\allowbreak 4.21]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.16; book page(s) 398.
+\begin{exercise}[1.16]
+$\triangleright$ Let $k\subseteq L\subseteq F$ be fields, and let $\alpha \in F.$ If $k\subseteq k(\alpha )$ is a finite extension,
+then $L\subseteq L(\alpha )$ is finite and $[L(\alpha ):L]\leq [k(\alpha ):k].[\mathsection 1.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.17; book page(s) 398.
+\begin{exercise}[1.17]
+$\triangleright$ Let $k\subseteq F=k(\alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \alpha _{n})$ be a finitely generated extension. Prove that
+the evaluation map
+\[
+\bookbox{119.837}{12.459}{3.789}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.789}{k}%
+  \bookrun{cmr10}{9.9626}{6.160}{3.789}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{8.920}{3.789}{t}%
+  \bookrun{cmmi10}{9.9626}{17.020}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{21.460}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{25.901}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{30.341}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{34.781}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{39.222}{3.789}{t}%
+  \bookrun{cmr10}{9.9626}{48.220}{3.789}{\char93{}}%
+  \bookrun{cmsy10}{9.9626}{53.740}{3.789}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{66.461}{3.789}{F}%
+  \bookrun{cmmi10}{9.9626}{73.180}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{87.520}{3.789}{t}%
+  \bookrun{cmsy10}{9.9626}{97.240}{3.789}{\char55{}\char33{}}%
+  \bookrun{cmmi10}{9.9626}{109.960}{3.789}{\char11{}}%
+  \bookrun{cmr7}{6.9739}{12.520}{2.289}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{42.820}{2.289}{n}%
+  \bookrun{cmmi7}{6.9739}{91.120}{2.289}{i}%
+  \bookrun{cmmi7}{6.9739}{116.320}{2.289}{i}%
+}
+\]
+is an epimorphism of rings (although it need not be onto). $[\mathsection 1.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.18; book page(s) 398.
+\begin{exercise}[1.18]
+$\neg$ Let $R$ be a ring sandwiched between a field $k$ and an algebraic extension $F$
+of $k.$ Prove that $R$ is a field.
+Is it necessary to assume that the extension is algebraic? $[1.19]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.19; book page(s) 399.
+\begin{exercise}[1.19]
+Let $k\subseteq F$ be a field extension of degree $p,\allowbreak $ a prime integer. Prove that
+there are no subrings of $F$ properly containing $k$ and properly contained in $F.$ (Use
+Exercise $1.18.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.20; book page(s) 399.
+\begin{exercise}[1.20]
+\[
+\bookbox{331.418}{19.929}{2.999}{%
+  \bookrun{cmsy10}{9.9626}{167.622}{11.259}{\char112{}}%
+  \bookrun{cmmi5}{4.9813}{169.482}{7.599}{p}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{Let}%
+  \bookrun{cmmi10}{9.9626}{18.580}{2.979}{p}%
+  \bookrun{cmr10}{9.9626}{26.980}{2.979}{be}%
+  \bookrun{cmr10}{9.9626}{40.540}{2.979}{a}%
+  \bookrun{cmr10}{9.9626}{48.941}{2.979}{prime}%
+  \bookrun{cmr10}{9.9626}{77.227}{2.979}{in}%
+  \bookrun{cmr10}{9.9626}{85.211}{2.979}{teger\char44{}}%
+  \bookrun{cmr10}{9.9626}{112.999}{2.979}{and}%
+  \bookrun{cmr10}{9.9626}{132.398}{2.979}{let}%
+  \bookrun{cmmi10}{9.9626}{146.861}{2.979}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{156.102}{2.979}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{175.962}{2.979}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{183.762}{2.979}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{193.242}{2.979}{R}%
+  \bookrun{cmr10}{9.9626}{200.442}{2.979}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{207.762}{2.979}{Let}%
+  \bookrun{cmmi10}{9.9626}{225.702}{2.979}{g}%
+  \bookrun{cmr10}{9.9626}{230.802}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{234.703}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{240.402}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{247.062}{2.979}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{256.602}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{264.342}{2.979}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{267.102}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{272.802}{2.979}{\char93{}}%
+  \bookrun{cmr10}{9.9626}{278.922}{2.979}{be}%
+  \bookrun{cmr10}{9.9626}{292.542}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{302.742}{2.979}{y}%
+  \bookrun{cmr10}{9.9626}{311.382}{2.979}{non\char45{}}%
+  \bookpath{draw=none,fill=black!87.20}{(175.962,11.679) rectangle (181.002,11.259);}%
+}
+\]
+constant polynomial of degree $<p.$ Prove that $\alpha$ may be expressed as a polynomial
+\[
+\bookbox{239.480}{26.911}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{18.518}{in}%
+  \bookrun{cmmi10}{9.9626}{12.281}{18.518}{g}%
+  \bookrun{cmr10}{9.9626}{17.380}{18.518}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{21.281}{18.518}{\char11{}}%
+  \bookrun{cmr10}{9.9626}{27.701}{18.518}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{34.901}{18.518}{with}%
+  \bookrun{cmr10}{9.9626}{57.550}{18.518}{rational}%
+  \bookrun{cmr10}{9.9626}{94.620}{18.518}{coe\char14{}cien}%
+  \bookrun{cmr10}{9.9626}{133.915}{18.518}{ts\char46{}}%
+  \bookrun{cmsy10}{9.9626}{190.301}{11.199}{\char112{}}%
+  \bookrun{cmr5}{4.9813}{192.401}{7.599}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{18.581}{2.979}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.939}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{38.920}{2.979}{e}%
+  \bookrun{cmr10}{9.9626}{46.719}{2.979}{that}%
+  \bookrun{cmr10}{9.9626}{68.338}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{82.138}{2.979}{analogous}%
+  \bookrun{cmr10}{9.9626}{128.210}{2.979}{statemen}%
+  \bookrun{cmr10}{9.9626}{167.213}{2.979}{t}%
+  \bookrun{cmr10}{9.9626}{174.413}{2.979}{for}%
+  \bookrun{cmr10}{9.9626}{198.581}{2.979}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{206.879}{2.979}{is}%
+  \bookrun{cmr10}{9.9626}{216.880}{2.979}{false\char46{}}%
+  \bookpath{draw=none,fill=black!87.20}{(198.581,11.619) rectangle (203.621,11.199);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.21; book page(s) 399.
+\begin{exercise}[1.21]
+Let $k\subseteq F$ be a field extension, and let $E$ be the intermediate field consisting
+of the elements of $F$ which are algebraic over $k.$ For $\alpha \in F,\allowbreak $ prove that $\alpha$ is algebraic
+over $E$ if and only if $\alpha \in E.$ Deduce that $\mathbb{Q}$ is algebraically closed.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.22; book page(s) 399.
+\begin{exercise}[1.22]
+Let $k\subseteq F$ be a field extension, and let $\alpha \in F,\allowbreak \beta \in F$ be algebraic, of degree
+$d,\allowbreak e,\allowbreak $ resp. Assume $d,\allowbreak e$ are relatively prime, and let $p(x)$ be the minimal polynomial
+of $\beta$ over $k.$ Prove $p(x)$ is irreducible over $k(\alpha ).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.23; book page(s) 399.
+\begin{exercise}[1.23]
+\[
+\bookbox{330.919}{19.870}{2.959}{%
+  \bookrun{cmsy10}{9.9626}{38.800}{11.199}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{228.339}{11.200}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{255.099}{11.200}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{Express}%
+  \bookrun{cmr10}{9.9626}{47.080}{2.980}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{56.440}{2.980}{explicitly}%
+  \bookrun{cmr10}{9.9626}{100.559}{2.980}{as}%
+  \bookrun{cmr10}{9.9626}{113.824}{2.980}{a}%
+  \bookrun{cmr10}{9.9626}{123.124}{2.980}{polynomial}%
+  \bookrun{cmr10}{9.9626}{175.658}{2.980}{function}%
+  \bookrun{cmr10}{9.9626}{215.670}{2.980}{in}%
+  \bookrun{cmr10}{9.9626}{236.620}{2.980}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{244.480}{2.980}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{263.440}{2.980}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{272.740}{2.980}{with}%
+  \bookrun{cmr10}{9.9626}{296.419}{2.980}{rational}%
+  \bookpath{draw=none,fill=black!87.20}{(47.080,11.619) rectangle (52.120,11.199);}%
+  \bookpath{draw=none,fill=black!87.20}{(236.620,11.619) rectangle (241.660,11.199);}%
+  \bookpath{draw=none,fill=black!87.20}{(263.440,11.619) rectangle (268.480,11.199);}%
+}
+\]
+coefficients.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.24; book page(s) 399.
+\begin{exercise}[1.24]
+Generalize the situation examined in Example $1.19:$ let $k$ be a field of char-
+\[
+\bookbox{360.051}{39.608}{30.899}{%
+  \bookrun{cmr10}{9.9626}{0.700}{30.938}{acteristic}%
+  \bookrun{cmsy10}{9.9626}{43.961}{30.938}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{43.961}{30.938}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{55.480}{30.938}{\char50{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{67.301}{30.938}{and}%
+  \bookrun{cmr10}{9.9626}{87.291}{30.938}{let}%
+  \bookrun{cmmi10}{9.9626}{102.281}{30.938}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{112.001}{30.938}{b}%
+  \bookrun{cmsy10}{9.9626}{119.981}{30.938}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{130.361}{30.938}{k}%
+  \bookrun{cmr10}{9.9626}{139.781}{30.938}{be}%
+  \bookrun{cmr10}{9.9626}{153.941}{30.938}{elemen}%
+  \bookrun{cmr10}{9.9626}{183.525}{30.938}{ts}%
+  \bookrun{cmr10}{9.9626}{195.258}{30.938}{that}%
+  \bookrun{cmr10}{9.9626}{217.454}{30.938}{are}%
+  \bookrun{cmr10}{9.9626}{234.685}{30.938}{not}%
+  \bookrun{cmr10}{9.9626}{252.993}{30.938}{squares}%
+  \bookrun{cmr10}{9.9626}{288.900}{30.938}{in}%
+  \bookrun{cmmi10}{9.9626}{301.122}{30.938}{k}%
+  \bookrun{cmr10}{9.9626}{306.583}{30.938}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{313.602}{30.938}{pro}%
+  \bookrun{cmr10}{9.9626}{327.703}{30.938}{v}%
+  \bookrun{cmr10}{9.9626}{332.684}{30.938}{e}%
+  \bookrun{cmr10}{9.9626}{341.084}{30.938}{that}%
+  \bookrun{cmsy10}{9.9626}{28.058}{27.219}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{92.918}{27.219}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{10.062}{25.898}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{67.119}{25.899}{\char112{}}%
+  \bookrun{cmmi10}{9.9626}{0.701}{18.698}{k}%
+  \bookrun{cmr10}{9.9626}{6.162}{18.698}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{18.339}{18.699}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{36.339}{18.699}{b}%
+  \bookrun{cmr10}{9.9626}{40.599}{18.699}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{47.259}{18.699}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{57.759}{18.699}{k}%
+  \bookrun{cmr10}{9.9626}{63.220}{18.699}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{75.458}{18.699}{a}%
+  \bookrun{cmr10}{9.9626}{82.958}{18.699}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{101.199}{18.699}{b}%
+  \bookrun{cmr10}{9.9626}{105.459}{18.699}{\char41{}\char46{}}%
+  \bookrun{cmsy10}{9.9626}{95.498}{11.439}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{77.439}{10.119}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{18.579}{2.979}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.929}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{38.909}{2.979}{e}%
+  \bookrun{cmr10}{9.9626}{46.590}{2.979}{that}%
+  \bookrun{cmmi10}{9.9626}{68.079}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{73.539}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{85.778}{2.979}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{103.779}{2.979}{b}%
+  \bookrun{cmr10}{9.9626}{108.039}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{115.119}{2.979}{has}%
+  \bookrun{cmr10}{9.9626}{132.823}{2.979}{degree}%
+  \bookrun{cmr10}{9.9626}{163.712}{2.979}{\char50{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{174.696}{2.979}{resp\char46{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{201.245}{2.979}{\char52{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{212.229}{2.979}{o}%
+  \bookrun{cmr10}{9.9626}{216.910}{2.979}{v}%
+  \bookrun{cmr10}{9.9626}{221.890}{2.979}{er}%
+  \bookrun{cmmi10}{9.9626}{233.440}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{242.200}{2.979}{according}%
+  \bookrun{cmr10}{9.9626}{286.931}{2.979}{to}%
+  \bookrun{cmr10}{9.9626}{299.051}{2.979}{whether}%
+  \bookrun{cmmi10}{9.9626}{337.121}{2.979}{ab}%
+  \bookrun{cmr10}{9.9626}{349.841}{2.979}{is\char44{}}%
+  \bookpath{draw=none,fill=black!87.20}{(36.338,27.639) rectangle (40.658,27.219);}%
+  \bookpath{draw=none,fill=black!87.20}{(101.198,27.639) rectangle (105.518,27.219);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.338,26.319) rectangle (23.618,25.899);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.458,26.319) rectangle (80.738,25.899);}%
+  \bookpath{draw=none,fill=black!87.20}{(103.778,11.859) rectangle (108.098,11.439);}%
+  \bookpath{draw=none,fill=black!87.20}{(85.778,10.539) rectangle (91.058,10.119);}%
+}
+\]
+resp., is not, a square in $k.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.25; book page(s) 399.
+\begin{exercise}[1.25]
+\[
+\bookbox{93.258}{21.549}{2.979}{%
+  \bookrun{cmex10}{9.9626}{49.358}{12.879}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{76.478}{11.199}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.979}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{2.979}{Let}%
+  \bookrun{cmmi10}{9.9626}{28.539}{2.979}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{36.099}{2.979}{\char58{}\char61{}}%
+  \bookrun{cmr10}{9.9626}{59.318}{2.979}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{66.518}{2.979}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{84.818}{2.979}{\char50{}\char46{}}%
+  \bookpath{draw=none,fill=black!87.20}{(59.318,13.299) rectangle (89.798,12.879);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.818,11.619) rectangle (89.858,11.199);}%
+}
+\]
+
+$\bullet$ Find the minimal polynomial of $\xi$ over $\mathbb{Q},\allowbreak $ and show that $\mathbb{Q}(\xi )$ has degree $4$
+\[
+\bookbox{352.367}{61.689}{2.939}{%
+  \bookrun{cmr10}{9.9626}{10.661}{53.019}{o}%
+  \bookrun{cmr10}{9.9626}{15.356}{53.019}{v}%
+  \bookrun{cmr10}{9.9626}{20.320}{53.019}{er}%
+  \bookrun{msbm10}{9.9626}{31.961}{53.019}{Q}%
+  \bookrun{cmr10}{9.9626}{39.701}{53.019}{\char46{}}%
+  \bookrun{cmex10}{9.9626}{60.339}{46.599}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{87.460}{44.979}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{36.699}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{36.699}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.010}{36.699}{v}%
+  \bookrun{cmr10}{9.9626}{30.990}{36.699}{e}%
+  \bookrun{cmr10}{9.9626}{38.730}{36.699}{that}%
+  \bookrun{cmr10}{9.9626}{70.300}{36.699}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{77.500}{36.699}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{95.800}{36.699}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{104.080}{36.699}{is}%
+  \bookrun{cmr10}{9.9626}{114.100}{36.699}{another}%
+  \bookrun{cmr10}{9.9626}{150.618}{36.699}{root}%
+  \bookrun{cmr10}{9.9626}{171.979}{36.699}{of}%
+  \bookrun{cmr10}{9.9626}{183.323}{36.699}{the}%
+  \bookrun{cmr10}{9.9626}{200.461}{36.699}{minimal}%
+  \bookrun{cmr10}{9.9626}{239.260}{36.699}{polynomial}%
+  \bookrun{cmr10}{9.9626}{290.695}{36.699}{of}%
+  \bookrun{cmmi10}{9.9626}{302.082}{36.699}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{306.942}{36.699}{\char46{}}%
+  \bookrun{cmex10}{9.9626}{60.339}{29.979}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{87.460}{28.359}{\char112{}}%
+  \bookrun{cmr7}{6.9739}{248.380}{23.739}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{269.260}{23.739}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{20.139}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{20.139}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.010}{20.139}{v}%
+  \bookrun{cmr10}{9.9626}{30.991}{20.139}{e}%
+  \bookrun{cmr10}{9.9626}{38.731}{20.139}{that}%
+  \bookrun{cmr10}{9.9626}{70.300}{20.139}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{77.500}{20.139}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{95.800}{20.139}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{103.540}{20.139}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{112.900}{20.139}{Q}%
+  \bookrun{cmr10}{9.9626}{120.640}{20.139}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{124.540}{20.139}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{129.400}{20.139}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{140.431}{20.139}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{159.823}{20.139}{t\char58{}}%
+  \bookrun{cmr10}{9.9626}{170.854}{20.139}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{174.761}{20.139}{a}%
+  \bookrun{cmr10}{9.9626}{182.261}{20.139}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{192.220}{20.139}{b}%
+  \bookrun{cmr10}{9.9626}{196.480}{20.139}{\char41{}\char40{}}%
+  \bookrun{cmmi10}{9.9626}{204.280}{20.139}{a}%
+  \bookrun{cmsy10}{9.9626}{211.720}{20.139}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{221.680}{20.139}{b}%
+  \bookrun{cmr10}{9.9626}{225.940}{20.139}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{232.600}{20.139}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{243.100}{20.139}{a}%
+  \bookrun{cmsy10}{9.9626}{255.040}{20.139}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{265.000}{20.139}{b}%
+  \bookrun{cmr10}{9.9626}{273.760}{20.139}{\char46{}\char41{}}%
+  \bookrun{cmex10}{9.9626}{159.880}{12.819}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{187.000}{11.199}{\char112{}}%
+  \bookrun{cmsy10}{9.9626}{0.701}{2.979}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.661}{2.979}{By}%
+  \bookrun{cmr10}{9.9626}{27.018}{2.979}{Proposition}%
+  \bookrun{cmr10}{9.9626}{81.447}{2.979}{\char49{}\char46{}\char53{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{101.194}{2.979}{sending}%
+  \bookrun{cmmi10}{9.9626}{138.041}{2.979}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{146.920}{2.979}{to}%
+  \bookrun{cmr10}{9.9626}{169.840}{2.979}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{177.040}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{195.280}{2.979}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{204.340}{2.979}{de\char12{}nes}%
+  \bookrun{cmr10}{9.9626}{237.794}{2.979}{an}%
+  \bookrun{cmr10}{9.9626}{252.434}{2.979}{automorphism}%
+  \bookrun{cmr10}{9.9626}{319.159}{2.979}{of}%
+  \bookrun{msbm10}{9.9626}{331.302}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{339.042}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{342.942}{2.979}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{347.802}{2.979}{\char41{}}%
+  \bookpath{draw=none,fill=black!87.20}{(70.300,47.019) rectangle (100.780,46.599);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.800,45.399) rectangle (100.840,44.979);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.300,30.399) rectangle (100.780,29.979);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.800,28.779) rectangle (100.840,28.359);}%
+  \bookpath{draw=none,fill=black!87.20}{(169.840,13.239) rectangle (200.320,12.819);}%
+  \bookpath{draw=none,fill=black!87.20}{(195.280,11.619) rectangle (200.320,11.199);}%
+}
+\]
+over $\mathbb{Q}.$ Find the matrix of this automorphism w.r.t. the basis $1,\allowbreak \xi ,\allowbreak \xi ^{2},\allowbreak \xi ^{3}.$
+$\bullet$ Prove that $\mathrm{Au}\mathrm{t}_{\mathbb{Q}}(\mathbb{Q}(\xi ))$ is cyclic of order $4.$
+\[
+\bookbox{19.638}{11.363}{2.939}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char54{}\char46{}\char54{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.26; book page(s) 399.
+\begin{exercise}[1.26]
+$\neg$ Let $k\subseteq F$ be a field extension, let $I$ be an indexing set, and let $\{\alpha _{i}\}_{i\in I}$
+be a choice of elements of $F.$ This choice determines a homomorphism $\varphi$ of $k-$
+algebras from the polynomial ring $k[I]$ on the set $I$ to $F$ (the polynomial ring
+is a free commutative $k$-algebra; cf. Proposition III.6.4). We say that $\{\alpha _{i}\}_{i\in I}$ is
+\textit{algebraically} \textit{independent} over $k$ if $\varphi$ is injective. For example, distinct elements
+$\alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \alpha _{n}$ of $F$ are algebraically independent over $k$ if there is no nonzero polynomial $f(x_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak x_{n})\in k[x_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak x_{n}]$ such that $f(\alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \alpha _{n})=0.$
+Prove that $\alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \alpha _{n}$ are algebraically independent if and only if the assignment $t_{1}\mapstochar \rightarrow \alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak t_{n}\mapstochar \rightarrow \alpha _{n}$ defines a homomorphism of $k$-algebras (and hence
+an isomorphism) from the field of rational functions $k(t_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak t_{n})$ to $k(\alpha _{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak \alpha _{n}).$
+\[
+\bookbox{24.618}{11.363}{2.939}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char49{}\char46{}\char50{}\char55{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.27; book page(s) 400.
+\begin{exercise}[1.27]
+$\neg$ With notation and terminology as in Exercise $1.26,\allowbreak $ the indexed set $\{\alpha _{i}\}_{i\in I}$
+is a \textit{transcendence} \textit{basis} for $F$ over $k$ if it is a maximal algebraically independent
+set in $F.$
+
+$\bullet$ Prove that $\{\alpha _{i}\}_{i\in I}$ is a transcendence basis for $F$ over $k$ if and only if it is
+algebraically independent and $F$ is algebraic over $k(\{\alpha _{i}\}_{i\in I}).$
+$\bullet$ Prove that transcendence bases exist. (Zorn)
+$\bullet$ Prove that any two transcendence bases for $F$ over $k$ have the same cardinality.
+(Mimic the proof of Proposition VI.1.9. Don't feel too bad if you prefer to deal
+only with the case of finite transcendence bases.)
+
+The cardinality of a transcendence basis is called the \textit{transcendence} \textit{degree} of $F$
+over $k,\allowbreak $ denoted tr.deg\bookbox{96.678}{13.127}{4.783}{%
+  \bookrun{cmr10}{9.9626}{17.920}{4.743}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{25.120}{4.743}{\char91{}\char49{}\char46{}\char50{}\char56{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{51.699}{4.743}{\char49{}\char46{}\char50{}\char57{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{75.519}{4.743}{\char50{}\char46{}\char49{}\char57{}\char93{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{F}%
+}
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.28; book page(s) 400.
+\begin{exercise}[1.28]
+$\neg$ Let $k\subseteq E\subseteq F$ be field extensions. Prove that tr.deg\bookbox{17.130}{8.562}{0.000}{%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{F}%
+} is finite if and
+only if both tr.deg\bookbox{17.925}{8.562}{0.000}{%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{E}%
+} and tr.deg\bookbox{18.870}{8.562}{0.000}{%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{E}%
+  \bookrun{cmsy7}{6.9739}{6.880}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{13.121}{2.283}{F}%
+} (see Exercise $1.27)$ are finite and in this case
+tr.deg\bookbox{29.121}{13.127}{4.703}{%
+  \bookrun{cmr10}{9.9626}{20.680}{4.743}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{F}%
+} tr.deg\bookbox{28.161}{13.127}{4.703}{%
+  \bookrun{cmr10}{9.9626}{19.720}{4.743}{\char43{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{E}%
+} tr.deg\bookbox{24.920}{13.136}{4.703}{%
+  \bookrun{cmmi10}{9.9626}{21.460}{4.743}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{E}%
+  \bookrun{cmsy7}{6.9739}{6.880}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{13.121}{2.283}{F}%
+}
+\[
+\bookbox{19.638}{11.363}{2.959}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char55{}\char46{}\char51{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.29; book page(s) 400.
+\begin{exercise}[1.29]
+$\neg$ An extension $k\subseteq F$ is \textit{purely} \textit{transcendental} if it admits a transcendence
+basis $\{\alpha _{i}\}_{i\in I}$ (see Exercise $1.27)$ such that $F=k(\{\alpha _{i}\}_{i\in I}).$
+Prove that any field extension $k\subseteq F$ may be decomposed as a purely transcendental extension followed by an algebraic extension. (Not all field extensions
+may be decomposed as an algebraic extension followed by a purely transcendental
+extension.) $[1.30]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VII, Exercise 1.30; book page(s) 400.
+\begin{exercise}[1.30]
+Let $k\subseteq k(\alpha )$ be a simple extension, with $\alpha$ transcendental over $k.$ Let $E$ be
+a subfield of $k(\alpha )$ properly containing $k.$ Prove that tr.deg\bookbox{39.800}{13.067}{4.703}{%
+  \bookrun{cmr10}{9.9626}{20.860}{4.683}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{31.360}{4.683}{\char49{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+  \bookrun{cmsy7}{6.9739}{5.140}{2.283}{\char18{}}%
+  \bookrun{cmmi7}{6.9739}{11.381}{2.283}{E}%
+}
+\textit{Lu¨roth's} \textit{theorem} asserts that in this situation $k\subseteq E$ is itself a simple transcendental extension of $k;$ that is, it is purely transcendental (Exercise $1.29).$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

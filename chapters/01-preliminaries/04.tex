@@ -1,0 +1,74 @@
+% !TeX root = ../../main.tex
+
+\subsection{Morphisms}
+
+% Source: Aluffi, Chapter I, Exercise 4.1; book page(s) 30.
+\begin{exercise}[4.1]
+$\triangleright$ Composition is defined for two morphisms. If more than two morphisms are
+given, e.g.,
+\[
+    \begin{tikzcd}
+        A \arrow[r,"f"] & B \arrow[r,"g"] & C \arrow[r,"h"] & D \arrow[r,"i"] & E,
+    \end{tikzcd}
+\]
+then one may compose them in several ways, for example:
+\[
+    (ih)(gf),\qquad (i(hg))f,\qquad i((hg)f),\qquad\text{etc.}
+\]
+so that at every step one is only composing two morphisms. Prove that the result
+of any such nested composition is independent of the placement of the parentheses.
+(Hint: Use induction on $n$ to show that any such choice for $f_n f_{n-1}\cdots f_1$ equals
+\[
+    ((\cdots((f_n f_{n-1})f_{n-2})\cdots)f_1).
+\]
+Carefully working out the case $n=5$ is helpful.) [\S4.1, \S II.1.3]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 4.2; book page(s) 30.
+\begin{exercise}[4.2]
+$\triangleright$ In Example 3.3 we have seen how to construct a category from a set endowed
+with a relation, provided this latter is reflexive and transitive. For what types of
+relations is the corresponding category a groupoid (cf. Example 4.6)? [\S4.1]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 4.3; book page(s) 30.
+\begin{exercise}[4.3]
+Let $A,B$ be objects of a category $\mathsf{C}$, and let $f\in\Hom_{\mathsf{C}}(A,B)$ be a morphism.
+\begin{itemize}
+    \item Prove that if $f$ has a right-inverse, then $f$ is an epimorphism.
+    \item Show that the converse does not hold, by giving an explicit example of a category
+    and an epimorphism without a right-inverse.
+\end{itemize}
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 4.4; book page(s) 30, 31.
+\begin{exercise}[4.4]
+Prove that the composition of two monomorphisms is a monomorphism. Deduce
+that one can define a subcategory $\mathsf{C}_{\mathrm{mono}}$ of a category $\mathsf{C}$ by taking the same
+objects as in $\mathsf{C}$ and defining $\Hom_{\mathsf{C}_{\mathrm{mono}}}(A,B)$ to be the subset of $\Hom_{\mathsf{C}}(A,B)$ consisting
+of monomorphisms, for all objects $A,B$. (Cf. Exercise 3.8; of course, in
+general $\mathsf{C}_{\mathrm{mono}}$ is not full in $\mathsf{C}$.) Do the same for epimorphisms. Can you define
+a subcategory $\mathsf{C}_{\mathrm{nonmono}}$ of $\mathsf{C}$ by restricting to morphisms that are not monomorphisms?
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter I, Exercise 4.5; book page(s) 31.
+\begin{exercise}[4.5]
+Give a concrete description of monomorphisms and epimorphisms in the category
+$\mathsf{MSet}$ you constructed in Exercise 3.9. (Your answer will depend on the notion
+of morphism you defined in that exercise!)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

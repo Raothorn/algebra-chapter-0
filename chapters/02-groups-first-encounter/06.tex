@@ -1,0 +1,685 @@
+% !TeX root = ../../main.tex
+
+\subsection{Subgroups}
+
+% Source: Aluffi, Chapter II, Exercise 6.1; book page(s) 85.
+\begin{exercise}[6.1]
+$\neg$ (If you know about matrices.) The group of invertible $n\times n$ matrices with
+entries in $\mathbb{R}$ is denoted $\mathrm{GL}_{n}(\mathbb{R})$ (Example $1.5).$ Similarly, $\mathrm{GL}_{n}(\mathbb{C})$ denotes the group
+of $n\times n$ invertible matrices with \textit{complex} entries. Consider the following sets of
+matrices:
+
+$\bullet \mathrm{SL}_{n}(\mathbb{R})=\{M\in \mathrm{GL}_{n}(\mathbb{R})\mid$ det($M)=1\};$
+$\bullet \mathrm{SL}_{n}(\mathbb{C})=\{M\in \mathrm{GL}_{n}(\mathbb{C})\mid$ det($M)=1\};$
+$\bullet$ O\bookbox{197.600}{13.474}{3.783}{%
+  \bookrun{cmmi7}{6.9739}{124.300}{7.383}{t}%
+  \bookrun{cmmi7}{6.9739}{151.780}{7.383}{t}%
+  \bookrun{cmr10}{9.9626}{6.100}{3.783}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{10.000}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{17.200}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{23.801}{3.783}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{34.360}{3.783}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{39.340}{3.783}{M}%
+  \bookrun{cmsy10}{9.9626}{52.841}{3.783}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{62.260}{3.783}{GL}%
+  \bookrun{cmr10}{9.9626}{81.700}{3.783}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{85.600}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{92.800}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{98.380}{3.783}{\char106{}}%
+  \bookrun{cmmi10}{9.9626}{102.821}{3.783}{M}%
+  \bookrun{cmmi10}{9.9626}{113.560}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{130.540}{3.783}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{141.040}{3.783}{M}%
+  \bookrun{cmmi10}{9.9626}{155.320}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{168.820}{3.783}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{179.320}{3.783}{I}%
+  \bookrun{cmsy10}{9.9626}{189.160}{3.783}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{194.140}{3.783}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{n}%
+  \bookrun{cmmi7}{6.9739}{76.300}{2.283}{n}%
+  \bookrun{cmmi7}{6.9739}{183.700}{2.283}{n}%
+}
+$\bullet \mathrm{SO}_{n}(\mathbb{R})=\{M\in$ O\bookbox{26.300}{12.453}{3.823}{%
+  \bookrun{cmr10}{9.9626}{6.160}{3.783}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{10.060}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{17.260}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{22.840}{3.783}{\char106{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{n}%
+} det($M)=1\};$
+$\bullet$ U($n)=\{M\in \mathrm{GL}_{n}(\mathbb{C})\mid MM^{\dagger }=M^{\dagger }M=I_{n}\};$
+$\bullet$ SU($n)=\{M\in$ U($n)\mid$ det($M)=1\}.$
+Here $I_{n}$ stands for the $n\times n$ \textit{identity} \textit{matrix,} $M^{t}$ is the \textit{transpose} of $M,\allowbreak M^{\dagger }$ is the
+\textit{conjugate} \textit{transpose} of $M,\allowbreak $ and det($M)$ denotes the \textit{determinant}\textsuperscript{30} of $M.$ Find all
+possible inclusions among these sets, and prove that in every case the smaller set
+is a subgroup of the larger one.
+These sets of matrices have compelling geometric interpretations: for example,
+$\mathrm{SO}_{3}(\mathbb{R})$ is the group of `rotations' in $\mathbb{R}^{3}.[8.8,\allowbreak 9.1,\allowbreak $ III.1.4, VI.6.16]
+
+% Source footnote 30.
+\[
+\bookbox{360.120}{30.512}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.580}{25.197}{\char51{}\char48{}}%
+  \bookrun{cmr8}{7.9701}{26.440}{22.437}{If}%
+  \bookrun{cmr8}{7.9701}{34.534}{22.437}{y}%
+  \bookrun{cmr8}{7.9701}{38.734}{22.437}{ou}%
+  \bookrun{cmr8}{7.9701}{50.194}{22.437}{are}%
+  \bookrun{cmr8}{7.9701}{64.003}{22.437}{not}%
+  \bookrun{cmr8}{7.9701}{78.776}{22.437}{familiar}%
+  \bookrun{cmr8}{7.9701}{109.740}{22.437}{with}%
+  \bookrun{cmr8}{7.9701}{128.720}{22.437}{some}%
+  \bookrun{cmr8}{7.9701}{149.564}{22.437}{of}%
+  \bookrun{cmr8}{7.9701}{158.864}{22.437}{these}%
+  \bookrun{cmr8}{7.9701}{180.235}{22.437}{notions\char44{}}%
+  \bookrun{cmr8}{7.9701}{212.014}{22.437}{that\char39{}s}%
+  \bookrun{cmr8}{7.9701}{235.727}{22.437}{ok\char58{}}%
+  \bookrun{cmr8}{7.9701}{250.372}{22.437}{lea}%
+  \bookrun{cmr8}{7.9701}{260.499}{22.437}{v}%
+  \bookrun{cmr8}{7.9701}{264.699}{22.437}{e}%
+  \bookrun{cmr8}{7.9701}{271.000}{22.437}{this}%
+  \bookrun{cmr8}{7.9701}{287.240}{22.437}{exercise}%
+  \bookrun{cmr8}{7.9701}{318.253}{22.437}{and}%
+  \bookrun{cmr8}{7.9701}{334.397}{22.437}{similar}%
+  \bookrun{cmr8}{7.9701}{0.700}{12.476}{ones}%
+  \bookrun{cmr8}{7.9701}{20.000}{12.476}{alone}%
+  \bookrun{cmr8}{7.9701}{42.553}{12.476}{if}%
+  \bookrun{cmr8}{7.9701}{50.774}{12.476}{that}%
+  \bookrun{cmr8}{7.9701}{69.554}{12.476}{is}%
+  \bookrun{cmr8}{7.9701}{78.554}{12.476}{the}%
+  \bookrun{cmr8}{7.9701}{93.555}{12.476}{case\char46{}}%
+  \bookrun{cmr8}{7.9701}{116.141}{12.476}{W}%
+  \bookrun{cmr8}{7.9701}{124.122}{12.476}{e}%
+  \bookrun{cmr8}{7.9701}{131.142}{12.476}{will}%
+  \bookrun{cmr8}{7.9701}{147.690}{12.476}{come}%
+  \bookrun{cmr8}{7.9701}{169.736}{12.476}{bac}%
+  \bookrun{cmr8}{7.9701}{182.217}{12.476}{k}%
+  \bookrun{cmr8}{7.9701}{189.957}{12.476}{to}%
+  \bookrun{cmr8}{7.9701}{200.762}{12.476}{linear}%
+  \bookrun{cmr8}{7.9701}{224.789}{12.476}{algebra}%
+  \bookrun{cmr8}{7.9701}{254.925}{12.476}{and}%
+  \bookrun{cmr8}{7.9701}{271.830}{12.476}{matrices}%
+  \bookrun{cmr8}{7.9701}{306.226}{12.476}{in}%
+  \bookrun{cmr8}{7.9701}{316.570}{12.476}{Chapter}%
+  \bookrun{cmr8}{7.9701}{349.963}{12.476}{VI}%
+  \bookrun{cmr8}{7.9701}{0.700}{2.516}{and}%
+  \bookrun{cmr8}{7.9701}{17.118}{2.516}{follo}%
+  \bookrun{cmr8}{7.9701}{32.670}{2.516}{wing\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.2; book page(s) 86.
+\begin{exercise}[6.2]
+$\neg$ Prove that the set of $2\times 2$ matrices
+\[
+\bookbox{36.452}{31.749}{23.059}{%
+  \bookrun{cmex10}{9.9626}{0.700}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{28.420}{23.078}{\char19{}}%
+  \bookrun{cmmi10}{9.9626}{8.020}{15.159}{a}%
+  \bookrun{cmmi10}{9.9626}{23.740}{15.159}{b}%
+  \bookrun{cmr10}{9.9626}{8.200}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{23.260}{2.979}{d}%
+}
+\]
+
+with $a,\allowbreak b,\allowbreak d$ in $\mathbb{C}$ and $ad\not =0$ is a subgroup of $\mathrm{GL}_{2}(\mathbb{C}).$ More generally, prove that the
+set of $n\times n$ complex matrices \bookbox{51.679}{12.181}{3.749}{%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.593}{3.789}{a}%
+  \bookrun{cmr10}{9.9626}{16.832}{3.789}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{9.872}{2.289}{ij}%
+  \bookrun{cmr7}{6.9739}{20.732}{2.289}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{24.693}{2.289}{\char20{}}%
+  \bookrun{cmmi7}{6.9739}{30.934}{2.289}{i\char59{}j}%
+  \bookrun{cmsy7}{6.9739}{39.814}{2.289}{\char20{}}%
+  \bookrun{cmmi7}{6.9739}{46.055}{2.289}{n}%
+} with $a_{ij}=0$ for $i>j$ and $a_{11}\cdot \cdot \cdot a_{nn}\not =0$
+is a subgroup of $\mathrm{GL}_{n}(\mathbb{C}).$ (These matrices are called `upper triangular', for evident
+reasons.) [IV.1.20]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.3; book page(s) 86.
+\begin{exercise}[6.3]
+$\neg$ Prove that every matrix in SU(2) may be written in the form
+\[
+\bookbox{84.091}{31.749}{2.959}{%
+  \bookrun{cmex10}{9.9626}{0.700}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{76.058}{23.078}{\char19{}}%
+  \bookrun{cmmi10}{9.9626}{15.820}{15.219}{a}%
+  \bookrun{cmr10}{9.9626}{23.260}{15.219}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{33.220}{15.219}{bi}%
+  \bookrun{cmmi10}{9.9626}{50.919}{15.219}{c}%
+  \bookrun{cmr10}{9.9626}{57.460}{15.219}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{67.420}{15.219}{di}%
+  \bookrun{cmsy10}{9.9626}{8.079}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{15.819}{2.979}{c}%
+  \bookrun{cmr10}{9.9626}{22.360}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{32.319}{2.979}{di}%
+  \bookrun{cmmi10}{9.9626}{50.918}{2.979}{a}%
+  \bookrun{cmsy10}{9.9626}{58.419}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{68.379}{2.979}{bi}%
+}
+\]
+
+where $a,\allowbreak b,\allowbreak c,\allowbreak d\in \mathbb{R}$ and $a^{2}+b^{2}+c^{2}+d^{2}=1.$ (Thus, SU(2) may be realized as
+a three-dimensional sphere embedded in $\mathbb{R}^{4};$ in particular, it is \textit{simply} \textit{connected.}$)$
+$[8.9,\allowbreak $ III.2.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.4; book page(s) 86.
+\begin{exercise}[6.4]
+$\triangleright$ Let $G$ be a group, and let $g\in G.$ Verify that the image of the exponential
+map $\epsilon _{g}:\mathbb{Z}\rightarrow G$ is a cyclic group (in the sense of Definition $4.7).[\mathsection 6.3,\allowbreak \mathsection 7.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.5; book page(s) 86.
+\begin{exercise}[6.5]
+Let $G$ be a \textit{commutative} group, and let $n>0$ be an integer. Prove that
+$\{g^{n}\mid g\in G\}$ is a subgroup of $G.$ Prove that this is not necessarily the case if $G$ is
+not commutative.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.6; book page(s) 86.
+\begin{exercise}[6.6]
+Prove that the union of a family of subgroups of a group $G$ is not necessarily
+a subgroup of $G.$ In fact:
+
+$\bullet$ Let $H,\allowbreak H^{\prime }$ be subgroups of a group $G.$ Prove that $H\cup H^{\prime }$ is a subgroup of $G$
+only if $H\subseteq H^{\prime }$ or $H^{\prime }\subseteq H.$
+\[
+\bookbox{352.266}{26.139}{17.489}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{17.469}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{17.469}{On}%
+  \bookrun{cmr10}{9.9626}{26.865}{17.469}{the}%
+  \bookrun{cmr10}{9.9626}{43.648}{17.469}{other}%
+  \bookrun{cmr10}{9.9626}{69.299}{17.469}{hand\char44{}}%
+  \bookrun{cmr10}{9.9626}{96.704}{17.469}{let}%
+  \bookrun{cmmi10}{9.9626}{110.740}{17.469}{H}%
+  \bookrun{cmsy10}{9.9626}{126.279}{17.469}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{136.779}{17.469}{H}%
+  \bookrun{cmsy10}{9.9626}{152.319}{17.469}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{162.819}{17.469}{H}%
+  \bookrun{cmsy10}{9.9626}{178.359}{17.469}{\char18{}}%
+  \bookrun{cmsy10}{9.9626}{188.859}{17.469}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{193.299}{17.469}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{197.740}{17.469}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{205.059}{17.469}{be}%
+  \bookrun{cmr10}{9.9626}{218.260}{17.469}{subgroups}%
+  \bookrun{cmr10}{9.9626}{265.072}{17.469}{of}%
+  \bookrun{cmr10}{9.9626}{276.048}{17.469}{a}%
+  \bookrun{cmr10}{9.9626}{284.028}{17.469}{group}%
+  \bookrun{cmmi10}{9.9626}{311.860}{17.469}{G}%
+  \bookrun{cmr10}{9.9626}{319.721}{17.469}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{326.801}{17.469}{Pro}%
+  \bookrun{cmr10}{9.9626}{342.163}{17.469}{v}%
+  \bookrun{cmr10}{9.9626}{347.143}{17.469}{e}%
+  \bookrun{cmr7}{6.9739}{119.019}{15.969}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{145.059}{15.969}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{171.099}{15.969}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{32.260}{12.729}{\char83{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{5.229}{that}%
+  \bookrun{cmmi10}{9.9626}{55.719}{5.229}{H}%
+  \bookrun{cmti10}{9.9626}{70.599}{5.229}{is}%
+  \bookrun{cmr10}{9.9626}{81.879}{5.229}{a}%
+  \bookrun{cmr10}{9.9626}{90.219}{5.229}{subgroup}%
+  \bookrun{cmr10}{9.9626}{133.481}{5.229}{of}%
+  \bookrun{cmmi10}{9.9626}{144.820}{5.229}{G}%
+  \bookrun{cmr10}{9.9626}{152.680}{5.229}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{63.999}{3.729}{i}%
+  \bookrun{cmmi7}{6.9739}{40.539}{2.289}{i}%
+  \bookrun{cmsy7}{6.9739}{43.360}{2.289}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{49.600}{2.289}{\char48{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.7; book page(s) 86.
+\begin{exercise}[6.7]
+$\neg$ Show that \textit{inner} automorphisms (cf. Exercise $4.8)$ form a subgroup of
+Aut($G);$ this subgroup is denoted Inn($G).$ Prove that Inn($G)$ is cyclic if and only
+if Inn($G)$ is trivial if and only if $G$ is abelian. (Hint: Assume that Inn($G)$ is cyclic;
+with notation as in Exercise $4.8,\allowbreak $ this means that there exists an element $a\in G$
+such that $\forall g\in G\exists n\in \mathbb{Z}\gamma _{g}=\gamma ^{n}_{a}.$ In particular, $gag^{-1}=a^{n}aa^{-n}=a.$ Thus $a$
+commutes with every $g$ in $G.$ Therefore... $.)$ Deduce that if Aut($G)$ is cyclic, then
+$G$ is abelian. $[7.10,\allowbreak $ IV.1.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.8; book page(s) 86.
+\begin{exercise}[6.8]
+Prove that an \textit{abelian} group $G$ is finitely generated if and only if there is a
+surjective homomorphism
+\[
+\bookbox{74.029}{25.299}{16.669}{%
+  \bookrun{msbm10}{9.9626}{0.700}{16.628}{Z}%
+  \bookrun{cmsy10}{9.9626}{9.580}{16.628}{\char8{}}%
+  \bookrun{cmsy10}{9.9626}{19.539}{16.628}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{23.980}{16.628}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{28.420}{16.628}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{33.400}{16.628}{\char8{}}%
+  \bookrun{msbm10}{9.9626}{43.360}{16.628}{Z}%
+  \bookrun{msam10}{9.9626}{52.778}{16.629}{\char16{}}%
+  \bookrun{cmmi10}{9.9626}{65.499}{16.629}{G}%
+  \bookrun{cmex10}{9.9626}{0.700}{11.648}{\char124{}}%
+  \bookrun{cmex10}{9.9626}{20.919}{11.649}{\char123{}\char122{}}%
+  \bookrun{cmex10}{9.9626}{45.639}{11.649}{\char125{}}%
+  \bookrun{cmmi7}{6.9739}{12.218}{2.289}{n}%
+  \bookrun{cmr7}{6.9739}{19.839}{2.289}{times}%
+  \bookpath{draw=none,fill=black!87.20}{(5.198,12.849) rectangle (20.918,11.649);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.918,12.849) rectangle (45.638,11.649);}%
+}
+\]
+for some $n.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.9; book page(s) 86.
+\begin{exercise}[6.9]
+Prove that every finitely generated subgroup of $\mathbb{Q}$ is cyclic. Prove that $\mathbb{Q}$ is
+not finitely generated.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.10; book page(s) 87.
+\begin{exercise}[6.10]
+$\neg$ The set of $2\times 2$ matrices with integer entries and determinant $1$ is denoted
+\[
+\bookbox{360.030}{211.101}{106.351}{%
+  \bookrun{cmr10}{9.9626}{0.701}{202.431}{SL}%
+  \bookrun{cmr10}{9.9626}{16.900}{202.431}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{20.800}{202.431}{Z}%
+  \bookrun{cmr10}{9.9626}{27.460}{202.431}{\char41{}\char58{}}%
+  \bookrun{cmr7}{6.9739}{12.460}{200.931}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{95.200}{192.411}{\char26{}\char18{}}%
+  \bookrun{cmex10}{9.9626}{130.421}{192.410}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{296.799}{192.410}{\char27{}}%
+  \bookrun{cmmi10}{9.9626}{110.021}{184.551}{a}%
+  \bookrun{cmmi10}{9.9626}{125.681}{184.551}{b}%
+  \bookrun{cmr10}{9.9626}{51.280}{178.371}{SL}%
+  \bookrun{cmr10}{9.9626}{67.540}{178.371}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{71.440}{178.371}{Z}%
+  \bookrun{cmr10}{9.9626}{78.100}{178.371}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{84.701}{178.371}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{142.721}{178.370}{suc}%
+  \bookrun{cmr10}{9.9626}{156.298}{178.370}{h}%
+  \bookrun{cmr10}{9.9626}{165.238}{178.370}{that}%
+  \bookrun{cmmi10}{9.9626}{188.441}{178.370}{a\char59{}}%
+  \bookrun{cmmi10}{9.9626}{198.149}{178.370}{b\char59{}}%
+  \bookrun{cmmi10}{9.9626}{206.870}{178.370}{c\char59{}}%
+  \bookrun{cmmi10}{9.9626}{215.621}{178.370}{d}%
+  \bookrun{cmsy10}{9.9626}{223.541}{178.370}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{232.961}{178.370}{Z}%
+  \bookrun{cmmi10}{9.9626}{241.301}{178.370}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{247.361}{178.370}{ad}%
+  \bookrun{cmsy10}{9.9626}{260.020}{178.370}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{269.980}{178.370}{bc}%
+  \bookrun{cmr10}{9.9626}{281.321}{178.370}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{291.820}{178.370}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{305.919}{178.370}{\char58{}}%
+  \bookrun{cmr7}{6.9739}{63.040}{176.871}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{110.501}{172.311}{c}%
+  \bookrun{cmmi10}{9.9626}{125.201}{172.311}{d}%
+  \bookrun{cmr10}{9.9626}{0.700}{154.370}{Pro}%
+  \bookrun{cmr10}{9.9626}{16.050}{154.370}{v}%
+  \bookrun{cmr10}{9.9626}{21.031}{154.370}{e}%
+  \bookrun{cmr10}{9.9626}{28.771}{154.370}{that}%
+  \bookrun{cmr10}{9.9626}{50.381}{154.370}{SL}%
+  \bookrun{cmr10}{9.9626}{66.580}{154.371}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{70.480}{154.371}{Z}%
+  \bookrun{cmr10}{9.9626}{77.140}{154.371}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{84.340}{154.371}{is}%
+  \bookrun{cmr10}{9.9626}{94.360}{154.371}{generated}%
+  \bookrun{cmr10}{9.9626}{139.792}{154.371}{b}%
+  \bookrun{cmr10}{9.9626}{145.013}{154.371}{y}%
+  \bookrun{cmr10}{9.9626}{153.592}{154.371}{the}%
+  \bookrun{cmr10}{9.9626}{170.753}{154.371}{matrices}%
+  \bookrun{cmr7}{6.9739}{62.140}{152.871}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{121.061}{144.411}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{156.040}{144.410}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{217.900}{144.410}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{245.140}{144.409}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{128.380}{136.491}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{143.320}{136.491}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{151.060}{136.491}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{225.220}{136.490}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{240.159}{136.490}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{103.060}{130.311}{s}%
+  \bookrun{cmr10}{9.9626}{110.500}{130.311}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{175.000}{130.310}{and}%
+  \bookrun{cmmi10}{9.9626}{201.040}{130.310}{t}%
+  \bookrun{cmr10}{9.9626}{207.400}{130.310}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{254.140}{130.309}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{128.380}{124.311}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{151.060}{124.311}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{225.220}{124.310}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{240.159}{124.310}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{106.309}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{20.052}{106.309}{t\char58{}}%
+  \bookrun{cmr10}{9.9626}{30.948}{106.309}{This}%
+  \bookrun{cmr10}{9.9626}{53.482}{106.309}{is}%
+  \bookrun{cmr10}{9.9626}{63.272}{106.309}{a}%
+  \bookrun{cmr10}{9.9626}{71.312}{106.309}{little}%
+  \bookrun{cmr10}{9.9626}{94.877}{106.309}{tric}%
+  \bookrun{cmr10}{9.9626}{109.595}{106.309}{ky}%
+  \bookrun{cmr10}{9.9626}{119.315}{106.309}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{126.396}{106.309}{Let}%
+  \bookrun{cmmi10}{9.9626}{143.983}{106.309}{H}%
+  \bookrun{cmr10}{9.9626}{156.163}{106.309}{be}%
+  \bookrun{cmr10}{9.9626}{169.483}{106.309}{the}%
+  \bookrun{cmr10}{9.9626}{186.385}{106.309}{subgroup}%
+  \bookrun{cmr10}{9.9626}{229.456}{106.309}{generated}%
+  \bookrun{cmr10}{9.9626}{274.530}{106.309}{b}%
+  \bookrun{cmr10}{9.9626}{279.751}{106.309}{y}%
+  \bookrun{cmmi10}{9.9626}{288.164}{106.309}{s}%
+  \bookrun{cmr10}{9.9626}{295.904}{106.309}{and}%
+  \bookrun{cmmi10}{9.9626}{315.044}{106.309}{t}%
+  \bookrun{cmr10}{9.9626}{318.645}{106.309}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{325.725}{106.309}{Giv}%
+  \bookrun{cmr10}{9.9626}{341.274}{106.309}{en}%
+  \bookrun{cmr10}{9.9626}{354.346}{106.309}{a}%
+  \bookrun{cmex10}{9.9626}{54.822}{102.170}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{82.602}{102.169}{\char19{}}%
+  \bookrun{cmmi10}{9.9626}{62.142}{94.250}{a}%
+  \bookrun{cmmi10}{9.9626}{77.862}{94.250}{b}%
+  \bookrun{cmr10}{9.9626}{0.702}{88.130}{matrix}%
+  \bookrun{cmmi10}{9.9626}{32.803}{88.130}{m}%
+  \bookrun{cmr10}{9.9626}{44.323}{88.130}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{92.982}{88.129}{in}%
+  \bookrun{cmr10}{9.9626}{104.316}{88.129}{SL}%
+  \bookrun{cmr10}{9.9626}{120.520}{88.131}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{124.420}{88.131}{Z}%
+  \bookrun{cmr10}{9.9626}{131.080}{88.131}{\char41{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{140.776}{88.131}{it}%
+  \bookrun{cmr10}{9.9626}{150.446}{88.131}{su\char14{}ces}%
+  \bookrun{cmr10}{9.9626}{184.033}{88.131}{to}%
+  \bookrun{cmr10}{9.9626}{195.948}{88.131}{sho}%
+  \bookrun{cmr10}{9.9626}{210.049}{88.131}{w}%
+  \bookrun{cmr10}{9.9626}{220.369}{88.131}{that}%
+  \bookrun{cmr10}{9.9626}{241.675}{88.131}{y}%
+  \bookrun{cmr10}{9.9626}{246.656}{88.131}{ou}%
+  \bookrun{cmr10}{9.9626}{260.216}{88.131}{can}%
+  \bookrun{cmr10}{9.9626}{278.227}{88.131}{obtain}%
+  \bookrun{cmr10}{9.9626}{308.974}{88.131}{the}%
+  \bookrun{cmr10}{9.9626}{325.829}{88.131}{iden}%
+  \bookrun{cmr10}{9.9626}{343.781}{88.131}{tit}%
+  \bookrun{cmr10}{9.9626}{354.052}{88.131}{y}%
+  \bookrun{cmr7}{6.9739}{116.080}{86.631}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{62.622}{82.069}{c}%
+  \bookrun{cmmi10}{9.9626}{77.381}{82.069}{d}%
+  \bookrun{cmex10}{9.9626}{296.440}{76.791}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{331.480}{76.790}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{303.820}{68.871}{\char49{}}%
+  \bookrun{cmsy10}{9.9626}{318.820}{68.871}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{326.560}{68.871}{q}%
+  \bookrun{cmr10}{9.9626}{0.701}{62.691}{b}%
+  \bookrun{cmr10}{9.9626}{5.921}{62.691}{y}%
+  \bookrun{cmr10}{9.9626}{15.642}{62.691}{m}%
+  \bookrun{cmr10}{9.9626}{23.622}{62.691}{ultiplying}%
+  \bookrun{cmmi10}{9.9626}{69.941}{62.691}{m}%
+  \bookrun{cmr10}{9.9626}{83.201}{62.691}{b}%
+  \bookrun{cmr10}{9.9626}{88.422}{62.691}{y}%
+  \bookrun{cmr10}{9.9626}{98.142}{62.691}{suitably}%
+  \bookrun{cmr10}{9.9626}{137.307}{62.691}{c}%
+  \bookrun{cmr10}{9.9626}{141.448}{62.691}{hosen}%
+  \bookrun{cmr10}{9.9626}{170.393}{62.691}{elemen}%
+  \bookrun{cmr10}{9.9626}{199.967}{62.691}{ts}%
+  \bookrun{cmr10}{9.9626}{212.238}{62.691}{of}%
+  \bookrun{cmmi10}{9.9626}{224.682}{62.691}{H}%
+  \bookrun{cmr10}{9.9626}{233.742}{62.691}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{244.482}{62.691}{Pro}%
+  \bookrun{cmr10}{9.9626}{259.843}{62.691}{v}%
+  \bookrun{cmr10}{9.9626}{264.823}{62.691}{e}%
+  \bookrun{cmr10}{9.9626}{273.703}{62.691}{that}%
+  \bookrun{cmr10}{9.9626}{343.300}{62.690}{and}%
+  \bookrun{cmr10}{9.9626}{303.820}{56.691}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{326.500}{56.691}{\char49{}}%
+  \bookrun{cmex10}{9.9626}{0.701}{51.350}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{35.501}{51.350}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{11.801}{43.490}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{30.521}{43.490}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{46.181}{37.310}{are}%
+  \bookrun{cmr10}{9.9626}{62.802}{37.310}{in}%
+  \bookrun{cmmi10}{9.9626}{74.441}{37.310}{H}%
+  \bookrun{cmr10}{9.9626}{83.501}{37.310}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{89.621}{37.310}{and}%
+  \bookrun{cmr10}{9.9626}{108.957}{37.310}{note}%
+  \bookrun{cmr10}{9.9626}{131.094}{37.310}{that}%
+  \bookrun{cmsy10}{9.9626}{8.021}{31.250}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{15.761}{31.250}{q}%
+  \bookrun{cmr10}{9.9626}{30.521}{31.250}{\char49{}}%
+  \bookrun{cmex9}{8.9664}{20.140}{20.751}{\char18{}}%
+  \bookrun{cmex9}{8.9664}{46.540}{20.751}{\char19{}}%
+  \bookrun{cmex9}{8.9664}{54.880}{20.751}{\char18{}}%
+  \bookrun{cmex9}{8.9664}{87.820}{20.751}{\char19{}}%
+  \bookrun{cmex9}{8.9664}{106.900}{20.751}{\char18{}}%
+  \bookrun{cmex9}{8.9664}{153.040}{20.751}{\char19{}}%
+  \bookrun{cmex9}{8.9664}{196.180}{20.751}{\char18{}}%
+  \bookrun{cmex9}{8.9664}{222.580}{20.751}{\char19{}}%
+  \bookrun{cmex9}{8.9664}{230.920}{20.751}{\char18{}}%
+  \bookrun{cmex9}{8.9664}{263.859}{20.751}{\char19{}}%
+  \bookrun{cmex9}{8.9664}{282.939}{20.751}{\char18{}}%
+  \bookrun{cmex9}{8.9664}{329.019}{20.751}{\char19{}}%
+  \bookrun{cmmi9}{8.9664}{26.920}{13.671}{a}%
+  \bookrun{cmmi9}{8.9664}{42.161}{13.671}{b}%
+  \bookrun{cmr9}{8.9664}{61.660}{13.671}{\char49{}}%
+  \bookrun{cmsy9}{8.9664}{76.240}{13.671}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{83.380}{13.671}{q}%
+  \bookrun{cmmi9}{8.9664}{113.680}{13.671}{a}%
+  \bookrun{cmmi9}{8.9664}{128.501}{13.671}{b}%
+  \bookrun{cmsy9}{8.9664}{134.500}{13.671}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{143.740}{13.671}{q}%
+  \bookrun{cmmi9}{8.9664}{148.180}{13.671}{a}%
+  \bookrun{cmmi9}{8.9664}{202.960}{13.671}{a}%
+  \bookrun{cmmi9}{8.9664}{218.201}{13.671}{b}%
+  \bookrun{cmr9}{8.9664}{241.180}{13.671}{\char49{}}%
+  \bookrun{cmr9}{8.9664}{259.240}{13.671}{\char48{}}%
+  \bookrun{cmmi9}{8.9664}{289.719}{13.671}{a}%
+  \bookrun{cmsy9}{8.9664}{296.620}{13.671}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{305.860}{13.671}{q}%
+  \bookrun{cmmi9}{8.9664}{310.300}{13.671}{b}%
+  \bookrun{cmmi9}{8.9664}{324.640}{13.671}{b}%
+  \bookrun{cmr9}{8.9664}{97.180}{8.151}{\char61{}}%
+  \bookrun{cmr9}{8.9664}{170.560}{8.151}{and}%
+  \bookrun{cmr9}{8.9664}{273.219}{8.151}{\char61{}}%
+  \bookrun{cmmi9}{8.9664}{337.300}{8.151}{\char58{}}%
+  \bookrun{cmmi9}{8.9664}{27.340}{2.751}{c}%
+  \bookrun{cmmi9}{8.9664}{41.740}{2.751}{d}%
+  \bookrun{cmr9}{8.9664}{61.660}{2.751}{\char48{}}%
+  \bookrun{cmr9}{8.9664}{79.720}{2.751}{\char49{}}%
+  \bookrun{cmmi9}{8.9664}{114.100}{2.751}{c}%
+  \bookrun{cmmi9}{8.9664}{128.560}{2.751}{d}%
+  \bookrun{cmsy9}{8.9664}{135.400}{2.751}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{144.580}{2.751}{q}%
+  \bookrun{cmmi9}{8.9664}{149.020}{2.751}{c}%
+  \bookrun{cmmi9}{8.9664}{203.440}{2.751}{c}%
+  \bookrun{cmmi9}{8.9664}{217.840}{2.751}{d}%
+  \bookrun{cmsy9}{8.9664}{237.700}{2.751}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{244.840}{2.751}{q}%
+  \bookrun{cmr9}{8.9664}{259.240}{2.751}{\char49{}}%
+  \bookrun{cmmi9}{8.9664}{289.779}{2.751}{c}%
+  \bookrun{cmsy9}{8.9664}{295.780}{2.751}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{305.020}{2.751}{q}%
+  \bookrun{cmmi9}{8.9664}{309.460}{2.751}{d}%
+  \bookrun{cmmi9}{8.9664}{324.220}{2.751}{d}%
+}
+\]
+
+Note that if $c$ and $d$ are both nonzero, one of these two operations may be used
+to decrease the absolute value of one of them. Argue that suitable applications of
+these operations reduce to the case in which $c=0$ or $d=0.$ Prove directly that
+$m\in H$ in that case.) $[7.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.11; book page(s) 87.
+\begin{exercise}[6.11]
+Since direct sums are coproducts in $\mathsf{Ab},\allowbreak $ the classification theorem for abelian
+groups mentioned in the text says that every finitely generated \textit{abelian} \textit{group} is a
+coproduct of cyclic groups in $\mathsf{Ab}.$ The reader may be tempted to conjecture that
+every finitely generated \textit{group} is a coproduct \textit{in} $\mathsf{Gr}\mathsf{p}.$ Show that this is not the case,
+by proving that $S_{3}$ is not a coproduct of cyclic groups.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.12; book page(s) 87.
+\begin{exercise}[6.12]
+Let $m,\allowbreak n$ be positive integers, and consider the subgroup $\langle m,\allowbreak n\rangle$ of $\mathbb{Z}$ they
+generate. By Proposition $6.9,\allowbreak $
+\[
+\bookbox{53.396}{11.649}{2.999}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.979}{\char104{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{2.979}{m\char59{}}%
+  \bookrun{cmmi10}{9.9626}{17.801}{2.979}{n}%
+  \bookrun{cmsy10}{9.9626}{23.800}{2.979}{\char105{}}%
+  \bookrun{cmr10}{9.9626}{30.341}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{40.901}{2.979}{d}%
+  \bookrun{msbm10}{9.9626}{46.061}{2.979}{Z}%
+}
+\]
+for some positive integer $d.$ What is $d,\allowbreak $ in relation to $m,\allowbreak n?$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.13; book page(s) 87.
+\begin{exercise}[6.13]
+$\neg$ Draw and compare the lattices of subgroups of $C_{2}\times C_{2}$ and $C_{4}.$ Draw the
+lattice of subgroups of $S_{3},\allowbreak $ and compare it with the one for $C_{6}.[7.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.14; book page(s) 87, 88.
+\begin{exercise}[6.14]
+$\triangleright$ If $m$ is a positive integer, denote by $\phi (m)$ the number of positive integers
+$r\leq m$ that are \textit{relatively} \textit{prime} to $m$ (that is, for which the $\mathrm{gc}\mathrm{d}$ of $r$ and $m$ is $1);$
+this is called \textit{Euler's} $\phi -$ \textit{(or} \textit{`totient')} \textit{function.} For example, $\phi (12)=4.$ In other
+words, $\phi (m)$ is the order of the group $(\mathbb{Z}/m\mathbb{Z})^{\ast };$ cf. Proposition $2.6.$
+Put together the following observations:
+
+$\bullet \phi (m)=$ the number of generators of $C_{m},\allowbreak $
+$\bullet$ every element of $C_{n}$ generates a subgroup of $C_{n},\allowbreak $
+$\bullet$ the discussion following Proposition $6.11$ (in particular, every subgroup of $C_{n}$
+is isomorphic to $C_{m},\allowbreak $ for some $m\mid n),\allowbreak $
+
+\[
+\bookbox{220.760}{40.913}{32.569}{%
+  \bookrun{cmr10}{9.9626}{0.700}{32.529}{to}%
+  \bookrun{cmr10}{9.9626}{12.852}{32.529}{obtain}%
+  \bookrun{cmr10}{9.9626}{43.824}{32.529}{a}%
+  \bookrun{cmr10}{9.9626}{52.104}{32.529}{proof}%
+  \bookrun{cmr10}{9.9626}{78.155}{32.529}{of}%
+  \bookrun{cmr10}{9.9626}{89.563}{32.529}{the}%
+  \bookrun{cmr10}{9.9626}{106.712}{32.529}{form}%
+  \bookrun{cmr10}{9.9626}{126.643}{32.529}{ula}%
+  \bookrun{cmex10}{9.9626}{149.739}{24.129}{\char88{}}%
+  \bookrun{cmmi10}{9.9626}{175.600}{14.649}{\char30{}}%
+  \bookrun{cmr10}{9.9626}{181.540}{14.649}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{185.440}{14.649}{m}%
+  \bookrun{cmr10}{9.9626}{194.200}{14.649}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{200.800}{14.649}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{211.300}{14.649}{n\char58{}}%
+  \bookrun{cmmi7}{6.9739}{139.960}{2.289}{m\char62{}}%
+  \bookrun{cmr7}{6.9739}{153.282}{2.289}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{157.242}{2.289}{\char59{}m}%
+  \bookrun{cmsy7}{6.9739}{166.663}{2.289}{\char106{}}%
+  \bookrun{cmmi7}{6.9739}{169.004}{2.289}{n}%
+}
+\]
+
+(For example, $\phi (1)+\phi (2)+\phi (3)+\phi (4)+\phi (6)+\phi (12)=1+1+2+2+2+4=12.)$
+$[4.14,\allowbreak \mathsection 6.4,\allowbreak 8.15,\allowbreak $ V.6.8, $\mathsection$VII.5.2]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.15; book page(s) 88.
+\begin{exercise}[6.15]
+$\triangleright$ Prove that if a group homomorphism $\varphi :G\rightarrow G^{\prime }$ has a left-inverse,
+that is, a group homomorphism $\psi :G^{\prime }\rightarrow G$ such that $\psi \circ \varphi =\mathrm{id}_{G},\allowbreak $ then $\varphi$ is a
+monomorphism. $[\mathsection 6.5,\allowbreak 6.16]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 6.16; book page(s) 88.
+\begin{exercise}[6.16]
+$\triangleright$ Counterpoint to Exercise $6.15:$ the homomorphism $\varphi :\mathbb{Z}/3\mathbb{Z}\rightarrow S_{3}$ given
+\[
+\bookbox{328.171}{35.305}{9.061}{%
+  \bookrun{cmr10}{9.9626}{0.700}{26.921}{b}%
+  \bookrun{cmr10}{9.9626}{5.920}{26.921}{y}%
+  \bookrun{cmex10}{9.9626}{70.600}{23.081}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{112.839}{23.080}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{174.278}{23.080}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{216.458}{23.079}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{277.898}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{320.139}{23.078}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{77.919}{15.221}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{92.919}{15.221}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{107.859}{15.221}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{181.598}{15.220}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{196.538}{15.220}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{211.478}{15.220}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{285.279}{15.219}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{300.219}{15.219}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{315.158}{15.219}{\char51{}}%
+  \bookrun{cmmi10}{9.9626}{32.559}{9.041}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{39.100}{9.041}{\char40{}\char91{}\char48{}\char93{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{60.102}{9.041}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{121.839}{9.040}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{136.179}{9.040}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{142.719}{9.040}{\char40{}\char91{}\char49{}\char93{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{163.781}{9.040}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{225.458}{9.039}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{239.858}{9.039}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{246.399}{9.039}{\char40{}\char91{}\char50{}\char93{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{267.401}{9.039}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{77.919}{2.981}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{92.919}{2.981}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{107.859}{2.981}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{181.598}{2.980}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{196.538}{2.980}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{211.478}{2.980}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{285.279}{2.979}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{300.219}{2.979}{\char51{}}%
+  \bookrun{cmr10}{9.9626}{315.158}{2.979}{\char49{}}%
+}
+\]
+is a monomorphism; show that it has \textit{no} left-inverse in $\mathsf{Gr}\mathsf{p}.$ (Knowing about \textit{normal}
+subgroups will make this problem particularly easy.) $[\mathsection 6.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

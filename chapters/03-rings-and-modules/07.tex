@@ -1,0 +1,1155 @@
+% !TeX root = ../../main.tex
+
+\subsection{Complexes and homology}
+
+% Source: Aluffi, Chapter III, Exercise 7.1; book page(s) 183.
+\begin{exercise}[7.1]
+$\triangleright$ Assume that the complex
+\[
+\bookbox{262.699}{29.349}{3.459}{%
+  \bookrun{xycmat10}{9.9626}{136.599}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{136.599}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{171.579}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{171.579}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{212.318}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{212.318}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{247.359}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{247.359}{23.199}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{98.018}{20.679}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{102.459}{20.679}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{106.899}{20.679}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{139.659}{20.679}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{174.639}{20.679}{M}%
+  \bookrun{cmr10}{9.9626}{215.379}{20.679}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{250.359}{20.679}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{254.799}{20.679}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{259.239}{20.679}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{104.080}{6.159}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{is}%
+  \bookrun{cmr10}{9.9626}{10.730}{3.459}{exact\char46{}}%
+  \bookrun{cmr10}{9.9626}{40.809}{3.459}{Pro}%
+  \bookrun{cmr10}{9.9626}{56.182}{3.459}{v}%
+  \bookrun{cmr10}{9.9626}{61.162}{3.459}{e}%
+  \bookrun{cmr10}{9.9626}{68.962}{3.459}{that}%
+  \bookrun{cmmi10}{9.9626}{90.581}{3.459}{M}%
+  \bookrun{cmr10}{9.9626}{114.580}{3.459}{\char48{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{126.760}{3.459}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{129.519}{3.459}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{133.960}{3.459}{\char55{}\char46{}\char51{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{104.080}{2.979}{\char61{}}%
+  \bookpath{draw=none,fill=black!87.20}{(112.659,23.439) rectangle (136.599,23.019);}%
+  \bookpath{draw=none,fill=black!87.20}{(147.639,23.439) rectangle (171.579,23.019);}%
+  \bookpath{draw=none,fill=black!87.20}{(223.419,23.439) rectangle (247.359,23.019);}%
+  \bookpath{draw=none,fill=black!87.20}{(188.439,23.019) -- (212.379,23.019)  -- (212.379,23.439)  -- (188.439,23.439);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.2; book page(s) 183.
+\begin{exercise}[7.2]
+Assume that the complex
+\[
+\bookbox{284.479}{30.618}{3.439}{%
+  \bookrun{cmsy7}{6.9739}{204.339}{24.339}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{114.821}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{114.821}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{149.799}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{149.799}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{190.539}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{190.539}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{234.099}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{234.099}{23.199}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{269.139}{23.199}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{269.139}{23.199}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{76.241}{20.739}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{80.681}{20.739}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{85.121}{20.739}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{117.879}{20.739}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{152.859}{20.739}{M}%
+  \bookrun{cmmi10}{9.9626}{193.599}{20.739}{M}%
+  \bookrun{cmr10}{9.9626}{237.159}{20.739}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{272.139}{20.739}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{276.579}{20.739}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{281.020}{20.739}{\char1{}}%
+  \bookrun{cmsy7}{6.9739}{125.319}{7.119}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{104.080}{6.159}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{is}%
+  \bookrun{cmr10}{9.9626}{10.730}{3.459}{exact\char46{}}%
+  \bookrun{cmr10}{9.9626}{40.809}{3.459}{Pro}%
+  \bookrun{cmr10}{9.9626}{56.182}{3.459}{v}%
+  \bookrun{cmr10}{9.9626}{61.162}{3.459}{e}%
+  \bookrun{cmr10}{9.9626}{68.962}{3.459}{that}%
+  \bookrun{cmmi10}{9.9626}{90.581}{3.459}{M}%
+  \bookrun{cmmi10}{9.9626}{114.580}{3.459}{M}%
+  \bookrun{cmr10}{9.9626}{128.139}{3.459}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{104.080}{2.979}{\char61{}}%
+  \bookpath{draw=none,fill=black!87.20}{(210.219,23.019) -- (234.159,23.019)  -- (234.159,23.439)  -- (210.219,23.439);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.879,23.439) rectangle (114.819,23.019);}%
+  \bookpath{draw=none,fill=black!87.20}{(125.859,23.439) rectangle (149.799,23.019);}%
+  \bookpath{draw=none,fill=black!87.20}{(166.659,23.439) rectangle (190.599,23.019);}%
+  \bookpath{draw=none,fill=black!87.20}{(245.199,23.439) rectangle (269.139,23.019);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.3; book page(s) 183.
+\begin{exercise}[7.3]
+Assume that the complex
+\[
+\bookbox{284.900}{15.969}{5.459}{%
+  \bookrun{cmmi7}{6.9739}{137.980}{9.879}{\char39{}}%
+  \bookrun{cmsy7}{6.9739}{165.640}{6.579}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{39.280}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.280}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{74.260}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{74.260}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{111.100}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{111.100}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{151.840}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{151.840}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{195.400}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{195.400}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{234.519}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{234.519}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{269.500}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{269.500}{5.439}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.140}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.581}{2.979}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{42.340}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{77.320}{2.979}{L}%
+  \bookrun{cmmi10}{9.9626}{114.160}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{154.900}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{198.460}{2.979}{N}%
+  \bookrun{cmr10}{9.9626}{237.580}{2.979}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{272.560}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{277.000}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{281.440}{2.979}{\char1{}}%
+  \bookpath{draw=none,fill=black!87.20}{(15.400,5.679) rectangle (39.340,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.380,5.679) rectangle (74.320,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(87.160,5.679) rectangle (111.100,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(127.960,5.679) rectangle (151.900,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(171.520,5.259) -- (195.460,5.259)  -- (195.460,5.679)  -- (171.520,5.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(210.580,5.679) rectangle (234.520,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(245.560,5.679) rectangle (269.500,5.259);}%
+}
+\]
+
+is exact. Show that, up to natural identifications, $L=\mathrm{ke}\mathrm{r}\varphi$ and $N=\mathrm{co}\mathrm{ke}\mathrm{r}\varphi .$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.4; book page(s) 183.
+\begin{exercise}[7.4]
+Construct short exact sequences of $\mathbb{Z}$-modules
+\[
+\bookbox{174.859}{12.858}{5.499}{%
+  \bookrun{cmsy7}{6.9739}{42.338}{6.579}{\char8{}}%
+  \bookrun{msbm7}{6.9739}{48.579}{6.579}{N}%
+  \bookrun{cmsy7}{6.9739}{90.758}{6.579}{\char8{}}%
+  \bookrun{msbm7}{6.9739}{96.998}{6.579}{N}%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.038}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.038}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{129.458}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{129.458}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{166.118}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{166.118}{5.498}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{msbm10}{9.9626}{35.678}{2.979}{Z}%
+  \bookrun{msbm10}{9.9626}{84.098}{2.979}{Z}%
+  \bookrun{msbm10}{9.9626}{132.518}{2.979}{Z}%
+  \bookrun{cmr10}{9.9626}{169.178}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.738,5.679) rectangle (32.678,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.158,5.679) rectangle (81.098,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(105.578,5.259) -- (129.518,5.259)  -- (129.518,5.679)  -- (105.578,5.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(142.178,5.679) rectangle (166.118,5.259);}%
+}
+\]
+
+and
+\[
+\bookbox{189.379}{12.858}{5.419}{%
+  \bookrun{cmsy7}{6.9739}{42.339}{6.579}{\char8{}}%
+  \bookrun{msbm7}{6.9739}{48.580}{6.579}{N}%
+  \bookrun{cmsy7}{6.9739}{90.759}{6.579}{\char8{}}%
+  \bookrun{msbm7}{6.9739}{97.000}{6.579}{N}%
+  \bookrun{cmsy7}{6.9739}{139.179}{6.579}{\char8{}}%
+  \bookrun{msbm7}{6.9739}{145.420}{6.579}{N}%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.039}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.039}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{129.459}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{129.459}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{177.879}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{177.879}{5.439}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{msbm10}{9.9626}{35.679}{2.979}{Z}%
+  \bookrun{msbm10}{9.9626}{84.099}{2.979}{Z}%
+  \bookrun{msbm10}{9.9626}{132.519}{2.979}{Z}%
+  \bookrun{cmr10}{9.9626}{180.939}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{185.920}{2.979}{\char58{}}%
+  \bookpath{draw=none,fill=black!87.20}{(105.579,5.259) -- (129.519,5.259)  -- (129.519,5.679)  -- (105.579,5.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.739,5.679) rectangle (32.679,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.159,5.679) rectangle (81.099,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(153.939,5.679) rectangle (177.879,5.259);}%
+}
+\]
+(Hint: David Hilbert's Grand Hotel.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.5; book page(s) 183.
+\begin{exercise}[7.5]
+$\triangleright$ Assume that the complex
+\[
+\bookbox{171.379}{11.640}{2.970}{%
+  \bookrun{xycmat10}{9.9626}{39.280}{5.430}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.280}{5.430}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{76.119}{5.430}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{76.119}{5.430}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{116.859}{5.430}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{116.859}{5.430}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{155.979}{5.430}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{155.979}{5.430}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.970}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.140}{2.970}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.581}{2.970}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{42.339}{2.970}{L}%
+  \bookrun{cmmi10}{9.9626}{79.179}{2.970}{M}%
+  \bookrun{cmmi10}{9.9626}{119.919}{2.970}{N}%
+  \bookrun{cmsy10}{9.9626}{159.039}{2.970}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{163.479}{2.970}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{167.920}{2.970}{\char1{}}%
+  \bookpath{draw=none,fill=black!87.20}{(92.979,5.250) -- (116.919,5.250)  -- (116.919,5.670)  -- (92.979,5.670);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.399,5.670) rectangle (39.339,5.250);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.179,5.670) rectangle (76.119,5.250);}%
+  \bookpath{draw=none,fill=black!87.20}{(132.039,5.670) rectangle (155.979,5.250);}%
+}
+\]
+
+is exact and that $L$ and $N$ are Noetherian. Prove that $M$ is Noetherian. $[\mathsection 7.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.6; book page(s) 183.
+\begin{exercise}[7.6]
+$\triangleright$ Prove the `split epimorphism' part of Proposition $7.5.[\mathsection 7.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.7; book page(s) 183, 184.
+\begin{exercise}[7.7]
+$\triangleright$ Let
+\[
+\bookbox{159.020}{11.371}{5.459}{%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.419}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.419}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{112.478}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{112.478}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{150.278}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{150.278}{5.439}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.679}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{76.419}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{115.539}{2.979}{P}%
+  \bookrun{cmr10}{9.9626}{153.339}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.739,5.679) rectangle (32.679,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.479,5.679) rectangle (73.419,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(126.399,5.679) rectangle (150.339,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(88.599,5.259) -- (112.539,5.259)  -- (112.539,5.679)  -- (88.599,5.679);}%
+}
+\]
+be a short exact sequence of $R$-modules, and let $L$ be an $R$-module.
+
+(i) Prove that there is an exact sequence\textsuperscript{36}
+\[
+\bookbox{314.061}{12.182}{3.749}{%
+  \bookrun{xycmat10}{9.9626}{32.680}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{132.460}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{132.460}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{234.160}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{234.160}{6.249}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{35.740}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{79.900}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{83.800}{3.789}{P}%
+  \bookrun{cmmi10}{9.9626}{90.520}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{94.960}{3.789}{L}%
+  \bookrun{cmr10}{9.9626}{101.740}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{135.520}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{179.740}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{183.640}{3.789}{N}%
+  \bookrun{cmmi10}{9.9626}{192.160}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{196.601}{3.789}{L}%
+  \bookrun{cmr10}{9.9626}{203.380}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{237.220}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{281.380}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{285.280}{3.789}{M}%
+  \bookrun{cmmi10}{9.9626}{295.480}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{299.920}{3.789}{L}%
+  \bookrun{cmr10}{9.9626}{306.701}{3.789}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{310.601}{3.789}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{56.500}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{62.560}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{65.261}{2.289}{Mod}%
+  \bookrun{cmmi7}{6.9739}{156.280}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{162.340}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{165.041}{2.289}{Mod}%
+  \bookrun{cmmi7}{6.9739}{257.980}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{264.040}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{266.741}{2.289}{Mod}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,6.489) rectangle (32.680,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(108.580,6.489) rectangle (132.520,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(210.280,6.489) rectangle (234.220,6.069);}%
+}
+\]
+
+(ii) Redo Exercise $6.17.$ (Use the exact sequence $0\rightarrow I\rightarrow R\rightarrow R/I\rightarrow 0.)$
+
+(iii) Construct an example showing that the rightmost homomorphism in (i) need
+\[
+\bookbox{54.504}{11.363}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{not}%
+  \bookrun{cmr10}{9.9626}{18.405}{2.979}{be}%
+  \bookrun{cmr10}{9.9626}{31.965}{2.979}{on}%
+  \bookrun{cmr10}{9.9626}{42.165}{2.979}{to\char46{}}%
+}
+\]
+(iv) Show that if the original sequence splits, then the rightmost homomorphism
+\[
+\bookbox{59.952}{11.371}{3.019}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{in}%
+  \bookrun{cmr10}{9.9626}{12.288}{2.979}{\char40{}i\char41{}}%
+  \bookrun{cmti10}{9.9626}{26.140}{2.979}{is}%
+  \bookrun{cmr10}{9.9626}{37.420}{2.979}{on}%
+  \bookrun{cmr10}{9.9626}{47.630}{2.979}{to\char46{}}%
+}
+\]
+
+$[7.9,\allowbreak $ VIII.3.14, $\mathsection$VIII.5.1]
+
+% Source footnote 36.
+\[
+\bookbox{360.095}{21.538}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.581}{16.222}{\char51{}\char54{}}%
+  \bookrun{cmr8}{7.9701}{26.441}{13.402}{In}%
+  \bookrun{cmr8}{7.9701}{37.708}{13.402}{general\char44{}}%
+  \bookrun{cmr8}{7.9701}{70.127}{13.402}{this}%
+  \bookrun{cmr8}{7.9701}{87.380}{13.402}{will}%
+  \bookrun{cmr8}{7.9701}{104.142}{13.402}{be}%
+  \bookrun{cmr8}{7.9701}{116.383}{13.402}{a}%
+  \bookrun{cmr8}{7.9701}{124.183}{13.402}{sequence}%
+  \bookrun{cmr8}{7.9701}{160.020}{13.402}{of}%
+  \bookrun{cmr8}{7.9701}{170.400}{13.402}{abelian}%
+  \bookrun{cmr8}{7.9701}{200.511}{13.402}{groups\char59{}}%
+  \bookrun{cmr8}{7.9701}{231.348}{13.402}{if}%
+  \bookrun{cmmi8}{7.9701}{239.811}{13.402}{R}%
+  \bookrun{cmr8}{7.9701}{249.831}{13.402}{is}%
+  \bookrun{cmr8}{7.9701}{259.097}{13.402}{comm}%
+  \bookrun{cmr8}{7.9701}{281.028}{13.402}{utativ}%
+  \bookrun{cmr8}{7.9701}{303.127}{13.402}{e\char44{}}%
+  \bookrun{cmr8}{7.9701}{312.903}{13.402}{so}%
+  \bookrun{cmr8}{7.9701}{324.057}{13.402}{that}%
+  \bookrun{cmr8}{7.9701}{343.130}{13.402}{eac}%
+  \bookrun{cmr8}{7.9701}{354.693}{13.402}{h}%
+  \bookrun{cmr8}{7.9701}{0.700}{3.442}{Hom}%
+  \bookrun{cmr8}{7.9701}{41.801}{3.442}{is}%
+  \bookrun{cmr8}{7.9701}{50.341}{3.442}{an}%
+  \bookrun{cmmi8}{7.9701}{62.082}{3.442}{R}%
+  \bookrun{cmr8}{7.9701}{68.502}{3.442}{\char45{}module}%
+  \bookrun{cmr8}{7.9701}{101.213}{3.442}{\char40{}}%
+  \bookrun{cmsy8}{7.9701}{104.504}{3.442}{\char120{}}%
+  \bookrun{cmr8}{7.9701}{108.281}{3.442}{\char53{}\char46{}\char50{}\char41{}\char44{}}%
+  \bookrun{cmr8}{7.9701}{127.609}{3.442}{then}%
+  \bookrun{cmr8}{7.9701}{146.870}{3.442}{it}%
+  \bookrun{cmr8}{7.9701}{155.330}{3.442}{will}%
+  \bookrun{cmr8}{7.9701}{171.397}{3.442}{be}%
+  \bookrun{cmr8}{7.9701}{182.917}{3.442}{an}%
+  \bookrun{cmr8}{7.9701}{194.662}{3.442}{exact}%
+  \bookrun{cmr8}{7.9701}{216.954}{3.442}{sequence}%
+  \bookrun{cmr8}{7.9701}{252.049}{3.442}{of}%
+  \bookrun{cmmi8}{7.9701}{261.708}{3.442}{R}%
+  \bookrun{cmr8}{7.9701}{268.129}{3.442}{\char45{}modules\char46{}}%
+  \bookrun{cmmi6}{5.9776}{18.281}{2.062}{R}%
+  \bookrun{cmr6}{5.9776}{23.802}{2.062}{\char45{}}%
+  \bookrun{cmss8}{5.9776}{26.322}{2.062}{Mod}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.8; book page(s) 184.
+\begin{exercise}[7.8]
+$\triangleright$ Prove that every exact sequence
+\[
+\bookbox{159.021}{11.371}{5.519}{%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.360}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.360}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{112.480}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{112.480}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{150.280}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{150.280}{5.498}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.680}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{76.420}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{115.540}{2.979}{F}%
+  \bookrun{cmr10}{9.9626}{153.340}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(88.600,5.259) -- (112.540,5.259)  -- (112.540,5.679)  -- (88.600,5.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,5.679) rectangle (32.680,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.480,5.679) rectangle (73.420,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(126.400,5.679) rectangle (150.340,5.259);}%
+}
+\]
+
+of $R$ modules, with $F$ \textit{free,} splits. (Hint: Exercise $6.9.)[\mathsection$VIII.5.4]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.9; book page(s) 184.
+\begin{exercise}[7.9]
+Let
+\[
+\bookbox{159.019}{11.371}{5.499}{%
+  \bookrun{xycmat10}{9.9626}{32.620}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.620}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.358}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.358}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{112.478}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{112.478}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{150.278}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{150.278}{5.498}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.678}{2.979}{M}%
+  \bookrun{cmmi10}{9.9626}{76.418}{2.979}{N}%
+  \bookrun{cmmi10}{9.9626}{115.538}{2.979}{F}%
+  \bookrun{cmr10}{9.9626}{153.338}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(88.598,5.319) -- (112.538,5.319)  -- (112.538,5.739)  -- (88.598,5.739);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.738,5.739) rectangle (32.678,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.478,5.739) rectangle (73.418,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(126.398,5.739) rectangle (150.338,5.319);}%
+}
+\]
+
+be a short exact sequence of $R$-modules, with $F$ free, and let $L$ be an $R$-module.
+Prove that there is an exact sequence
+\[
+\bookbox{316.157}{12.182}{3.829}{%
+  \bookrun{xycmat10}{9.9626}{23.680}{6.308}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{23.680}{6.308}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{114.517}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{114.517}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{207.218}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{207.218}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{301.599}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{301.599}{6.309}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.788}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{26.678}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{70.898}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{74.798}{3.789}{F}%
+  \bookrun{cmmi10}{9.9626}{81.518}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{85.958}{3.789}{L}%
+  \bookrun{cmr10}{9.9626}{92.738}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{117.578}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{161.738}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{165.638}{3.789}{N}%
+  \bookrun{cmmi10}{9.9626}{174.158}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{178.598}{3.789}{L}%
+  \bookrun{cmr10}{9.9626}{185.378}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{210.278}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{254.438}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{258.338}{3.789}{M}%
+  \bookrun{cmmi10}{9.9626}{268.538}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{272.978}{3.789}{L}%
+  \bookrun{cmr10}{9.9626}{279.759}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{304.658}{3.789}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{312.698}{3.789}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{47.438}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{53.498}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{56.198}{2.289}{Mod}%
+  \bookrun{cmmi7}{6.9739}{138.338}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{144.398}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{147.098}{2.289}{Mod}%
+  \bookrun{cmmi7}{6.9739}{231.038}{2.289}{R}%
+  \bookrun{cmr7}{6.9739}{237.098}{2.289}{\char45{}}%
+  \bookrun{cmss8}{6.9739}{239.798}{2.289}{Mod}%
+  \bookpath{draw=none,fill=black!87.20}{(8.678,6.549) rectangle (23.678,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.578,6.549) rectangle (114.578,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(192.278,6.549) rectangle (207.278,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(286.658,6.549) rectangle (301.658,6.129);}%
+}
+\]
+
+(Cf. Exercise $7.7.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.10; book page(s) 184.
+\begin{exercise}[7.10]
+$\triangleright$ In the situation of the snake lemma, assume that $\lambda$ and $\nu$ are isomorphisms.
+Use the snake lemma and prove that $\mu$ is an isomorphism. This is called the `short
+five-lemma,' as it follows immediately from the five-lemma (cf. Exercise $7.14),\allowbreak $ as
+well as from the snake lemma. [VIII.6.21, IX.2.4]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.11; book page(s) 184.
+\begin{exercise}[7.11]
+$\triangleright$ Let
+\[
+\bookbox{264.382}{12.182}{6.269}{%
+  \bookrun{xycmat10}{9.9626}{128.259}{6.250}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{128.259}{6.250}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{172.421}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{172.421}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{211.481}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{211.481}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{255.641}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{255.641}{6.249}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.790}{\char40{}\char42{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{96.340}{3.790}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{131.321}{3.789}{M}%
+  \bookrun{cmmi10}{9.9626}{175.481}{3.789}{N}%
+  \bookrun{cmmi10}{9.9626}{214.541}{3.789}{M}%
+  \bookrun{cmr10}{9.9626}{258.701}{3.789}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{140.981}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{224.201}{2.289}{\char50{}}%
+  \bookpath{draw=none,fill=black!87.20}{(187.601,6.069) -- (211.541,6.069)  -- (211.541,6.489)  -- (187.601,6.489);}%
+  \bookpath{draw=none,fill=black!87.20}{(104.321,6.489) rectangle (128.261,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(148.481,6.489) rectangle (172.421,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(231.761,6.489) rectangle (255.701,6.069);}%
+}
+\]
+
+be an exact sequence of $R$-modules. (This may be called an `extension' of $M_{2}$
+by $M_{1}.)$ Suppose there is \textit{any} $R$-module homomorphism $N\rightarrow M_{1}\oplus M_{2}$ making
+the diagram
+\[
+\bookbox{200.121}{50.462}{44.629}{%
+  \bookrun{xycmat10}{9.9626}{32.681}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.681}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{92.500}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{92.500}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{147.280}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{147.280}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{191.440}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{191.440}{44.589}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{42.069}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{42.069}{M}%
+  \bookrun{cmmi10}{9.9626}{95.560}{42.069}{N}%
+  \bookrun{cmmi10}{9.9626}{150.340}{42.068}{M}%
+  \bookrun{cmr10}{9.9626}{194.440}{42.069}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{45.400}{40.569}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{160.000}{40.569}{\char50{}}%
+  \bookrun{xydash10}{9.9626}{100.060}{39.009}{\char31{}}%
+  \bookrun{xydash10}{9.9626}{100.060}{28.809}{\char31{}}%
+  \bookrun{xydash10}{9.9626}{100.060}{18.609}{\char31{}}%
+  \bookrun{xycmat10}{9.9626}{100.060}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{100.060}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{76.780}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{76.780}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{147.280}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{147.280}{6.249}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{191.440}{6.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{191.440}{6.249}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{3.789}{M}%
+  \bookrun{cmmi10}{9.9626}{79.840}{3.789}{M}%
+  \bookrun{cmsy10}{9.9626}{96.220}{3.789}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{106.179}{3.789}{M}%
+  \bookrun{cmmi10}{9.9626}{150.340}{3.789}{M}%
+  \bookrun{cmr10}{9.9626}{194.440}{3.789}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{45.400}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{89.500}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{115.840}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{160.000}{2.289}{\char50{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,44.769) rectangle (32.680,44.349);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.900,44.769) rectangle (92.500,44.349);}%
+  \bookpath{draw=none,fill=black!87.20}{(107.680,44.769) rectangle (147.280,44.349);}%
+  \bookpath{draw=none,fill=black!87.20}{(167.500,44.769) rectangle (191.440,44.349);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.600,37.569) rectangle (44.020,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.560,37.569) rectangle (41.980,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(158.200,37.569) rectangle (158.620,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(156.160,37.569) rectangle (156.580,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,6.489) rectangle (32.680,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.900,6.489) rectangle (76.840,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(123.340,6.069) -- (147.280,6.069)  -- (147.280,6.489)  -- (123.340,6.489);}%
+  \bookpath{draw=none,fill=black!87.20}{(167.500,6.489) rectangle (191.440,6.069);}%
+}
+\]
+
+commute, where the bottom sequence is the standard sequence of a direct sum.
+Prove that $(*)$ splits. $[\mathsection 7.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.12; book page(s) 184.
+\begin{exercise}[7.12]
+$\neg$ Practice your diagram chasing skills by proving the `four-lemma': if
+\[
+\bookbox{140.020}{50.522}{13.629}{%
+  \bookrun{xycmat10}{9.9626}{39.580}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.580}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.640}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.640}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{123.220}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{123.220}{44.589}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{42.129}{A}%
+  \bookrun{cmmi10}{9.9626}{42.640}{42.129}{B}%
+  \bookrun{cmmi10}{9.9626}{84.700}{42.129}{C}%
+  \bookrun{cmmi10}{9.9626}{126.280}{42.129}{D}%
+  \bookrun{cmr7}{6.9739}{8.200}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{50.200}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{91.840}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{134.500}{40.629}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{93.520}{24.609}{\char13{}}%
+  \bookrun{cmmi7}{6.9739}{9.700}{23.949}{\char11{}}%
+  \bookrun{cmmi7}{6.9739}{51.700}{23.709}{\char12{}}%
+  \bookrun{cmmi7}{6.9739}{135.700}{23.049}{\char14{}}%
+  \bookrun{xycmat10}{9.9626}{6.700}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{6.700}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{48.640}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{48.640}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{90.460}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{90.460}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{132.640}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{132.640}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{39.580}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.580}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.640}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.640}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{123.220}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{123.220}{6.309}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.789}{A}%
+  \bookrun{cmmi10}{9.9626}{42.640}{3.789}{B}%
+  \bookrun{cmmi10}{9.9626}{84.700}{3.789}{C}%
+  \bookrun{cmmi10}{9.9626}{126.280}{3.789}{D}%
+  \bookrun{cmr7}{6.9739}{8.200}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{50.200}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{91.840}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{134.500}{2.289}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(15.700,44.829) rectangle (39.640,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.760,44.829) rectangle (81.700,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.340,44.409) -- (123.280,44.409)  -- (123.280,44.829)  -- (99.340,44.829);}%
+  \bookpath{draw=none,fill=black!87.20}{(6.460,37.569) rectangle (6.880,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.460,37.569) rectangle (48.880,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.280,37.569) rectangle (90.700,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(132.460,37.569) rectangle (132.880,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.700,6.489) rectangle (39.640,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.760,6.489) rectangle (81.700,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.340,6.069) -- (123.280,6.069)  -- (123.280,6.489)  -- (99.340,6.489);}%
+}
+\]
+
+is a commutative diagram of $R$-modules with exact rows, $\alpha$ is an epimorphism, and
+$\beta ,\allowbreak \delta$ are monomorphisms, then $\gamma$ is a monomorphism. $[7.13,\allowbreak $ IX.2.3]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.13; book page(s) 185.
+\begin{exercise}[7.13]
+Prove another\textsuperscript{37} version of the `four-lemma' of Exercise $7.12:$ if
+\[
+\bookbox{140.020}{50.522}{13.729}{%
+  \bookrun{xycmat10}{9.9626}{39.700}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.700}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.280}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.280}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{124.000}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{124.000}{44.589}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{42.130}{B}%
+  \bookrun{cmmi10}{9.9626}{42.760}{42.129}{C}%
+  \bookrun{cmmi10}{9.9626}{84.340}{42.129}{D}%
+  \bookrun{cmmi10}{9.9626}{127.060}{42.129}{E}%
+  \bookrun{cmr7}{6.9739}{8.260}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{49.900}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{92.560}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{134.440}{40.629}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{51.580}{24.609}{\char13{}}%
+  \bookrun{cmmi7}{6.9739}{136.000}{23.949}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{9.760}{23.709}{\char12{}}%
+  \bookrun{cmmi7}{6.9739}{93.760}{23.049}{\char14{}}%
+  \bookrun{xycmat10}{9.9626}{6.700}{13.689}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{6.700}{13.689}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{48.520}{13.689}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{48.520}{13.689}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{90.700}{13.689}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{90.700}{13.689}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{133.000}{13.689}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{133.000}{13.689}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{39.700}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.700}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.280}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.280}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{124.000}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{124.000}{6.309}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.789}{B}%
+  \bookrun{cmmi10}{9.9626}{42.760}{3.789}{C}%
+  \bookrun{cmmi10}{9.9626}{84.340}{3.789}{D}%
+  \bookrun{cmmi10}{9.9626}{127.060}{3.789}{E}%
+  \bookrun{cmr7}{6.9739}{8.260}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{49.900}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{92.560}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{134.440}{2.289}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(100.120,44.409) -- (124.060,44.409)  -- (124.060,44.829)  -- (100.120,44.829);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.760,44.829) rectangle (39.700,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.400,44.829) rectangle (81.340,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(6.520,37.629) rectangle (6.940,13.689);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.340,37.629) rectangle (48.760,13.689);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.520,37.629) rectangle (90.940,13.689);}%
+  \bookpath{draw=none,fill=black!87.20}{(132.760,37.629) rectangle (133.180,13.689);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.760,6.489) rectangle (39.700,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.400,6.489) rectangle (81.340,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(100.120,6.069) -- (124.060,6.069)  -- (124.060,6.489)  -- (100.120,6.489);}%
+}
+\]
+
+is a commutative diagram of $R$-modules with exact rows, $\beta$ and $\delta$ are epimorphisms,
+and $\epsilon$ is a monomorphism, then $\gamma$ is an epimorphism.
+
+% Source footnote 37.
+\[
+\bookbox{360.025}{20.612}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.580}{15.296}{\char51{}\char55{}}%
+  \bookrun{cmr8}{7.9701}{26.440}{12.476}{It}%
+  \bookrun{cmr8}{7.9701}{36.395}{12.476}{is}%
+  \bookrun{cmr8}{7.9701}{45.776}{12.476}{in}%
+  \bookrun{cmr8}{7.9701}{56.537}{12.476}{fact}%
+  \bookrun{cmr8}{7.9701}{74.042}{12.476}{unnecessary}%
+  \bookrun{cmr8}{7.9701}{121.746}{12.476}{to}%
+  \bookrun{cmr8}{7.9701}{132.967}{12.476}{pro}%
+  \bookrun{cmr8}{7.9701}{144.968}{12.476}{v}%
+  \bookrun{cmr8}{7.9701}{149.168}{12.476}{e}%
+  \bookrun{cmti8}{7.9701}{156.647}{12.476}{b}%
+  \bookrun{cmti8}{7.9701}{160.187}{12.476}{oth}%
+  \bookrun{cmr8}{7.9701}{176.088}{12.476}{v}%
+  \bookrun{cmr8}{7.9701}{180.288}{12.476}{ersions\char44{}}%
+  \bookrun{cmr8}{7.9701}{211.603}{12.476}{but}%
+  \bookrun{cmr8}{7.9701}{227.943}{12.476}{to}%
+  \bookrun{cmr8}{7.9701}{239.142}{12.476}{realize}%
+  \bookrun{cmr8}{7.9701}{266.306}{12.476}{this}%
+  \bookrun{cmr8}{7.9701}{283.714}{12.476}{one}%
+  \bookrun{cmr8}{7.9701}{300.044}{12.476}{has}%
+  \bookrun{cmr8}{7.9701}{316.014}{12.476}{to}%
+  \bookrun{cmr8}{7.9701}{327.234}{12.476}{view}%
+  \bookrun{cmr8}{7.9701}{347.573}{12.476}{the}%
+  \bookrun{cmr8}{7.9701}{0.700}{2.516}{matter}%
+  \bookrun{cmr8}{7.9701}{28.406}{2.516}{from}%
+  \bookrun{cmr8}{7.9701}{48.449}{2.516}{the}%
+  \bookrun{cmr8}{7.9701}{63.029}{2.516}{more}%
+  \bookrun{cmr8}{7.9701}{84.200}{2.516}{general}%
+  \bookrun{cmr8}{7.9701}{113.347}{2.516}{con}%
+  \bookrun{cmr8}{7.9701}{125.815}{2.516}{text}%
+  \bookrun{cmr8}{7.9701}{143.459}{2.516}{of}%
+  \bookrun{cmr8}{7.9701}{153.107}{2.516}{abelian}%
+  \bookrun{cmr8}{7.9701}{182.531}{2.516}{categories\char59{}}%
+  \bookrun{cmr8}{7.9701}{223.990}{2.516}{cf\char46{}}%
+  \bookrun{cmr8}{7.9701}{235.525}{2.516}{Exercise}%
+  \bookrun{cmr8}{7.9701}{268.844}{2.516}{IX\char46{}\char50{}\char46{}\char51{}\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.14; book page(s) 185.
+\begin{exercise}[7.14]
+$\neg$ Prove the `five-lemma': if
+\[
+\bookbox{182.020}{50.522}{13.609}{%
+  \bookrun{xycmat10}{9.9626}{39.640}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.640}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.640}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.640}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{123.280}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{123.280}{44.589}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{166.000}{44.589}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{166.000}{44.589}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{42.129}{A}%
+  \bookrun{cmmi10}{9.9626}{42.700}{42.129}{B}%
+  \bookrun{cmmi10}{9.9626}{84.700}{42.129}{C}%
+  \bookrun{cmmi10}{9.9626}{126.340}{42.129}{D}%
+  \bookrun{cmmi10}{9.9626}{169.060}{42.129}{E}%
+  \bookrun{cmr7}{6.9739}{8.200}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{50.260}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{91.840}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{134.560}{40.629}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{176.440}{40.629}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{93.580}{24.610}{\char13{}}%
+  \bookrun{cmmi7}{6.9739}{9.760}{23.949}{\char11{}}%
+  \bookrun{cmmi7}{6.9739}{178.000}{23.949}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{51.760}{23.709}{\char12{}}%
+  \bookrun{cmmi7}{6.9739}{135.700}{23.049}{\char14{}}%
+  \bookrun{xycmat10}{9.9626}{6.700}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{6.700}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{48.700}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{48.700}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{90.520}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{90.520}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{132.700}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{132.700}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{174.940}{13.629}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{174.940}{13.629}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{39.640}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{39.640}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{81.640}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{81.640}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{123.280}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{123.280}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{166.000}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{166.000}{6.309}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.789}{A}%
+  \bookrun{cmmi10}{9.9626}{42.700}{3.789}{B}%
+  \bookrun{cmmi10}{9.9626}{84.700}{3.789}{C}%
+  \bookrun{cmmi10}{9.9626}{126.340}{3.789}{D}%
+  \bookrun{cmmi10}{9.9626}{169.060}{3.789}{E}%
+  \bookrun{cmr7}{6.9739}{8.200}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{50.260}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{91.840}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{134.560}{2.289}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{176.440}{2.289}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(15.700,44.829) rectangle (39.640,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.760,44.829) rectangle (81.700,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(142.060,44.829) rectangle (166.000,44.409);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.340,44.409) -- (123.280,44.409)  -- (123.280,44.829)  -- (99.340,44.829);}%
+  \bookpath{draw=none,fill=black!87.20}{(6.460,37.569) rectangle (6.880,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.460,37.569) rectangle (48.880,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(90.280,37.569) rectangle (90.700,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(132.460,37.569) rectangle (132.880,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(174.760,37.569) rectangle (175.180,13.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(99.340,6.069) -- (123.280,6.069)  -- (123.280,6.489)  -- (99.340,6.489);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.700,6.489) rectangle (39.640,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.760,6.489) rectangle (81.700,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(142.060,6.489) rectangle (166.000,6.069);}%
+}
+\]
+
+is a commutative diagram of $R$-modules with exact rows, $\beta$ and $\delta$ are isomorphisms,
+$\alpha$ is an epimorphism, and $\epsilon$ is a monomorphism, then $\gamma$ is an isomorphism. (You can
+avoid the needed diagram chase by pasting together results from previous exercises.)
+\[
+\bookbox{24.618}{11.363}{2.959}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char55{}\char46{}\char49{}\char48{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.15; book page(s) 185.
+\begin{exercise}[7.15]
+$\neg$ Consider the following commutative diagram of $R$-modules:
+\[
+\bookbox{169.281}{162.743}{119.419}{%
+  \bookrun{cmr10}{9.9626}{38.860}{154.358}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{81.580}{154.359}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{124.900}{154.359}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{41.320}{126.818}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{41.320}{126.818}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{84.040}{126.819}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{84.040}{126.819}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{127.360}{126.819}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{127.360}{126.819}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{119.438}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{119.438}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.960}{119.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.960}{119.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{118.060}{119.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{118.060}{119.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{160.540}{119.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{160.540}{119.439}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{116.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{116.979}{L}%
+  \bookrun{cmmi10}{9.9626}{76.960}{116.979}{M}%
+  \bookrun{cmmi10}{9.9626}{121.120}{116.979}{N}%
+  \bookrun{cmr10}{9.9626}{163.600}{116.979}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{42.520}{115.479}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{86.620}{115.479}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{129.100}{115.479}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{87.100}{98.798}{\char11{}}%
+  \bookrun{xycmat10}{9.9626}{41.320}{88.479}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{41.320}{88.479}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{84.040}{88.479}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{84.040}{88.479}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{127.360}{88.479}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{127.360}{88.479}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{81.158}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{81.158}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.960}{81.159}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.960}{81.159}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{118.060}{81.159}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{118.060}{81.159}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{160.540}{81.159}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{160.540}{81.159}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{78.639}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{78.639}{L}%
+  \bookrun{cmmi10}{9.9626}{76.960}{78.639}{M}%
+  \bookrun{cmmi10}{9.9626}{121.120}{78.639}{N}%
+  \bookrun{cmr10}{9.9626}{163.600}{78.639}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{42.520}{77.139}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{86.620}{77.139}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{129.100}{77.139}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{87.100}{60.219}{\char12{}}%
+  \bookrun{xycmat10}{9.9626}{41.320}{50.199}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{41.320}{50.199}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{84.040}{50.199}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{84.040}{50.199}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{127.360}{50.199}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{127.360}{50.199}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{42.818}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{42.818}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{73.960}{42.819}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{73.960}{42.819}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{118.060}{42.819}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{118.060}{42.819}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{160.540}{42.819}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{160.540}{42.819}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{40.299}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{40.299}{L}%
+  \bookrun{cmmi10}{9.9626}{76.960}{40.299}{M}%
+  \bookrun{cmmi10}{9.9626}{121.120}{40.299}{N}%
+  \bookrun{cmr10}{9.9626}{163.600}{40.299}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{42.520}{38.799}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{86.620}{38.799}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{129.100}{38.799}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{41.320}{12.399}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{41.320}{12.399}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{84.040}{12.399}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{84.040}{12.399}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{127.360}{12.399}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{127.360}{12.399}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{38.860}{2.979}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{81.580}{2.979}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{124.900}{2.979}{\char48{}}%
+  \bookpath{draw=none,fill=black!87.20}{(41.140,151.299) rectangle (41.560,126.819);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.860,151.299) rectangle (84.280,126.819);}%
+  \bookpath{draw=none,fill=black!87.20}{(127.180,151.299) rectangle (127.600,126.819);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,119.679) rectangle (32.680,119.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.020,119.679) rectangle (73.960,119.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.180,119.259) -- (118.120,119.259)  -- (118.120,119.679)  -- (94.180,119.679);}%
+  \bookpath{draw=none,fill=black!87.20}{(136.660,119.679) rectangle (160.600,119.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.140,112.419) rectangle (41.560,88.479);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.860,112.419) rectangle (84.280,88.479);}%
+  \bookpath{draw=none,fill=black!87.20}{(127.180,112.419) rectangle (127.600,88.479);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.180,80.919) -- (118.120,80.919)  -- (118.120,81.339)  -- (94.180,81.339);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,81.339) rectangle (32.680,80.919);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.020,81.339) rectangle (73.960,80.919);}%
+  \bookpath{draw=none,fill=black!87.20}{(136.660,81.339) rectangle (160.600,80.919);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.140,74.139) rectangle (41.560,50.199);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.860,74.139) rectangle (84.280,50.199);}%
+  \bookpath{draw=none,fill=black!87.20}{(127.180,74.139) rectangle (127.600,50.199);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.180,42.639) -- (118.120,42.639)  -- (118.120,43.059)  -- (94.180,43.059);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,43.059) rectangle (32.680,42.639);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.020,43.059) rectangle (73.960,42.639);}%
+  \bookpath{draw=none,fill=black!87.20}{(136.660,43.059) rectangle (160.600,42.639);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.140,35.799) rectangle (41.560,12.399);}%
+  \bookpath{draw=none,fill=black!87.20}{(83.860,35.799) rectangle (84.280,12.399);}%
+  \bookpath{draw=none,fill=black!87.20}{(127.180,35.799) rectangle (127.600,12.399);}%
+}
+\]
+Assume that the three rows are exact and the two rightmost columns are exact.
+Prove that the left column is exact. Second version: assume that the three rows
+are exact and the two leftmost columns are exact; prove that the right column is
+exact. This is the `nine-lemma'. (You can avoid a diagram chase by applying the
+snake lemma; for this, you will have to turn the diagram by $90^{\circ }.)[7.16]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.16; book page(s) 185, 186.
+\begin{exercise}[7.16]
+In the same situation as in Exercise $7.15,\allowbreak $ assume that the three rows are
+exact and that the leftmost and rightmost columns are exact.
+
+$\bullet$ Prove that $\alpha$ is a monomorphism and $\beta$ is an epimorphism.
+$\bullet$ Is the central column necessarily exact?
+
+(Hint: No. Place $\mathbb{Z}\oplus \mathbb{Z}$ in the middle, and surround it artfully with six copies of $\mathbb{Z}$
+and two 0's.)
+
+$\bullet$ Assume further that the central column is a complex (that is, $\beta \circ \alpha =0);$ prove
+that it is then necessarily exact.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 7.17; book page(s) 186.
+\begin{exercise}[7.17]
+$\neg$ Generalize the previous two exercises as follows. Consider a (possibly
+infinite) commutative diagram of $R$-modules:
+\[
+\bookbox{196.401}{180.983}{125.039}{%
+  \bookrun{cmr10}{9.9626}{44.500}{172.598}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.220}{172.599}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{148.600}{172.599}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{44.500}{168.578}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.220}{168.579}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{148.600}{168.579}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{44.500}{164.618}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.220}{164.619}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{148.600}{164.619}{\char46{}}%
+  \bookrun{xycmat10}{9.9626}{45.879}{132.398}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{45.879}{132.398}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{97.600}{132.399}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{97.600}{132.399}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{149.980}{132.399}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{149.980}{132.399}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.740}{125.018}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.740}{125.018}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{83.020}{125.019}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{83.020}{125.019}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{136.240}{125.019}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{136.240}{125.019}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{187.720}{125.019}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{187.720}{125.019}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{122.499}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{122.499}{L}%
+  \bookrun{cmmi10}{9.9626}{86.080}{122.499}{M}%
+  \bookrun{cmmi10}{9.9626}{139.240}{122.499}{N}%
+  \bookrun{cmr10}{9.9626}{190.720}{122.499}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{42.520}{120.999}{i}%
+  \bookrun{cmr7}{6.9739}{45.340}{120.999}{\char43{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{95.740}{120.999}{i}%
+  \bookrun{cmr7}{6.9739}{98.560}{120.999}{\char43{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{147.220}{120.999}{i}%
+  \bookrun{cmr7}{6.9739}{150.040}{120.999}{\char43{}\char49{}}%
+  \bookrun{xycmat10}{9.9626}{45.880}{93.639}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{45.880}{93.639}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{97.600}{93.639}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{97.600}{93.639}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{149.980}{93.639}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{149.980}{93.639}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{37.780}{86.259}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{37.780}{86.259}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{88.060}{86.259}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{88.060}{86.259}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{141.280}{86.259}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{141.280}{86.259}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{187.720}{86.259}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{187.720}{86.259}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{83.799}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{40.840}{83.799}{L}%
+  \bookrun{cmmi10}{9.9626}{91.120}{83.799}{M}%
+  \bookrun{cmmi10}{9.9626}{144.340}{83.799}{N}%
+  \bookrun{cmr10}{9.9626}{190.720}{83.799}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{47.620}{82.299}{i}%
+  \bookrun{cmmi7}{6.9739}{100.780}{82.299}{i}%
+  \bookrun{cmmi7}{6.9739}{152.320}{82.299}{i}%
+  \bookrun{xycmat10}{9.9626}{45.880}{54.939}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{45.880}{54.939}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{97.600}{54.939}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{97.600}{54.939}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{149.980}{54.939}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{149.980}{54.939}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{32.680}{47.559}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{47.559}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{82.960}{47.559}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{82.960}{47.559}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{136.180}{47.559}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{136.180}{47.559}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{187.720}{47.559}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{187.720}{47.559}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{45.039}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{35.740}{45.039}{L}%
+  \bookrun{cmmi10}{9.9626}{86.020}{45.039}{M}%
+  \bookrun{cmmi10}{9.9626}{139.240}{45.039}{N}%
+  \bookrun{cmr10}{9.9626}{190.720}{45.039}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{42.520}{43.539}{i}%
+  \bookrun{cmsy7}{6.9739}{45.340}{43.539}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{51.581}{43.539}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{95.680}{43.539}{i}%
+  \bookrun{cmsy7}{6.9739}{98.500}{43.539}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{104.740}{43.539}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{147.220}{43.539}{i}%
+  \bookrun{cmsy7}{6.9739}{150.040}{43.539}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{156.281}{43.539}{\char49{}}%
+  \bookrun{xycmat10}{9.9626}{45.880}{21.039}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{45.880}{21.039}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{97.600}{21.039}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{97.600}{21.039}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{149.980}{21.039}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{149.980}{21.039}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{44.501}{10.959}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.221}{10.959}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{148.600}{10.959}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{44.501}{6.999}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.221}{6.999}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{148.600}{6.999}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{44.501}{2.979}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.221}{2.979}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{148.600}{2.979}{\char46{}}%
+  \bookpath{draw=none,fill=black!87.20}{(45.640,161.619) rectangle (46.060,132.399);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.420,161.619) rectangle (97.840,132.399);}%
+  \bookpath{draw=none,fill=black!87.20}{(149.800,161.619) rectangle (150.220,132.399);}%
+  \bookpath{draw=none,fill=black!87.20}{(112.180,124.839) -- (136.240,124.839)  -- (136.240,125.259)  -- (112.180,125.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,125.259) rectangle (32.740,124.839);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.020,125.259) rectangle (83.080,124.839);}%
+  \bookpath{draw=none,fill=black!87.20}{(163.720,125.259) rectangle (187.720,124.839);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.640,117.159) rectangle (46.060,93.639);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.420,117.159) rectangle (97.840,93.639);}%
+  \bookpath{draw=none,fill=black!87.20}{(149.800,117.159) rectangle (150.220,93.639);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,86.499) rectangle (37.780,86.079);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.980,86.499) rectangle (88.120,86.079);}%
+  \bookpath{draw=none,fill=black!87.20}{(107.140,86.499) rectangle (141.280,86.079);}%
+  \bookpath{draw=none,fill=black!87.20}{(158.680,86.499) rectangle (187.720,86.079);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.640,79.299) rectangle (46.060,54.939);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.420,79.299) rectangle (97.840,54.939);}%
+  \bookpath{draw=none,fill=black!87.20}{(149.800,79.299) rectangle (150.220,54.939);}%
+  \bookpath{draw=none,fill=black!87.20}{(112.240,47.379) -- (136.180,47.379)  -- (136.180,47.799)  -- (112.240,47.799);}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,47.799) rectangle (32.680,47.379);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.080,47.799) rectangle (83.020,47.379);}%
+  \bookpath{draw=none,fill=black!87.20}{(163.780,47.799) rectangle (187.720,47.379);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.640,39.699) rectangle (46.060,21.039);}%
+  \bookpath{draw=none,fill=black!87.20}{(97.420,39.699) rectangle (97.840,21.039);}%
+  \bookpath{draw=none,fill=black!87.20}{(149.800,39.699) rectangle (150.220,21.039);}%
+}
+\]
+in which the central column is a complex and every row is exact. Prove that the
+left and right columns are also complexes. Prove that if any two of the columns
+are exact, so is the third. (The first part is straightforward. The second part
+will take you a couple of minutes now due to the needed diagram chases, and a
+couple of seconds later, once you learn about the long exact (co)homology sequence
+in $\mathsection$IX.3.3.) [IX.3.12]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

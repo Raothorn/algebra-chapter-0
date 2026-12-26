@@ -1,0 +1,1174 @@
+% !TeX root = ../../main.tex
+
+\subsection{Double complexes}
+
+% Source: Aluffi, Chapter IX, Exercise 8.1; book page(s) 677.
+\begin{exercise}[8.1]
+$\triangleright$ Let $\mathsf{A},\allowbreak \mathsf{B}$ be abelian categories, let $A^{\bullet }$ be an exact complex in $\mathsf{C}(\mathsf{A}),\allowbreak $ and
+let $\mathscr{F}$ be a right-exact functor $\mathsf{A}\rightarrow \mathsf{B}.$ Let $K^{i}$ be the kernel of $d^{i}_{A}.$ Prove that
+\[
+\bookbox{278.959}{31.089}{19.739}{%
+  \bookrun{cmmi7}{6.9739}{90.820}{23.859}{i}%
+  \bookrun{cmsy7}{6.9739}{133.960}{23.859}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{200.020}{23.859}{i}%
+  \bookrun{cmr7}{6.9739}{202.840}{23.859}{\char43{}\char49{}}%
+  \bookrun{cmmi7}{6.9739}{254.440}{23.859}{i}%
+  \bookrun{cmr7}{6.9739}{257.260}{23.859}{\char43{}\char49{}}%
+  \bookrun{cmsy10}{9.9626}{148.900}{22.419}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{81.761}{19.779}{H}%
+  \bookrun{cmr10}{9.9626}{94.180}{19.779}{\char40{}}%
+  \bookrun{cmss10}{9.9626}{98.080}{19.779}{C}%
+  \bookrun{cmr10}{9.9626}{104.440}{19.779}{\char40{}}%
+  \bookrun{rsfs10}{9.9626}{108.341}{19.779}{F}%
+  \bookrun{cmr10}{9.9626}{118.661}{19.779}{\char41{}\char40{}}%
+  \bookrun{cmmi10}{9.9626}{126.460}{19.779}{A}%
+  \bookrun{cmr10}{9.9626}{138.340}{19.779}{\char41{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{159.400}{19.779}{k}%
+  \bookrun{cmr10}{9.9626}{164.380}{19.779}{er\char40{}}%
+  \bookrun{rsfs10}{9.9626}{176.620}{19.779}{F}%
+  \bookrun{cmr10}{9.9626}{186.940}{19.779}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{190.841}{19.779}{K}%
+  \bookrun{cmr10}{9.9626}{213.340}{19.779}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{219.940}{19.779}{\char33{}}%
+  \bookrun{rsfs10}{9.9626}{232.720}{19.779}{F}%
+  \bookrun{cmr10}{9.9626}{243.040}{19.779}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{246.941}{19.779}{A}%
+  \bookrun{cmr10}{9.9626}{267.700}{19.779}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{275.499}{19.779}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{148.900}{19.239}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char56{}\char46{}\char49{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.2; book page(s) 677.
+\begin{exercise}[8.2]
+Let $M$ be an object of an abelian category $\mathsf{A}$ with enough projectives, and let
+$\mathscr{F}:\mathsf{A}\rightarrow \mathsf{B}$ be an additive functor. Let $A^{\bullet }$ be an $\mathscr{F}$-acyclic resolution of $M,\allowbreak $ and
+let $J^{i}:=\mathrm{im}d^{i}_{A}.$ Prove that
+\[
+\bookbox{106.185}{15.159}{3.749}{%
+  \bookrun{cmsy7}{6.9739}{82.060}{7.929}{\char0{}}%
+  \bookrun{cmmi7}{6.9739}{88.301}{7.929}{i}%
+  \bookrun{cmr7}{6.9739}{91.121}{7.929}{\char43{}\char49{}}%
+  \bookrun{cmsy10}{9.9626}{40.959}{6.489}{\char24{}}%
+  \bookrun{cmss10}{9.9626}{0.700}{3.789}{L}%
+  \bookrun{rsfs10}{9.9626}{9.400}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{19.720}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{23.620}{3.789}{M}%
+  \bookrun{cmr10}{9.9626}{34.360}{3.789}{\char41{}}%
+  \bookrun{cmss10}{9.9626}{51.459}{3.789}{L}%
+  \bookrun{rsfs10}{9.9626}{61.360}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{71.680}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{75.580}{3.789}{J}%
+  \bookrun{cmr10}{9.9626}{101.620}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{40.959}{3.309}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{6.100}{2.289}{i}%
+  \bookrun{cmr7}{6.9739}{56.860}{2.289}{\char49{}}%
+}
+\]
+
+for all $i>1.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.3; book page(s) 677.
+\begin{exercise}[8.3]
+$\triangleright$ Verify carefully that \bookbox{58.579}{12.182}{3.829}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.790}{d}%
+  \bookrun{cmsy6}{5.9776}{18.217}{3.789}{\char14{}}%
+  \bookrun{cmmi10}{9.9626}{23.738}{3.789}{d}%
+  \bookrun{cmr10}{9.9626}{42.337}{3.789}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{52.898}{3.789}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{5.857}{2.289}{tot}%
+  \bookrun{cmr7}{6.9739}{28.897}{2.289}{tot}%
+} (cf. Claim $8.7).[\mathsection 8.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.4; book page(s) 677.
+\begin{exercise}[8.4]
+\[
+\bookbox{360.043}{25.916}{5.343}{%
+  \bookrun{cmmi10}{9.9626}{24.640}{17.524}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{34.901}{17.524}{W}%
+  \bookrun{cmr10}{9.9626}{44.320}{17.524}{e}%
+  \bookrun{cmr10}{9.9626}{53.980}{17.524}{ha}%
+  \bookrun{cmr10}{9.9626}{64.192}{17.524}{v}%
+  \bookrun{cmr10}{9.9626}{69.172}{17.524}{e}%
+  \bookrun{cmr10}{9.9626}{78.892}{17.524}{obtained}%
+  \bookrun{cmr10}{9.9626}{121.776}{17.524}{a}%
+  \bookrun{cmr10}{9.9626}{132.037}{17.524}{double}%
+  \bookrun{cmr10}{9.9626}{166.085}{17.524}{complex}%
+  \bookrun{cmr10}{9.9626}{207.088}{17.524}{from}%
+  \bookrun{cmr10}{9.9626}{232.570}{17.524}{a}%
+  \bookrun{cmr10}{9.9626}{242.769}{17.524}{comm}%
+  \bookrun{cmr10}{9.9626}{268.474}{17.524}{utativ}%
+  \bookrun{cmr10}{9.9626}{294.454}{17.524}{e}%
+  \bookrun{cmr10}{9.9626}{304.175}{17.524}{arra}%
+  \bookrun{cmr10}{9.9626}{321.633}{17.524}{y}%
+  \bookrun{cmr10}{9.9626}{332.194}{17.524}{of}%
+  \bookrun{cmr10}{9.9626}{345.514}{17.524}{ob\char45{}}%
+  \bookrun{cmsy7}{6.9739}{124.300}{10.084}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{128.380}{10.084}{\char59{}}%
+  \bookrun{cmsy7}{6.9739}{130.721}{10.084}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{34.180}{8.944}{i\char59{}j}%
+  \bookrun{cmsy7}{6.9739}{146.380}{8.944}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{150.460}{8.944}{\char59{}}%
+  \bookrun{cmsy7}{6.9739}{152.801}{8.944}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.344}{jects}%
+  \bookrun{cmmi10}{9.9626}{23.441}{5.344}{M}%
+  \bookrun{cmr10}{9.9626}{46.600}{5.344}{and}%
+  \bookrun{cmr10}{9.9626}{65.706}{5.344}{di\char11{}eren}%
+  \bookrun{cmr10}{9.9626}{97.797}{5.344}{tials}%
+  \bookrun{cmmi10}{9.9626}{119.141}{5.344}{d}%
+  \bookrun{cmr10}{9.9626}{135.400}{5.344}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{141.220}{5.344}{d}%
+  \bookrun{cmr10}{9.9626}{160.480}{5.344}{b}%
+  \bookrun{cmr10}{9.9626}{165.700}{5.344}{y}%
+  \bookrun{cmr10}{9.9626}{174.040}{5.344}{\char96{}c}%
+  \bookrun{cmr10}{9.9626}{180.937}{5.344}{hanging}%
+  \bookrun{cmr10}{9.9626}{218.329}{5.344}{the}%
+  \bookrun{cmr10}{9.9626}{235.195}{5.344}{signs}%
+  \bookrun{cmr10}{9.9626}{259.399}{5.344}{of}%
+  \bookrun{cmr10}{9.9626}{270.499}{5.344}{ev}%
+  \bookrun{cmr10}{9.9626}{279.920}{5.344}{ery}%
+  \bookrun{cmr10}{9.9626}{296.532}{5.344}{other}%
+  \bookrun{cmr10}{9.9626}{322.220}{5.344}{column\char39{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{146.380}{2.823}{v}%
+  \bookrun{cmmi7}{6.9739}{124.300}{2.283}{h}%
+}
+\]
+Prove that changing the sign of every other \textit{row} leads to an isomorphic double complex. (In particular, the cohomology of the total complex is essentially unaffected
+by flipping the original array.) $[\mathsection 8.2,\allowbreak \mathsection 8.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.5; book page(s) 678.
+\begin{exercise}[8.5]
+$\triangleright$ With notation as in Example $8.8,\allowbreak $ prove that the $i$-th cohomology of the
+total complex of $\mathrm{Ho}\mathrm{m}_{\mathsf{A}}(L^{\bullet },\allowbreak M^{\bullet })$ is isomorphic to $\mathrm{Ho}\mathrm{m}_{\mathsf{K}(\mathsf{A})}(L^{\bullet },\allowbreak M^{\bullet }[i]).$ (Warning:
+These isomorphisms require careful sign adjustments.) $[\mathsection 8.2,\allowbreak \mathsection 8.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.6; book page(s) 678.
+\begin{exercise}[8.6]
+$\triangleright$ Let $M^{\bullet ,\allowbreak \bullet }$ be a double complex on an abelian category $\mathsf{A},\allowbreak $ such that (for
+example) $M^{i,\allowbreak j}=0$ for $i,\allowbreak j>0.$ Prove that $H^{k}(TC(M)^{\bullet })=0$ if the rows (or the
+columns) of $M^{\bullet ,\allowbreak \bullet }$ are exact at all $M^{i,\allowbreak j}$ with $i+j=k.[\mathsection 8.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.7; book page(s) 678.
+\begin{exercise}[8.7]
+$\triangleright$ Prove Claim $8.11.[\mathsection 8.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.8; book page(s) 678.
+\begin{exercise}[8.8]
+$\neg$ Let $\mathsf{A},\allowbreak \mathsf{B},\allowbreak \mathsf{C}$ be abelian categories, and let $\mathscr{F}:\mathsf{A}\rightarrow \mathsf{B},\allowbreak \mathscr{G}:\mathsf{B}\rightarrow \mathsf{C}$ be additive
+functors. Assume that $\mathsf{A}$ and $\mathsf{B}$ have enough projectives, that $\mathscr{F}$ sends projectives
+of $\mathsf{A}$ to $\mathscr{G}$ -acyclic objects of $\mathsf{B},\allowbreak $ and that $\mathscr{G}$ is right-exact.
+Let $A$ be an object of $\mathsf{A},\allowbreak $ and let $M^{\bullet }:\cdot \cdot \cdot \rightarrow M^{-2}\rightarrow M^{-1}\rightarrow M^{0}\rightarrow 0$ be
+\[
+\bookbox{360.048}{90.858}{80.879}{%
+  \bookrun{cmsy7}{6.9739}{160.360}{84.579}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{80.919}{a}%
+  \bookrun{cmr10}{9.9626}{9.881}{80.919}{pro}%
+  \bookrun{cmr10}{9.9626}{24.824}{80.919}{jectiv}%
+  \bookrun{cmr10}{9.9626}{48.350}{80.919}{e}%
+  \bookrun{cmr10}{9.9626}{57.050}{80.919}{resolution}%
+  \bookrun{cmr10}{9.9626}{104.012}{80.919}{of}%
+  \bookrun{cmmi10}{9.9626}{116.322}{80.919}{A}%
+  \bookrun{cmr10}{9.9626}{123.822}{80.919}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{133.782}{80.919}{Let}%
+  \bookrun{cmmi10}{9.9626}{152.562}{80.919}{P}%
+  \bookrun{cmr10}{9.9626}{183.400}{80.919}{be}%
+  \bookrun{cmr10}{9.9626}{197.860}{80.919}{a}%
+  \bookrun{cmr10}{9.9626}{207.100}{80.919}{Cartan\char45{}Eilen}%
+  \bookrun{cmr10}{9.9626}{262.828}{80.919}{berg}%
+  \bookrun{cmr10}{9.9626}{286.211}{80.919}{resolution}%
+  \bookrun{cmr10}{9.9626}{333.193}{80.919}{of}%
+  \bookrun{cmr10}{9.9626}{345.493}{80.919}{the}%
+  \bookrun{cmsy5}{4.9813}{174.520}{80.079}{\char15{}}%
+  \bookrun{rsfs10}{6.9739}{158.980}{78.099}{F}%
+  \bookrun{cmmi7}{6.9739}{166.180}{78.099}{M}%
+  \bookrun{cmsy7}{6.9739}{60.760}{72.339}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{68.739}{complex}%
+  \bookrun{rsfs10}{9.9626}{39.701}{68.739}{F}%
+  \bookrun{cmmi10}{9.9626}{50.022}{68.739}{M}%
+  \bookrun{cmr10}{9.9626}{68.620}{68.739}{\char40{}as}%
+  \bookrun{cmr10}{9.9626}{84.733}{68.739}{constructed}%
+  \bookrun{cmr10}{9.9626}{138.458}{68.739}{in}%
+  \bookrun{cmr10}{9.9626}{150.040}{68.739}{Corollary}%
+  \bookrun{cmr10}{9.9626}{194.269}{68.739}{\char55{}\char46{}\char57{}\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{218.069}{68.739}{Consider}%
+  \bookrun{cmr10}{9.9626}{259.695}{68.739}{the}%
+  \bookrun{cmr10}{9.9626}{276.867}{68.739}{complex}%
+  \bookrun{cmsy7}{6.9739}{104.620}{53.559}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{181.900}{53.559}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{259.180}{53.559}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{82.061}{52.479}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{82.061}{52.479}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{159.340}{52.478}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{159.340}{52.478}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{236.620}{52.478}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{236.620}{52.478}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{308.500}{52.478}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{308.500}{52.478}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{49.959}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{4.600}{49.959}{\char121{}}%
+  \bookrun{cmr10}{9.9626}{9.041}{49.959}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{43.480}{49.959}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{47.921}{49.959}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{52.361}{49.959}{\char1{}}%
+  \bookrun{rsfs10}{9.9626}{85.120}{49.959}{G}%
+  \bookrun{cmr10}{9.9626}{92.920}{49.959}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{96.820}{49.959}{P}%
+  \bookrun{cmr10}{9.9626}{128.500}{49.959}{\char41{}}%
+  \bookrun{rsfs10}{9.9626}{162.400}{49.959}{G}%
+  \bookrun{cmr10}{9.9626}{170.200}{49.959}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{174.100}{49.959}{P}%
+  \bookrun{cmr10}{9.9626}{205.780}{49.959}{\char41{}}%
+  \bookrun{rsfs10}{9.9626}{239.680}{49.959}{G}%
+  \bookrun{cmr10}{9.9626}{247.480}{49.959}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{251.380}{49.959}{P}%
+  \bookrun{cmr10}{9.9626}{277.660}{49.959}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{311.560}{49.959}{\char48{}}%
+  \bookrun{cmr5}{4.9813}{273.340}{48.759}{\char48{}}%
+  \bookrun{cmsy5}{4.9813}{118.780}{48.639}{\char0{}}%
+  \bookrun{cmr5}{4.9813}{124.179}{48.639}{\char50{}}%
+  \bookrun{cmsy5}{4.9813}{196.060}{48.639}{\char0{}}%
+  \bookrun{cmr5}{4.9813}{201.459}{48.639}{\char49{}}%
+  \bookrun{rsfs10}{6.9739}{257.800}{46.779}{F}%
+  \bookrun{cmmi7}{6.9739}{265.000}{46.779}{M}%
+  \bookrun{rsfs10}{6.9739}{103.240}{46.659}{F}%
+  \bookrun{cmmi7}{6.9739}{110.440}{46.659}{M}%
+  \bookrun{rsfs10}{6.9739}{180.520}{46.659}{F}%
+  \bookrun{cmmi7}{6.9739}{187.720}{46.659}{M}%
+  \bookrun{cmsy7}{6.9739}{125.800}{34.479}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{208.600}{34.479}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{30.879}{obtained}%
+  \bookrun{cmr10}{9.9626}{41.312}{30.879}{b}%
+  \bookrun{cmr10}{9.9626}{46.532}{30.879}{y}%
+  \bookrun{cmr10}{9.9626}{54.872}{30.879}{applying}%
+  \bookrun{rsfs10}{9.9626}{95.262}{30.879}{G}%
+  \bookrun{cmr10}{9.9626}{106.122}{30.879}{to}%
+  \bookrun{cmmi10}{9.9626}{118.003}{30.879}{P}%
+  \bookrun{cmr10}{9.9626}{144.580}{30.879}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{151.660}{30.879}{Finally}%
+  \bookrun{cmr10}{9.9626}{181.385}{30.879}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{187.325}{30.879}{let}%
+  \bookrun{cmmi10}{9.9626}{201.401}{30.879}{T}%
+  \bookrun{cmr10}{9.9626}{216.220}{30.879}{be}%
+  \bookrun{cmr10}{9.9626}{229.480}{30.879}{the}%
+  \bookrun{cmr10}{9.9626}{246.317}{30.879}{total}%
+  \bookrun{cmr10}{9.9626}{269.809}{30.879}{complex}%
+  \bookrun{cmr10}{9.9626}{308.511}{30.879}{correspond\char45{}}%
+  \bookrun{cmsy5}{4.9813}{139.960}{29.979}{\char15{}}%
+  \bookrun{rsfs10}{6.9739}{124.420}{27.999}{F}%
+  \bookrun{cmmi7}{6.9739}{131.620}{27.999}{M}%
+  \bookrun{cmr10}{9.9626}{0.701}{18.639}{ing}%
+  \bookrun{cmr10}{9.9626}{17.261}{18.639}{to}%
+  \bookrun{cmr10}{9.9626}{29.441}{18.639}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{33.342}{18.639}{\char121{}}%
+  \bookrun{cmr10}{9.9626}{37.782}{18.639}{\char41{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{121.060}{7.899}{n}%
+  \bookrun{cmmi7}{6.9739}{77.380}{7.059}{n}%
+  \bookrun{cmsy7}{6.9739}{93.940}{7.059}{\char15{}}%
+  \bookrun{cmsy10}{9.9626}{105.100}{6.159}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{18.582}{3.459}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.932}{3.459}{v}%
+  \bookrun{cmr10}{9.9626}{38.913}{3.459}{e}%
+  \bookrun{cmr10}{9.9626}{46.712}{3.459}{that}%
+  \bookrun{cmmi10}{9.9626}{68.322}{3.459}{H}%
+  \bookrun{cmr10}{9.9626}{82.840}{3.459}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{86.740}{3.459}{T}%
+  \bookrun{cmr10}{9.9626}{98.500}{3.459}{\char41{}}%
+  \bookrun{cmss10}{9.9626}{115.661}{3.459}{L}%
+  \bookrun{cmr10}{9.9626}{126.460}{3.459}{\char40{}}%
+  \bookrun{rsfs10}{9.9626}{130.360}{3.459}{G}%
+  \bookrun{cmsy10}{9.9626}{140.320}{3.459}{\char14{}}%
+  \bookrun{rsfs10}{9.9626}{147.520}{3.459}{F}%
+  \bookrun{cmr10}{9.9626}{157.840}{3.459}{\char41{}\char40{}}%
+  \bookrun{cmmi10}{9.9626}{165.640}{3.459}{A}%
+  \bookrun{cmr10}{9.9626}{173.140}{3.459}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{105.100}{2.979}{\char61{}}%
+  \bookpath{draw=none,fill=black!87.20}{(58.120,52.659) rectangle (82.060,52.239);}%
+  \bookpath{draw=none,fill=black!87.20}{(135.400,52.659) rectangle (159.340,52.239);}%
+  \bookpath{draw=none,fill=black!87.20}{(212.680,52.659) rectangle (236.620,52.239);}%
+  \bookpath{draw=none,fill=black!87.20}{(284.560,52.659) rectangle (308.500,52.239);}%
+}
+\]
+(Hint: Prove that the cohomology of each term of $(\dagger )$ is concentrated in degree $0,\allowbreak $
+and apply Theorem $8.12.)[\mathsection 7.2,\allowbreak 7.6,\allowbreak 9.10]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.9; book page(s) 678.
+\begin{exercise}[8.9]
+$\triangleright$ Prove Theorem $8.14:$ Let $M,\allowbreak N$ be modules over a commutative ring $R,\allowbreak $ and
+let $P^{\bullet }_{M},\allowbreak $ resp., $Q^{\bullet }_{N},\allowbreak $ be a projective resolution of $M,\allowbreak $ resp., an injective resolution
+of $N;$ prove that
+\[
+\bookbox{186.679}{16.054}{4.723}{%
+  \bookrun{cmmi7}{6.9739}{9.760}{8.823}{i}%
+  \bookrun{cmsy7}{6.9739}{55.960}{8.823}{\char15{}}%
+  \bookrun{cmmi7}{6.9739}{106.960}{8.823}{i}%
+  \bookrun{cmsy7}{6.9739}{167.860}{8.823}{\char15{}}%
+  \bookrun{cmsy10}{9.9626}{87.400}{7.383}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{4.743}{H}%
+  \bookrun{cmr10}{9.9626}{13.060}{4.743}{\char40{}Hom}%
+  \bookrun{cmr10}{9.9626}{44.260}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{48.160}{4.743}{P}%
+  \bookrun{cmmi10}{9.9626}{63.340}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{67.780}{4.743}{N}%
+  \bookrun{cmr10}{9.9626}{76.840}{4.743}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{97.899}{4.743}{H}%
+  \bookrun{cmr10}{9.9626}{110.320}{4.743}{\char40{}Hom}%
+  \bookrun{cmr10}{9.9626}{141.460}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{145.360}{4.743}{M}%
+  \bookrun{cmmi10}{9.9626}{155.560}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{160.000}{4.743}{Q}%
+  \bookrun{cmr10}{9.9626}{175.420}{4.743}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{183.220}{4.743}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{87.400}{4.263}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{37.720}{3.243}{R}%
+  \bookrun{cmmi7}{6.9739}{134.920}{3.243}{R}%
+  \bookrun{cmmi7}{6.9739}{54.580}{2.283}{M}%
+  \bookrun{cmmi7}{6.9739}{167.860}{2.283}{N}%
+}
+\]
+completing the justification for the definition of the $\mathrm{Ex}\mathrm{t}$ functors given in $\mathsection$VIII.6.4.
+\[
+\bookbox{24.079}{11.649}{3.019}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char56{}\char46{}\char53{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.10; book page(s) 678.
+\begin{exercise}[8.10]
+If an abelian category $\mathsf{A}$ has enough projectives and injectives, we can define
+functors $\mathrm{Ex}\mathrm{t}^{i}_{\mathsf{A}}$ as derived functors of $\mathrm{Ho}\mathrm{m}_{\mathsf{A}},\allowbreak $ by resolving either component (as we
+did in $R-\mathsf{Mo}\mathsf{d}).$
+\[
+\bookbox{360.020}{55.414}{44.969}{%
+  \bookrun{cmr7}{6.9739}{278.679}{49.329}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{18.580}{45.009}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.944}{45.009}{v}%
+  \bookrun{cmr10}{9.9626}{38.924}{45.009}{e}%
+  \bookrun{cmr10}{9.9626}{46.904}{45.009}{that}%
+  \bookrun{cmr10}{9.9626}{68.709}{45.009}{an}%
+  \bookrun{cmr10}{9.9626}{82.690}{45.009}{ob}%
+  \bookrun{cmr10}{9.9626}{93.731}{45.009}{ject}%
+  \bookrun{cmmi10}{9.9626}{113.020}{45.009}{P}%
+  \bookrun{cmr10}{9.9626}{124.300}{45.009}{of}%
+  \bookrun{cmss10}{9.9626}{135.819}{45.009}{A}%
+  \bookrun{cmr10}{9.9626}{145.959}{45.009}{is}%
+  \bookrun{cmr10}{9.9626}{156.163}{45.009}{pro}%
+  \bookrun{cmr10}{9.9626}{171.116}{45.009}{jectiv}%
+  \bookrun{cmr10}{9.9626}{194.645}{45.009}{e}%
+  \bookrun{cmr10}{9.9626}{202.565}{45.009}{if}%
+  \bookrun{cmr10}{9.9626}{211.865}{45.009}{and}%
+  \bookrun{cmr10}{9.9626}{231.439}{45.009}{only}%
+  \bookrun{cmr10}{9.9626}{253.481}{45.009}{if}%
+  \bookrun{cmr10}{9.9626}{262.785}{45.009}{Ext}%
+  \bookrun{cmr10}{9.9626}{284.139}{45.009}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{288.039}{45.009}{P}%
+  \bookrun{cmmi10}{9.9626}{294.759}{45.009}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{299.199}{45.009}{B}%
+  \bookrun{cmr10}{9.9626}{307.239}{45.009}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{314.080}{45.009}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{324.880}{45.009}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{333.400}{45.009}{for}%
+  \bookrun{cmr10}{9.9626}{348.821}{45.009}{all}%
+  \bookrun{cmss8}{6.9739}{278.679}{42.489}{A}%
+  \bookrun{cmmi7}{6.9739}{145.659}{36.909}{i}%
+  \bookrun{cmr10}{9.9626}{0.700}{32.529}{ob}%
+  \bookrun{cmr10}{9.9626}{11.756}{32.529}{jects}%
+  \bookrun{cmmi10}{9.9626}{34.780}{32.529}{B}%
+  \bookrun{cmr10}{9.9626}{46.120}{32.529}{of}%
+  \bookrun{cmss10}{9.9626}{57.521}{32.529}{A}%
+  \bookrun{cmr10}{9.9626}{64.121}{32.529}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{70.241}{32.529}{if}%
+  \bookrun{cmr10}{9.9626}{79.361}{32.529}{and}%
+  \bookrun{cmr10}{9.9626}{98.751}{32.529}{only}%
+  \bookrun{cmr10}{9.9626}{120.604}{32.529}{if}%
+  \bookrun{cmr10}{9.9626}{129.725}{32.529}{Ext}%
+  \bookrun{cmr10}{9.9626}{151.059}{32.529}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{154.959}{32.529}{P}%
+  \bookrun{cmmi10}{9.9626}{161.679}{32.529}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{166.119}{32.529}{B}%
+  \bookrun{cmr10}{9.9626}{174.159}{32.529}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{180.759}{32.529}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{191.259}{32.529}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{199.539}{32.529}{for}%
+  \bookrun{cmr10}{9.9626}{214.849}{32.529}{all}%
+  \bookrun{cmr10}{9.9626}{228.669}{32.529}{ob}%
+  \bookrun{cmr10}{9.9626}{239.709}{32.529}{jects}%
+  \bookrun{cmmi10}{9.9626}{262.720}{32.529}{B}%
+  \bookrun{cmr10}{9.9626}{274.120}{32.529}{of}%
+  \bookrun{cmss10}{9.9626}{285.460}{32.529}{A}%
+  \bookrun{cmr10}{9.9626}{295.420}{32.529}{and}%
+  \bookrun{cmr10}{9.9626}{314.804}{32.529}{all}%
+  \bookrun{cmmi10}{9.9626}{328.660}{32.529}{i}%
+  \bookrun{cmsy10}{9.9626}{334.840}{32.529}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{345.340}{32.529}{\char49{}\char46{}}%
+  \bookrun{cmss8}{6.9739}{145.659}{30.069}{A}%
+  \bookrun{cmr7}{6.9739}{276.339}{21.549}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{18.579}{17.229}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.944}{17.229}{v}%
+  \bookrun{cmr10}{9.9626}{38.924}{17.229}{e}%
+  \bookrun{cmr10}{9.9626}{47.204}{17.229}{that}%
+  \bookrun{cmr10}{9.9626}{69.369}{17.229}{an}%
+  \bookrun{cmr10}{9.9626}{83.709}{17.229}{ob}%
+  \bookrun{cmr10}{9.9626}{94.749}{17.229}{ject}%
+  \bookrun{cmmi10}{9.9626}{114.340}{17.229}{Q}%
+  \bookrun{cmr10}{9.9626}{126.040}{17.229}{of}%
+  \bookrun{cmss10}{9.9626}{137.859}{17.229}{A}%
+  \bookrun{cmr10}{9.9626}{148.299}{17.229}{is}%
+  \bookrun{cmr10}{9.9626}{158.863}{17.229}{injectiv}%
+  \bookrun{cmr10}{9.9626}{190.670}{17.229}{e}%
+  \bookrun{cmr10}{9.9626}{198.890}{17.229}{if}%
+  \bookrun{cmr10}{9.9626}{208.490}{17.229}{and}%
+  \bookrun{cmr10}{9.9626}{228.423}{17.229}{only}%
+  \bookrun{cmr10}{9.9626}{250.766}{17.229}{if}%
+  \bookrun{cmr10}{9.9626}{260.429}{17.229}{Ext}%
+  \bookrun{cmr10}{9.9626}{281.799}{17.229}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{285.699}{17.229}{A\char59{}}%
+  \bookrun{cmmi10}{9.9626}{297.639}{17.229}{Q}%
+  \bookrun{cmr10}{9.9626}{305.499}{17.229}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{312.879}{17.229}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{324.279}{17.229}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{333.040}{17.229}{for}%
+  \bookrun{cmr10}{9.9626}{348.820}{17.229}{all}%
+  \bookrun{cmss8}{6.9739}{276.339}{14.769}{A}%
+  \bookrun{cmmi7}{6.9739}{145.059}{9.129}{i}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.749}{ob}%
+  \bookrun{cmr10}{9.9626}{11.757}{4.749}{jects}%
+  \bookrun{cmmi10}{9.9626}{34.780}{4.749}{A}%
+  \bookrun{cmr10}{9.9626}{45.581}{4.749}{of}%
+  \bookrun{cmss10}{9.9626}{56.921}{4.749}{A}%
+  \bookrun{cmr10}{9.9626}{63.521}{4.749}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{69.641}{4.749}{if}%
+  \bookrun{cmr10}{9.9626}{78.761}{4.749}{and}%
+  \bookrun{cmr10}{9.9626}{98.151}{4.749}{only}%
+  \bookrun{cmr10}{9.9626}{120.004}{4.749}{if}%
+  \bookrun{cmr10}{9.9626}{129.185}{4.749}{Ext}%
+  \bookrun{cmr10}{9.9626}{150.459}{4.749}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{154.359}{4.749}{A\char59{}}%
+  \bookrun{cmmi10}{9.9626}{166.299}{4.749}{Q}%
+  \bookrun{cmr10}{9.9626}{174.159}{4.749}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{180.759}{4.749}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{191.320}{4.749}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{199.599}{4.749}{for}%
+  \bookrun{cmr10}{9.9626}{214.850}{4.749}{all}%
+  \bookrun{cmr10}{9.9626}{228.729}{4.749}{ob}%
+  \bookrun{cmr10}{9.9626}{239.770}{4.749}{jects}%
+  \bookrun{cmmi10}{9.9626}{262.779}{4.749}{A}%
+  \bookrun{cmr10}{9.9626}{273.580}{4.749}{of}%
+  \bookrun{cmss10}{9.9626}{284.920}{4.749}{A}%
+  \bookrun{cmr10}{9.9626}{294.880}{4.749}{and}%
+  \bookrun{cmr10}{9.9626}{314.264}{4.749}{all}%
+  \bookrun{cmmi10}{9.9626}{328.060}{4.749}{i}%
+  \bookrun{cmsy10}{9.9626}{334.300}{4.749}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{344.800}{4.749}{\char49{}\char46{}}%
+  \bookrun{cmss8}{6.9739}{145.059}{2.289}{A}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.11; book page(s) 678, 679.
+\begin{exercise}[8.11]
+$\neg$ Let $\mathsf{A}$ be an abelian category with enough injectives and projectives. The
+\textit{projective} \textit{dimension} of an object $A$ of $\mathsf{A}$ is the minimum number $d=$ pd($A)$ such
+that there exists a projective resolution
+\[
+\bookbox{257.059}{12.918}{3.019}{%
+  \bookrun{cmsy7}{6.9739}{46.119}{6.639}{\char0{}}%
+  \bookrun{cmmi7}{6.9739}{52.359}{6.639}{d}%
+  \bookrun{cmsy7}{6.9739}{90.819}{6.639}{\char0{}}%
+  \bookrun{cmmi7}{6.9739}{97.059}{6.639}{d}%
+  \bookrun{cmr7}{6.9739}{101.200}{6.639}{\char43{}\char49{}}%
+  \bookrun{cmr7}{6.9739}{183.219}{6.639}{\char48{}}%
+  \bookrun{xycmat10}{9.9626}{35.320}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{35.320}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{79.959}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{79.959}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{134.739}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{134.739}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{172.359}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{172.359}{5.498}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{210.639}{5.499}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{210.639}{5.499}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{241.659}{5.498}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{241.659}{5.498}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.140}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.581}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{38.319}{2.979}{P}%
+  \bookrun{cmmi10}{9.9626}{83.019}{2.979}{P}%
+  \bookrun{cmsy10}{9.9626}{137.799}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{142.239}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{146.680}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{175.419}{2.979}{P}%
+  \bookrun{cmr10}{9.9626}{213.699}{2.979}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{244.719}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{249.159}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{253.600}{2.979}{\char1{}}%
+  \bookpath{draw=none,fill=black!87.20}{(15.339,5.739) rectangle (35.319,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.039,5.739) rectangle (80.019,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(114.819,5.739) rectangle (134.799,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(152.439,5.319) -- (172.419,5.319)  -- (172.419,5.739)  -- (152.439,5.739);}%
+  \bookpath{draw=none,fill=black!87.20}{(190.719,5.739) rectangle (210.699,5.319);}%
+  \bookpath{draw=none,fill=black!87.20}{(221.739,5.739) rectangle (241.719,5.319);}%
+}
+\]
+
+of $A,\allowbreak $ if this number exists, or $\infty$ if $A$ has no finite projective resolution. Prove that
+the following are equivalent:
+
+(i) pd($A)\leq d.$
+
+(ii) If $0\rightarrow K\rightarrow P^{-d+1}\rightarrow \cdot \cdot \cdot \rightarrow P^{0}\rightarrow 0$ is a resolution of $A$ and all $P^{i}$ are
+projective, then $K$ is also projective.
+(iii) $\mathrm{Ex}\mathrm{t}^{n}(A,\allowbreak B)=0$ for all objects $B$ and all $n>d.$
+(iv) $\mathrm{Ex}\mathrm{t}^{d+1}(A,\allowbreak B)=0$ for all objects $B.$
+
+(Hint: (ii) \bookbox{17.437}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{6.774}{2.979}{\char41{}}%
+} (i) \bookbox{17.422}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{6.759}{2.979}{\char41{}}%
+} (iii) \bookbox{17.430}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{6.767}{2.979}{\char41{}}%
+} (iv) \bookbox{17.416}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{6.753}{2.979}{\char41{}}%
+} (ii). For the last implication, use
+`dimension shifting': adapt Exercise $7.12.)[8.12,\allowbreak 8.13]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.12; book page(s) 679.
+\begin{exercise}[8.12]
+$\neg$ Let $\mathsf{A}$ be an abelian category with enough injectives and projectives. The
+\textit{injective} \textit{dimension} of an object $B$ of $\mathsf{A}$ is the minimum number $d=$ id($B)$ such
+that there exists an injective resolution
+\[
+\bookbox{276.018}{12.858}{5.399}{%
+  \bookrun{cmr7}{6.9739}{77.198}{6.579}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{153.218}{6.579}{d}%
+  \bookrun{cmsy7}{6.9739}{157.358}{6.579}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{163.599}{6.579}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{201.998}{6.579}{d}%
+  \bookrun{xycmat10}{9.9626}{35.320}{5.438}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{35.320}{5.438}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{66.278}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{66.278}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{104.678}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{104.678}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{142.298}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{142.298}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{191.078}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{191.078}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{229.598}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{229.598}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{260.618}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{260.618}{5.439}{\char47{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.978}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{5.140}{2.978}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{9.581}{2.978}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{38.318}{2.979}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{69.338}{2.979}{Q}%
+  \bookrun{cmsy10}{9.9626}{107.738}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{112.178}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{116.618}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{145.358}{2.979}{Q}%
+  \bookrun{cmmi10}{9.9626}{194.138}{2.979}{Q}%
+  \bookrun{cmr10}{9.9626}{232.658}{2.979}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{263.678}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{268.118}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{272.558}{2.979}{\char1{}}%
+  \bookpath{draw=none,fill=black!87.20}{(15.398,5.679) rectangle (35.378,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.358,5.679) rectangle (66.338,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.758,5.679) rectangle (104.738,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(122.378,5.679) rectangle (142.358,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(171.158,5.679) rectangle (191.138,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(209.678,5.679) rectangle (229.658,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(240.698,5.679) rectangle (260.678,5.259);}%
+}
+\]
+
+of $B,\allowbreak $ if this number exists, or $\infty$ if $B$ has no finite injective resolution. Prove that
+the following are equivalent:
+
+(i) id($B)\leq d.$
+(ii) If $0\rightarrow Q^{0}\rightarrow \cdot \cdot \cdot \rightarrow Q^{d-1}\rightarrow C\rightarrow 0$ is a resolution of $B$ and all $Q^{i}$ are
+injective, then $C$ is also injective.
+(iii) $\mathrm{Ex}\mathrm{t}^{n}(A,\allowbreak B)=0$ for all objects $A$ and all $n>d.$
+(iv) $\mathrm{Ex}\mathrm{t}^{d+1}(A,\allowbreak B)=0$ for all objects $A.$
+
+(See Exercise $8.11.)[8.13]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.13; book page(s) 679.
+\begin{exercise}[8.13]
+(See Exercises $8.11$ and $8.12.)$ Let $\mathsf{A}$ be an abelian category with enough
+injectives and projectives. Prove that the supremum of pd($A),\allowbreak A\in$ Obj($\mathsf{A}),\allowbreak $ equals
+the supremum of id($B),\allowbreak B\in$ Obj($\mathsf{A}),\allowbreak $ and give an $\mathrm{Ex}\mathrm{t}$ interpretation for this number.
+This is called the \textit{global} \textit{dimension} of $\mathsf{A}.$ If $R$ is a ring, the global dimension of $R$
+is the global dimension of $R-\mathsf{Mo}\mathsf{d}.$ This invariant is of fundamental importance in
+commutative algebra. The relation between this number and the Krull dimension
+of $R$ is subtle and important.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 8.14; book page(s) 679, 680.
+\begin{exercise}[8.14]
+$\triangleright$ Let $\mathsf{A},\allowbreak \mathsf{B},\allowbreak \mathsf{C}$ be categories. A \textit{bifunctor} $\mathscr{F}:\mathsf{A}\times \mathsf{B}\rightarrow \mathsf{C}$ is an assignment of
+an object $\mathscr{F}(A,\allowbreak B)$ of $\mathsf{C}$ for every object $A$ of $\mathsf{A}$ and $B$ of $\mathsf{B},\allowbreak $ such that for all objects
+\[
+\bookbox{360.048}{13.534}{3.743}{%
+  \bookrun{cmmi7}{6.9739}{80.623}{7.443}{A}%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.781}{A}%
+  \bookrun{cmr10}{9.9626}{11.260}{3.781}{in}%
+  \bookrun{cmss10}{9.9626}{22.661}{3.781}{A}%
+  \bookrun{cmr10}{9.9626}{29.261}{3.781}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{35.200}{3.781}{B}%
+  \bookrun{cmr10}{9.9626}{46.361}{3.781}{in}%
+  \bookrun{cmss10}{9.9626}{57.761}{3.781}{B}%
+  \bookrun{cmr10}{9.9626}{64.361}{3.781}{\char44{}}%
+  \bookrun{rsfs10}{9.9626}{70.301}{3.781}{F}%
+  \bookrun{cmr10}{9.9626}{89.863}{3.783}{\char58{}\char61{}}%
+  \bookrun{rsfs10}{9.9626}{103.123}{3.783}{F}%
+  \bookrun{cmr10}{9.9626}{113.443}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{117.344}{3.783}{A\char59{}}%
+  \bookrun{cmr10}{9.9626}{134.263}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{141.223}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{151.063}{3.783}{a}%
+  \bookrun{cmr10}{9.9626}{159.103}{3.783}{\char40{}sa}%
+  \bookrun{cmr10}{9.9626}{171.578}{3.783}{y}%
+  \bookrun{cmr10}{9.9626}{176.019}{3.783}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{181.958}{3.783}{co}%
+  \bookrun{cmr10}{9.9626}{191.079}{3.783}{v}%
+  \bookrun{cmr10}{9.9626}{195.819}{3.783}{arian}%
+  \bookrun{cmr10}{9.9626}{217.665}{3.783}{t\char41{}}%
+  \bookrun{cmr10}{9.9626}{228.526}{3.783}{functor}%
+  \bookrun{cmr10}{9.9626}{262.944}{3.783}{and}%
+  \bookrun{rsfs10}{9.9626}{282.104}{3.783}{F}%
+  \bookrun{cmr10}{9.9626}{300.643}{3.783}{\char58{}\char61{}}%
+  \bookrun{rsfs10}{9.9626}{313.903}{3.783}{F}%
+  \bookrun{cmr10}{9.9626}{324.223}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{333.163}{3.783}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{337.604}{3.783}{B}%
+  \bookrun{cmr10}{9.9626}{345.643}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{352.663}{3.783}{is}%
+  \bookrun{cmmi7}{6.9739}{291.043}{2.283}{B}%
+  \bookpath{draw=none,fill=black!87.20}{(129.283,2.583) rectangle (134.443,2.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(328.123,2.583) rectangle (333.283,2.163);}%
+}
+\]
+a (say, contravariant) functor; further, for all morphisms $A_{1}\rightarrow A_{2}$ in $\mathsf{A},\allowbreak B_{1}\rightarrow B_{2}$
+in $\mathsf{B},\allowbreak $ the induced diagram
+\[
+\bookbox{120.226}{48.459}{39.749}{%
+  \bookrun{xycmat10}{9.9626}{70.060}{42.249}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{70.060}{42.249}{\char47{}}%
+  \bookrun{rsfs10}{9.9626}{0.700}{39.789}{F}%
+  \bookrun{cmr10}{9.9626}{11.020}{39.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{14.921}{39.789}{A}%
+  \bookrun{cmmi10}{9.9626}{26.800}{39.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{31.240}{39.789}{B}%
+  \bookrun{cmr10}{9.9626}{43.240}{39.789}{\char41{}}%
+  \bookrun{rsfs10}{9.9626}{73.120}{39.789}{F}%
+  \bookrun{cmr10}{9.9626}{83.440}{39.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{87.341}{39.789}{A}%
+  \bookrun{cmmi10}{9.9626}{99.220}{39.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{103.660}{39.789}{B}%
+  \bookrun{cmr10}{9.9626}{115.660}{39.789}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{22.420}{38.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{38.800}{38.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{94.840}{38.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{111.220}{38.289}{\char50{}}%
+  \bookrun{xycmat10}{9.9626}{23.920}{34.269}{\char79{}}%
+  \bookrun{xycmbt10}{9.9626}{23.920}{34.269}{\char79{}}%
+  \bookrun{xycmat10}{9.9626}{96.341}{34.269}{\char79{}}%
+  \bookrun{xycmbt10}{9.9626}{96.341}{34.269}{\char79{}}%
+  \bookrun{xycmat10}{9.9626}{70.060}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{70.060}{6.309}{\char47{}}%
+  \bookrun{rsfs10}{9.9626}{0.701}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{11.021}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{14.921}{3.789}{A}%
+  \bookrun{cmmi10}{9.9626}{26.800}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{31.240}{3.789}{B}%
+  \bookrun{cmr10}{9.9626}{43.240}{3.789}{\char41{}}%
+  \bookrun{rsfs10}{9.9626}{73.120}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{83.440}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{87.341}{3.789}{A}%
+  \bookrun{cmmi10}{9.9626}{99.220}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{103.660}{3.789}{B}%
+  \bookrun{cmr10}{9.9626}{115.660}{3.789}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{22.420}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{38.800}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{94.840}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{111.220}{2.289}{\char50{}}%
+  \bookpath{draw=none,fill=black!87.20}{(50.140,42.489) rectangle (70.120,42.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.680,34.269) rectangle (24.100,14.289);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.160,34.269) rectangle (96.580,14.289);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.140,6.489) rectangle (70.120,6.069);}%
+}
+\]
+
+is required to commute. (Arrows in this diagram should be directed according to
+the covariance of $\mathscr{F}$ in its arguments.)
+\[
+\bookbox{360.034}{24.693}{3.823}{%
+  \bookrun{cmr10}{9.9626}{18.580}{16.023}{F}%
+  \bookrun{cmr10}{9.9626}{24.219}{16.023}{or}%
+  \bookrun{cmr10}{9.9626}{36.640}{16.023}{example\char44{}}%
+  \bookrun{cmr10}{9.9626}{78.580}{16.023}{Hom}%
+  \bookrun{cmr10}{9.9626}{104.740}{16.023}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{113.740}{16.023}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{123.280}{16.023}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{130.599}{16.023}{is}%
+  \bookrun{cmr10}{9.9626}{140.739}{16.023}{a}%
+  \bookrun{cmr10}{9.9626}{149.200}{16.023}{bifunctor}%
+  \bookrun{cmr10}{9.9626}{192.184}{16.023}{in}%
+  \bookrun{cmr10}{9.9626}{203.944}{16.023}{this}%
+  \bookrun{cmr10}{9.9626}{223.516}{16.023}{sense}%
+  \bookrun{cmr10}{9.9626}{249.217}{16.023}{from}%
+  \bookrun{cmss10}{9.9626}{272.921}{16.023}{A}%
+  \bookrun{cmsy10}{9.9626}{281.861}{16.023}{\char2{}}%
+  \bookrun{cmss10}{9.9626}{291.942}{16.023}{A}%
+  \bookrun{cmr10}{9.9626}{302.022}{16.023}{to}%
+  \bookrun{cmss10}{9.9626}{314.322}{16.023}{Ab}%
+  \bookrun{cmr10}{9.9626}{326.082}{16.023}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{333.702}{16.023}{F}%
+  \bookrun{cmr10}{9.9626}{339.342}{16.023}{or}%
+  \bookrun{cmmi10}{9.9626}{351.701}{16.023}{R}%
+  \bookrun{cmss8}{6.9739}{99.340}{14.523}{A}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{a}%
+  \bookrun{cmr10}{9.9626}{8.920}{3.783}{comm}%
+  \bookrun{cmr10}{9.9626}{34.608}{3.783}{utativ}%
+  \bookrun{cmr10}{9.9626}{60.604}{3.783}{e}%
+  \bookrun{cmr10}{9.9626}{68.284}{3.783}{ring\char44{}}%
+  \bookrun{cmsy10}{9.9626}{98.741}{3.783}{\char10{}}%
+  \bookrun{cmr10}{9.9626}{123.460}{3.783}{is}%
+  \bookrun{cmr10}{9.9626}{133.425}{3.783}{a}%
+  \bookrun{cmr10}{9.9626}{141.645}{3.783}{bifunctor}%
+  \bookrun{cmmi10}{9.9626}{184.481}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{192.101}{3.783}{\char45{}}%
+  \bookrun{cmss10}{9.9626}{195.401}{3.783}{Mod}%
+  \bookrun{cmsy10}{9.9626}{216.641}{3.783}{\char2{}}%
+  \bookrun{cmmi10}{9.9626}{226.481}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{234.101}{3.783}{\char45{}}%
+  \bookrun{cmss10}{9.9626}{237.401}{3.783}{Mod}%
+  \bookrun{cmsy10}{9.9626}{259.301}{3.783}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{272.081}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{279.701}{3.783}{\char45{}}%
+  \bookrun{cmss10}{9.9626}{283.001}{3.783}{Mod}%
+  \bookrun{cmr10}{9.9626}{302.141}{3.783}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{308.201}{3.783}{co}%
+  \bookrun{cmr10}{9.9626}{317.322}{3.783}{v}%
+  \bookrun{cmr10}{9.9626}{322.062}{3.783}{arian}%
+  \bookrun{cmr10}{9.9626}{343.904}{3.783}{t}%
+  \bookrun{cmr10}{9.9626}{351.044}{3.783}{in}%
+  \bookrun{cmmi7}{6.9739}{106.480}{2.283}{R}%
+  \bookpath{draw=none,fill=black!87.20}{(108.640,14.823) rectangle (113.800,14.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(118.180,14.823) rectangle (123.340,14.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(91.540,2.583) rectangle (96.700,2.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(115.120,2.583) rectangle (120.280,2.163);}%
+}
+\]
+both arguments.
+
+Now assume that $\mathsf{A},\allowbreak \mathsf{B},\allowbreak \mathsf{C}$ are abelian categories and that $\mathscr{F}:\mathsf{A}\times \mathsf{B}\rightarrow \mathsf{C}$ is a
+bifunctor, such that $\mathscr{F}^{A}$ is additive and covariant, $\mathscr{F}_{B}$ is additive and contravariant,
+and both are left-exact. Also, assume that $\mathsf{B}$ has enough injectives.
+Say that an object $E$ of $A$ is $\mathscr{F}$\textit{-exact} if the functor $\mathscr{F}^{E}$ is exact. An $\bookglyph{cmr10}{96}\mathscr{F}$-exact
+resolution' of an object $A$ of $\mathsf{A}$ is a resolution in $\mathsf{C}^{\leq 0}(\mathsf{A})$ consisting of $\mathscr{F}$-exact
+objects. The category $\mathsf{A}$ has `enough $\mathscr{F}$-exact objects' if every object $A$ admits an
+epimorphism $E\rightarrow A$ with $\mathscr{F}$-exact source. Assume that this is the case, so that
+every object of $\mathsf{A}$ admits an $\mathscr{F}$-exact resolution.
+Note that we are not assuming that $\mathsf{A}$ has enough projectives: in principle,
+therefore, we should not be able to define a right-derived functor for $\mathscr{F}_{B}.$ We are
+going to look for an adequate replacement, using the fact that $\mathscr{F}_{B}$ is one component
+of a bifunctor.
+Since $\mathsf{B}$ has enough injectives, the functor $\mathscr{F}^{A}$ can be right-derived for every
+object $A.$ Define $\mathsf{T}^{i}\mathscr{F}_{B}(A)$ to be $\mathsf{R}^{i}\mathscr{F}^{A}(B);$ note that $\mathsf{T}^{0}\mathscr{F}_{B}(A)=\mathscr{F}^{A}(B)=$
+\[
+\bookbox{86.479}{12.453}{3.743}{%
+  \bookrun{rsfs10}{9.9626}{0.700}{3.783}{F}%
+  \bookrun{cmr10}{9.9626}{11.020}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{14.921}{3.783}{A\char59{}}%
+  \bookrun{cmmi10}{9.9626}{26.861}{3.783}{B}%
+  \bookrun{cmr10}{9.9626}{34.901}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{41.441}{3.783}{\char61{}}%
+  \bookrun{rsfs10}{9.9626}{51.941}{3.783}{F}%
+  \bookrun{cmr10}{9.9626}{67.719}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{71.619}{3.783}{A}%
+  \bookrun{cmr10}{9.9626}{79.119}{3.783}{\char41{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{60.879}{2.283}{B}%
+}
+\]
+
+$\bullet$ Prove that every exact sequence $0\rightarrow A_{1}\rightarrow A_{2}\rightarrow A_{3}\rightarrow 0$ in $\mathsf{A}$ induces a long
+exact sequence
+\[
+\bookbox{246.198}{87.519}{78.889}{%
+  \bookrun{xycmat10}{9.9626}{42.760}{81.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{42.760}{81.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{118.358}{81.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{118.358}{81.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{188.859}{81.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{188.859}{81.309}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{78.849}{\char48{}}%
+  \bookrun{rsfs10}{9.9626}{45.818}{78.849}{F}%
+  \bookrun{cmr10}{9.9626}{61.598}{78.849}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{65.499}{78.849}{A}%
+  \bookrun{cmr10}{9.9626}{77.378}{78.849}{\char41{}}%
+  \bookrun{rsfs10}{9.9626}{121.358}{78.849}{F}%
+  \bookrun{cmr10}{9.9626}{137.138}{78.849}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{141.039}{78.849}{A}%
+  \bookrun{cmr10}{9.9626}{152.978}{78.849}{\char41{}}%
+  \bookrun{rsfs10}{9.9626}{191.918}{78.849}{F}%
+  \bookrun{cmr10}{9.9626}{207.698}{78.849}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{211.599}{78.849}{A}%
+  \bookrun{cmr10}{9.9626}{223.478}{78.849}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{54.758}{77.349}{B}%
+  \bookrun{cmr7}{6.9739}{72.998}{77.349}{\char51{}}%
+  \bookrun{cmmi7}{6.9739}{130.298}{77.349}{B}%
+  \bookrun{cmr7}{6.9739}{148.538}{77.349}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{200.858}{77.349}{B}%
+  \bookrun{cmr7}{6.9739}{219.098}{77.349}{\char49{}}%
+  \bookrun{xycirc10}{9.9626}{230.438}{71.349}{\char69{}}%
+  \bookrun{xycirc10}{9.9626}{230.438}{71.349}{\char66{}\char68{}}%
+  \bookrun{xycirc10}{9.9626}{237.458}{71.349}{\char67{}}%
+  \bookrun{cmr7}{6.9739}{139.298}{64.329}{\char48{}}%
+  \bookrun{xydash10}{9.9626}{37.115}{64.206}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{42.095}{64.146}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{47.075}{64.086}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{51.996}{64.027}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{61.956}{63.967}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{66.876}{63.907}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{71.856}{63.847}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{76.837}{63.787}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{81.757}{63.728}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{91.718}{63.668}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{96.698}{63.608}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{101.617}{63.548}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{106.598}{63.489}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{116.498}{63.429}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{121.478}{63.369}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{126.458}{63.309}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{146.798}{63.129}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{151.718}{63.010}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{156.637}{62.950}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{161.557}{62.830}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{166.476}{62.710}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{171.396}{62.650}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{176.315}{62.529}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{181.235}{62.410}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{186.095}{62.350}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{191.014}{62.231}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{195.934}{62.171}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{200.853}{62.051}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{205.773}{61.931}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{210.692}{61.871}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{215.612}{61.750}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{220.531}{61.631}{\char94{}}%
+  \bookrun{xydash10}{9.9626}{225.451}{61.571}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{134.491}{60.731}{\char14{}}%
+  \bookrun{xycirc10}{9.9626}{27.158}{54.249}{\char71{}}%
+  \bookrun{xycirc10}{9.9626}{27.159}{54.249}{\char64{}\char70{}}%
+  \bookrun{xycirc10}{9.9626}{30.099}{54.249}{\char65{}}%
+  \bookrun{cmr7}{6.9739}{46.958}{46.269}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{193.658}{46.269}{i}%
+  \bookrun{xycmat10}{9.9626}{37.119}{44.290}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{37.119}{44.290}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{130.234}{44.286}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{130.234}{44.286}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{183.818}{44.289}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{183.818}{44.289}{\char47{}}%
+  \bookrun{cmss10}{9.9626}{40.178}{41.769}{T}%
+  \bookrun{rsfs10}{9.9626}{51.458}{41.769}{F}%
+  \bookrun{cmr10}{9.9626}{67.238}{41.769}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{71.139}{41.769}{A}%
+  \bookrun{cmr10}{9.9626}{83.018}{41.769}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{133.298}{41.769}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{137.739}{41.769}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{142.179}{41.769}{\char1{}}%
+  \bookrun{cmss10}{9.9626}{186.878}{41.769}{T}%
+  \bookrun{rsfs10}{9.9626}{196.958}{41.769}{F}%
+  \bookrun{cmr10}{9.9626}{212.738}{41.769}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{216.639}{41.769}{A}%
+  \bookrun{cmr10}{9.9626}{228.578}{41.769}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{60.398}{40.269}{B}%
+  \bookrun{cmr7}{6.9739}{78.638}{40.269}{\char51{}}%
+  \bookrun{cmmi7}{6.9739}{205.898}{40.269}{B}%
+  \bookrun{cmr7}{6.9739}{224.138}{40.269}{\char49{}}%
+  \bookrun{xycirc10}{9.9626}{235.478}{34.329}{\char66{}}%
+  \bookrun{xycirc10}{9.9626}{235.478}{34.329}{\char69{}\char67{}}%
+  \bookrun{xycirc10}{9.9626}{242.498}{34.329}{\char68{}}%
+  \bookrun{cmmi7}{6.9739}{139.838}{26.409}{i}%
+  \bookrun{xydash10}{9.9626}{32.675}{26.226}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{37.656}{26.166}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{42.576}{26.107}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{52.537}{26.047}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{57.517}{25.987}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{67.417}{25.927}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{72.397}{25.867}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{77.378}{25.808}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{87.277}{25.748}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{92.258}{25.688}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{97.238}{25.628}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{107.138}{25.569}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{112.118}{25.509}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{117.098}{25.449}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{126.998}{25.389}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{146.198}{25.149}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{156.158}{25.089}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{161.077}{25.029}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{166.058}{24.970}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{171.038}{24.910}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{180.938}{24.850}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{185.857}{24.790}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{190.838}{24.731}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{195.818}{24.671}{\char95{}\char95{}}%
+  \bookrun{xydash10}{9.9626}{205.718}{24.611}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{210.637}{24.551}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{215.618}{24.491}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{220.598}{24.432}{\char95{}}%
+  \bookrun{xydash10}{9.9626}{225.518}{24.372}{\char95{}\char95{}}%
+  \bookrun{cmmi10}{9.9626}{135.038}{22.812}{\char14{}}%
+  \bookrun{xycirc10}{9.9626}{22.718}{16.269}{\char71{}}%
+  \bookrun{xycirc10}{9.9626}{22.718}{16.269}{\char64{}\char70{}}%
+  \bookrun{xycirc10}{9.9626}{25.599}{16.269}{\char65{}}%
+  \bookrun{cmmi7}{6.9739}{42.518}{8.289}{i}%
+  \bookrun{cmr7}{6.9739}{45.338}{8.289}{\char43{}\char49{}}%
+  \bookrun{xycmat10}{9.9626}{32.678}{6.310}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.678}{6.310}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{130.235}{6.306}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{130.235}{6.306}{\char47{}}%
+  \bookrun{cmss10}{9.9626}{35.738}{3.789}{T}%
+  \bookrun{rsfs10}{9.9626}{55.898}{3.789}{F}%
+  \bookrun{cmr10}{9.9626}{71.678}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{75.579}{3.789}{A}%
+  \bookrun{cmr10}{9.9626}{87.518}{3.789}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{133.298}{3.789}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{137.739}{3.789}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{142.179}{3.789}{\char1{}}%
+  \bookrun{cmmi7}{6.9739}{64.838}{2.289}{B}%
+  \bookrun{cmr7}{6.9739}{83.078}{2.289}{\char51{}}%
+  \bookpath{draw=none,fill=black!87.20}{(8.738,81.549) rectangle (42.758,81.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(84.338,81.549) rectangle (118.358,81.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(159.878,81.129) -- (188.858,81.129)  -- (188.858,81.549)  -- (159.878,81.549);}%
+  \bookpath{draw=none,fill=black!87.20}{(230.438,81.549) rectangle (230.498,81.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(240.398,71.589) rectangle (240.458,71.169);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.158,54.429) rectangle (27.218,54.009);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.118,44.469) rectangle (37.178,44.049);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.978,44.469) rectangle (130.298,44.049);}%
+  \bookpath{draw=none,fill=black!87.20}{(147.998,44.469) rectangle (183.878,44.049);}%
+  \bookpath{draw=none,fill=black!87.20}{(235.478,44.469) rectangle (235.538,44.049);}%
+  \bookpath{draw=none,fill=black!87.20}{(245.438,34.509) rectangle (245.498,34.089);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.718,16.509) rectangle (22.778,16.089);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.678,6.549) rectangle (32.738,6.129);}%
+  \bookpath{draw=none,fill=black!87.20}{(94.418,6.549) rectangle (130.298,6.129);}%
+}
+\]
+
+$\bullet$ Prove that the $\mathsf{T}^{i}\mathscr{F}_{B}$ form a $\delta$-functor, in the sense of Exercise $7.13.$
+\[
+\bookbox{360.091}{84.274}{3.763}{%
+  \bookrun{cmmi7}{6.9739}{240.159}{78.183}{i}%
+  \bookrun{cmsy10}{9.9626}{8.440}{73.683}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.400}{73.683}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.750}{73.683}{v}%
+  \bookrun{cmr10}{9.9626}{38.730}{73.683}{e}%
+  \bookrun{cmr10}{9.9626}{46.891}{73.683}{that}%
+  \bookrun{cmr10}{9.9626}{68.861}{73.683}{if}%
+  \bookrun{cmmi10}{9.9626}{78.340}{73.683}{E}%
+  \bookrun{cmr10}{9.9626}{89.980}{73.683}{is}%
+  \bookrun{cmr10}{9.9626}{100.359}{73.683}{an}%
+  \bookrun{rsfs10}{9.9626}{114.580}{73.683}{F}%
+  \bookrun{cmr10}{9.9626}{124.900}{73.683}{\char45{}exact}%
+  \bookrun{cmr10}{9.9626}{154.841}{73.683}{ob}%
+  \bookrun{cmr10}{9.9626}{165.891}{73.683}{ject}%
+  \bookrun{cmr10}{9.9626}{185.363}{73.683}{of}%
+  \bookrun{cmss10}{9.9626}{197.080}{73.683}{A}%
+  \bookrun{cmr10}{9.9626}{203.740}{73.683}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{210.280}{73.683}{then}%
+  \bookrun{cmss10}{9.9626}{233.380}{73.683}{T}%
+  \bookrun{rsfs10}{9.9626}{243.459}{73.683}{F}%
+  \bookrun{cmr10}{9.9626}{259.239}{73.683}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{263.140}{73.683}{E}%
+  \bookrun{cmr10}{9.9626}{271.120}{73.683}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{278.320}{73.683}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{289.480}{73.683}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{298.119}{73.683}{for}%
+  \bookrun{cmmi10}{9.9626}{313.779}{73.683}{i}%
+  \bookrun{cmmi10}{9.9626}{320.620}{73.683}{\char62{}}%
+  \bookrun{cmr10}{9.9626}{331.719}{73.683}{\char48{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{343.298}{73.683}{and}%
+  \bookrun{cmmi7}{6.9739}{252.399}{72.183}{B}%
+  \bookrun{cmmi7}{6.9739}{97.119}{65.583}{i}%
+  \bookrun{cmr10}{9.9626}{18.399}{61.143}{deduce}%
+  \bookrun{cmr10}{9.9626}{51.564}{61.143}{that}%
+  \bookrun{cmr10}{9.9626}{73.171}{61.143}{the}%
+  \bookrun{cmss10}{9.9626}{90.340}{61.143}{T}%
+  \bookrun{rsfs10}{9.9626}{100.419}{61.143}{F}%
+  \bookrun{cmr10}{9.9626}{119.559}{61.143}{form}%
+  \bookrun{cmr10}{9.9626}{143.079}{61.143}{a}%
+  \bookrun{cmti10}{9.9626}{151.360}{61.143}{universal}%
+  \bookrun{cmmi10}{9.9626}{194.800}{61.143}{\char14{}}%
+  \bookrun{cmr10}{9.9626}{199.600}{61.143}{\char45{}functor\char46{}}%
+  \bookrun{cmmi7}{6.9739}{109.359}{59.643}{B}%
+  \bookrun{cmsy7}{6.9739}{44.679}{49.383}{\char15{}}%
+  \bookrun{cmsy7}{6.9739}{95.799}{49.383}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{102.040}{49.383}{\char50{}}%
+  \bookrun{cmsy7}{6.9739}{131.499}{49.383}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{137.739}{49.383}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{167.199}{49.383}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{45.783}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{45.783}{Let}%
+  \bookrun{cmmi10}{9.9626}{36.699}{45.783}{E}%
+  \bookrun{cmr10}{9.9626}{52.779}{45.783}{\char58{}}%
+  \bookrun{cmsy10}{9.9626}{59.080}{45.783}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{63.520}{45.783}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{67.960}{45.783}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{74.320}{45.783}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{87.820}{45.783}{E}%
+  \bookrun{cmsy10}{9.9626}{110.019}{45.783}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{123.520}{45.783}{E}%
+  \bookrun{cmsy10}{9.9626}{145.719}{45.783}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{159.220}{45.783}{E}%
+  \bookrun{cmsy10}{9.9626}{175.179}{45.783}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{188.739}{45.783}{A}%
+  \bookrun{cmsy10}{9.9626}{199.780}{45.783}{\char33{}}%
+  \bookrun{cmr10}{9.9626}{213.280}{45.783}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{222.049}{45.783}{be}%
+  \bookrun{cmr10}{9.9626}{236.081}{45.783}{an}%
+  \bookrun{rsfs10}{9.9626}{250.421}{45.783}{F}%
+  \bookrun{cmr10}{9.9626}{260.741}{45.783}{\char45{}exact}%
+  \bookrun{cmr10}{9.9626}{290.716}{45.783}{resolution}%
+  \bookrun{cmr10}{9.9626}{337.233}{45.783}{of}%
+  \bookrun{cmmi10}{9.9626}{349.061}{45.783}{A}%
+  \bookrun{cmr10}{9.9626}{356.561}{45.783}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{51.159}{38.043}{i}%
+  \bookrun{cmmi7}{6.9739}{92.619}{37.203}{i}%
+  \bookrun{cmsy7}{6.9739}{127.479}{37.203}{\char15{}}%
+  \bookrun{cmsy10}{9.9626}{73.059}{36.243}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{18.401}{33.603}{Then}%
+  \bookrun{cmss10}{9.9626}{44.381}{33.603}{T}%
+  \bookrun{rsfs10}{9.9626}{54.519}{33.603}{F}%
+  \bookrun{cmmi10}{9.9626}{83.559}{33.603}{H}%
+  \bookrun{cmr10}{9.9626}{95.979}{33.603}{\char40{}}%
+  \bookrun{rsfs10}{9.9626}{99.880}{33.603}{F}%
+  \bookrun{cmr10}{9.9626}{115.599}{33.603}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{119.500}{33.603}{E}%
+  \bookrun{cmr10}{9.9626}{131.979}{33.603}{\char41{}\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{146.876}{33.603}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{166.233}{33.603}{t\char58{}}%
+  \bookrun{cmr10}{9.9626}{177.311}{33.603}{Mimic}%
+  \bookrun{cmr10}{9.9626}{208.062}{33.603}{the}%
+  \bookrun{cmr10}{9.9626}{225.244}{33.603}{proof}%
+  \bookrun{cmr10}{9.9626}{251.315}{33.603}{of}%
+  \bookrun{cmr10}{9.9626}{262.656}{33.603}{Theorem}%
+  \bookrun{cmr10}{9.9626}{304.752}{33.603}{\char56{}\char46{}\char51{}\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{73.059}{33.063}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{63.459}{32.103}{B}%
+  \bookrun{cmmi7}{6.9739}{108.819}{32.103}{B}%
+  \bookrun{cmmi7}{6.9739}{253.419}{19.623}{A}%
+  \bookrun{cmr10}{9.9626}{0.700}{15.964}{The}%
+  \bookrun{cmr10}{9.9626}{22.422}{15.964}{upshot}%
+  \bookrun{cmr10}{9.9626}{56.497}{15.964}{is}%
+  \bookrun{cmr10}{9.9626}{67.776}{15.964}{that}%
+  \bookrun{cmr10}{9.9626}{90.647}{15.964}{the}%
+  \bookrun{cmr10}{9.9626}{109.077}{15.964}{in}%
+  \bookrun{cmr10}{9.9626}{117.057}{15.964}{terpla}%
+  \bookrun{cmr10}{9.9626}{142.211}{15.964}{y}%
+  \bookrun{cmr10}{9.9626}{152.111}{15.964}{of}%
+  \bookrun{cmr10}{9.9626}{164.771}{15.964}{the}%
+  \bookrun{cmr10}{9.9626}{183.201}{15.964}{t}%
+  \bookrun{cmr10}{9.9626}{186.801}{15.964}{w}%
+  \bookrun{cmr10}{9.9626}{193.701}{15.964}{o}%
+  \bookrun{cmr10}{9.9626}{203.301}{15.964}{functors}%
+  \bookrun{rsfs10}{9.9626}{243.102}{15.964}{F}%
+  \bookrun{cmr10}{9.9626}{264.459}{15.963}{and}%
+  \bookrun{rsfs10}{9.9626}{285.100}{15.963}{F}%
+  \bookrun{cmr10}{9.9626}{305.439}{15.963}{allo}%
+  \bookrun{cmr10}{9.9626}{320.641}{15.963}{ws}%
+  \bookrun{cmr10}{9.9626}{336.421}{15.963}{us}%
+  \bookrun{cmr10}{9.9626}{350.537}{15.963}{to}%
+  \bookrun{cmmi7}{6.9739}{294.039}{14.463}{B}%
+  \bookrun{cmmi7}{6.9739}{36.219}{8.223}{i}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{de\char12{}ne}%
+  \bookrun{cmss10}{9.9626}{29.440}{3.783}{T}%
+  \bookrun{rsfs10}{9.9626}{39.519}{3.783}{F}%
+  \bookrun{cmr10}{9.9626}{58.599}{3.783}{as}%
+  \bookrun{cmr10}{9.9626}{70.782}{3.783}{if}%
+  \bookrun{cmr10}{9.9626}{79.904}{3.783}{it}%
+  \bookrun{cmr10}{9.9626}{89.806}{3.783}{w}%
+  \bookrun{cmr10}{9.9626}{96.706}{3.783}{ere}%
+  \bookrun{cmr10}{9.9626}{112.784}{3.783}{a}%
+  \bookrun{cmr10}{9.9626}{121.064}{3.783}{righ}%
+  \bookrun{cmr10}{9.9626}{137.929}{3.783}{t\char45{}deriv}%
+  \bookrun{cmr10}{9.9626}{166.745}{3.783}{ed}%
+  \bookrun{cmr10}{9.9626}{180.050}{3.783}{functor\char44{}}%
+  \bookrun{cmr10}{9.9626}{217.387}{3.783}{using}%
+  \bookrun{cmmi10}{9.9626}{243.460}{3.783}{T}%
+  \bookrun{cmr10}{9.9626}{250.660}{3.783}{\char45{}exact}%
+  \bookrun{cmr10}{9.9626}{280.246}{3.783}{ob}%
+  \bookrun{cmr10}{9.9626}{291.298}{3.783}{jects}%
+  \bookrun{cmr10}{9.9626}{314.229}{3.783}{in}%
+  \bookrun{cmr10}{9.9626}{325.868}{3.783}{place}%
+  \bookrun{cmr10}{9.9626}{351.263}{3.783}{of}%
+  \bookrun{cmmi7}{6.9739}{48.459}{2.283}{B}%
+}
+\]
+projectives. This gives a universal $\delta$-functor, which agrees with the standard rightderived functor when $\mathsf{A}$ has enough projectives (by Exercise $7.15$ and the uniqueness
+of universal $\delta$-functors). $[\mathsection 8.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

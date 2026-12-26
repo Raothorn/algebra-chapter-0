@@ -1,0 +1,361 @@
+% !TeX root = ../../main.tex
+
+\subsection{Ideals and quotient rings}
+
+% Source: Aluffi, Chapter III, Exercise 3.1; book page(s) 143.
+\begin{exercise}[3.1]
+Prove that the image of a ring homomorphism $\varphi :R\rightarrow S$ is a subring of $S.$
+What can you say about $\varphi$ if its image is an ideal of $S?$ What can you say about $\varphi$
+if its kernel is a subring of $R?$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.2; book page(s) 143.
+\begin{exercise}[3.2]
+$\triangleright$ Let $\varphi :R\rightarrow S$ be a ring homomorphism, and let $J$ be an ideal of $S.$ Prove
+that $I=\varphi ^{-1}(J)$ is an ideal of $R.[\mathsection 3.1]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.3; book page(s) 143.
+\begin{exercise}[3.3]
+$\neg$ Let $\varphi :R\rightarrow S$ be a ring homomorphism, and let $J$ be an ideal of $R.$
+
+$\bullet$ Show that $\varphi (J)$ need not be an ideal of $S.$
+$\bullet$ Assume that $\varphi$ is surjective; then prove that $\varphi (J)$ \textit{is} an ideal of $S.$
+$\bullet$ Assume that $\varphi$ is surjective, and let $I=\mathrm{ke}\mathrm{r}\varphi ;$ thus we may identify $S$ with
+$R/I.$ Let $J=\varphi (J),\allowbreak $ an ideal of $R/I$ by the previous point. Prove that
+\[
+\bookbox{151.400}{43.630}{17.390}{%
+  \bookrun{cmmi10}{9.9626}{89.440}{17.431}{R\char61{}I}%
+  \bookrun{cmmi10}{9.9626}{130.959}{17.430}{R}%
+  \bookrun{cmsy10}{9.9626}{111.160}{13.350}{\char24{}}%
+  \bookrun{cmmi10}{9.9626}{147.940}{10.651}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{111.160}{10.170}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{122.920}{3.810}{I}%
+  \bookrun{cmr10}{9.9626}{130.300}{3.810}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{140.260}{3.810}{J}%
+  \bookrun{cmmi10}{9.9626}{95.080}{2.970}{J}%
+  \bookpath{draw=none,fill=black!87.20}{(0.700,42.930) rectangle (7.240,42.510);}%
+  \bookpath{draw=none,fill=black!87.20}{(89.440,13.350) rectangle (107.260,12.930);}%
+  \bookpath{draw=none,fill=black!87.20}{(122.920,13.350) rectangle (146.800,12.930);}%
+  \bookpath{draw=none,fill=black!87.20}{(95.080,11.370) rectangle (101.620,10.950);}%
+}
+\]
+(Of course this is just a rehash of Proposition $3.11.)[4.11]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.4; book page(s) 143.
+\begin{exercise}[3.4]
+\[
+\bookbox{360.022}{24.032}{15.659}{%
+  \bookrun{cmr10}{9.9626}{23.740}{15.639}{Let}%
+  \bookrun{cmmi10}{9.9626}{42.040}{15.639}{R}%
+  \bookrun{cmr10}{9.9626}{53.500}{15.639}{be}%
+  \bookrun{cmr10}{9.9626}{67.540}{15.639}{a}%
+  \bookrun{cmr10}{9.9626}{76.300}{15.639}{ring}%
+  \bookrun{cmr10}{9.9626}{97.240}{15.639}{suc}%
+  \bookrun{cmr10}{9.9626}{110.805}{15.639}{h}%
+  \bookrun{cmr10}{9.9626}{120.165}{15.639}{that}%
+  \bookrun{cmr10}{9.9626}{142.246}{15.639}{ev}%
+  \bookrun{cmr10}{9.9626}{151.666}{15.639}{ery}%
+  \bookrun{cmr10}{9.9626}{168.997}{15.639}{subgroup}%
+  \bookrun{cmr10}{9.9626}{212.753}{15.639}{of}%
+  \bookrun{cmr10}{9.9626}{224.509}{15.639}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{228.401}{15.639}{R\char59{}}%
+  \bookrun{cmr10}{9.9626}{240.461}{15.639}{\char43{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{255.886}{15.639}{is}%
+  \bookrun{cmr10}{9.9626}{266.390}{15.639}{in}%
+  \bookrun{cmr10}{9.9626}{278.453}{15.639}{fact}%
+  \bookrun{cmr10}{9.9626}{298.529}{15.639}{an}%
+  \bookrun{cmr10}{9.9626}{312.874}{15.639}{ideal}%
+  \bookrun{cmr10}{9.9626}{337.124}{15.639}{of}%
+  \bookrun{cmmi10}{9.9626}{348.942}{15.639}{R}%
+  \bookrun{cmr10}{9.9626}{356.562}{15.639}{\char46{}}%
+  \bookrun{cmsy10}{9.9626}{60.760}{6.099}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{Pro}%
+  \bookrun{cmr10}{9.9626}{16.050}{3.459}{v}%
+  \bookrun{cmr10}{9.9626}{21.031}{3.459}{e}%
+  \bookrun{cmr10}{9.9626}{28.771}{3.459}{that}%
+  \bookrun{cmmi10}{9.9626}{50.380}{3.459}{R}%
+  \bookrun{msbm10}{9.9626}{71.320}{3.459}{Z}%
+  \bookrun{cmmi10}{9.9626}{77.980}{3.459}{\char61{}n}%
+  \bookrun{msbm10}{9.9626}{88.960}{3.459}{Z}%
+  \bookrun{cmr10}{9.9626}{95.620}{3.459}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{101.620}{3.459}{where}%
+  \bookrun{cmmi10}{9.9626}{130.420}{3.459}{n}%
+  \bookrun{cmr10}{9.9626}{139.720}{3.459}{is}%
+  \bookrun{cmr10}{9.9626}{149.746}{3.459}{the}%
+  \bookrun{cmr10}{9.9626}{166.895}{3.459}{c}%
+  \bookrun{cmr10}{9.9626}{171.036}{3.459}{haracteristic}%
+  \bookrun{cmr10}{9.9626}{228.224}{3.459}{of}%
+  \bookrun{cmmi10}{9.9626}{239.561}{3.459}{R}%
+  \bookrun{cmr10}{9.9626}{247.182}{3.459}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{60.760}{2.979}{\char61{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.5; book page(s) 143.
+\begin{exercise}[3.5]
+$\neg$ Let $J$ be a \textit{two-sided} ideal of the ring $\mathcal{M}_{n}(R)$ of $n\times n$ matrices over a ring $R.$
+Prove that a matrix $A\in \mathcal{M}_{n}(R)$ belongs to $J$ if and only if the matrices obtained
+\[
+\bookbox{360.082}{34.856}{26.464}{%
+  \bookrun{cmr10}{9.9626}{0.700}{26.464}{b}%
+  \bookrun{cmr10}{9.9626}{5.920}{26.464}{y}%
+  \bookrun{cmr10}{9.9626}{15.280}{26.464}{placing}%
+  \bookrun{cmr10}{9.9626}{50.381}{26.464}{an}%
+  \bookrun{cmr10}{9.9626}{60.581}{26.464}{y}%
+  \bookrun{cmr10}{9.9626}{70.001}{26.464}{en}%
+  \bookrun{cmr10}{9.9626}{79.662}{26.464}{try}%
+  \bookrun{cmr10}{9.9626}{96.822}{26.464}{of}%
+  \bookrun{cmmi10}{9.9626}{109.000}{26.464}{A}%
+  \bookrun{cmr10}{9.9626}{120.581}{26.464}{in}%
+  \bookrun{cmr10}{9.9626}{133.003}{26.464}{an}%
+  \bookrun{cmr10}{9.9626}{143.208}{26.464}{y}%
+  \bookrun{cmr10}{9.9626}{152.568}{26.464}{position\char44{}}%
+  \bookrun{cmr10}{9.9626}{194.351}{26.464}{and}%
+  \bookrun{cmr10}{9.9626}{214.527}{26.464}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{223.587}{26.464}{elsewhere\char44{}}%
+  \bookrun{cmr10}{9.9626}{271.691}{26.464}{belong}%
+  \bookrun{cmr10}{9.9626}{304.350}{26.464}{to}%
+  \bookrun{cmmi10}{9.9626}{317.263}{26.464}{J}%
+  \bookrun{cmr10}{9.9626}{323.742}{26.464}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{333.342}{26.464}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{352.722}{26.464}{t\char58{}}%
+  \bookrun{cmex10}{9.9626}{196.119}{22.564}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{225.939}{22.564}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{161.799}{19.624}{\char16{}}%
+  \bookrun{cmex10}{9.9626}{188.499}{19.624}{\char17{}}%
+  \bookrun{cmex10}{9.9626}{234.939}{19.624}{\char16{}}%
+  \bookrun{cmex10}{9.9626}{261.699}{19.624}{\char17{}}%
+  \bookrun{cmex10}{9.9626}{280.899}{19.624}{\char16{}}%
+  \bookrun{cmex10}{9.9626}{307.599}{19.624}{\char17{}}%
+  \bookrun{cmmi7}{6.9739}{205.119}{16.324}{a}%
+  \bookrun{cmmi7}{6.9739}{212.799}{16.324}{b}%
+  \bookrun{cmmi7}{6.9739}{220.180}{16.324}{c}%
+  \bookrun{cmr7}{6.9739}{288.519}{14.944}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{295.239}{14.944}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{302.020}{14.944}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{169.419}{14.764}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{176.139}{14.764}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{182.859}{14.764}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{242.559}{14.764}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{249.279}{14.764}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{256.060}{14.764}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{205.179}{9.964}{d}%
+  \bookrun{cmmi7}{6.9739}{212.619}{9.964}{e}%
+  \bookrun{cmmi7}{6.9739}{219.640}{9.964}{f}%
+  \bookrun{cmr7}{6.9739}{288.519}{8.943}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{295.239}{8.943}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{302.020}{8.943}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{169.419}{8.763}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{176.139}{8.763}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{182.859}{8.763}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{242.559}{8.763}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{249.279}{8.763}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{256.060}{8.763}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{8.524}{Carefully}%
+  \bookrun{cmr10}{9.9626}{43.892}{8.524}{con}%
+  \bookrun{cmr10}{9.9626}{58.525}{8.524}{template}%
+  \bookrun{cmr10}{9.9626}{100.047}{8.524}{the}%
+  \bookrun{cmr10}{9.9626}{117.221}{8.524}{operation}%
+  \bookrun{cmr10}{9.9626}{270.399}{8.523}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{313.598}{8.523}{\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{324.638}{8.523}{\char91{}\char51{}\char46{}\char54{}\char93{}}%
+  \bookrun{cmr7}{6.9739}{169.419}{2.823}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{176.139}{2.823}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{182.859}{2.823}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{242.559}{2.823}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{249.279}{2.823}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{256.060}{2.823}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{288.759}{2.643}{b}%
+  \bookrun{cmr7}{6.9739}{295.239}{2.643}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{302.020}{2.643}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{205.179}{2.283}{g}%
+  \bookrun{cmmi7}{6.9739}{212.200}{2.283}{h}%
+  \bookrun{cmmi7}{6.9739}{220.540}{2.283}{i}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.6; book page(s) 143.
+\begin{exercise}[3.6]
+$\neg$ Let $J$ be a two-sided ideal of the ring $\mathcal{M}_{n}(R)$ of $n\times n$ matrices over a
+ring $R,\allowbreak $ and let $I\subseteq R$ be the set of $(1,\allowbreak 1)$ entries of matrices in $J.$ Prove that $I$ is
+a two-sided ideal of $R$ and $J$ consists precisely of those matrices whose entries all
+belong to $I.$ (Hint: Exercise $3.5.)[3.9]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.7; book page(s) 143.
+\begin{exercise}[3.7]
+Let $R$ be a ring, and let $a\in R.$ Prove that $Ra$ is a left-ideal of $R$ and $aR$ is
+a right-ideal of $R.$ Prove that $a$ is a left-, resp. right-, unit if and only if $R=aR,\allowbreak $
+resp. $R=Ra.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.8; book page(s) 143.
+\begin{exercise}[3.8]
+$\triangleright$ Prove that a ring $R$ is a division ring if and only if its only left-ideals and
+right-ideals are $\{0\}$ and $R.$
+In particular, a commutative ring $R$ is a field if and only if the only ideals of $R$
+are $\{0\}$ and $R.[3.9,\allowbreak \mathsection 4.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.9; book page(s) 144.
+\begin{exercise}[3.9]
+$\neg$ Counterpoint to Exercise $3.8:$ It is \textit{not} true that a ring $R$ is a division
+ring if and only if its only two-sided ideals are $\{0\}$ and $R.$ A nonzero ring with this
+property is said to be \textit{simple;} by Exercise $3.8,\allowbreak $ fields are the only simple \textit{commutative}
+rings.
+Prove that $\mathcal{M}_{n}(\mathbb{R})$ is simple. (Use Exercise $3.6.)[4.20]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.10; book page(s) 144.
+\begin{exercise}[3.10]
+$\triangleright$ Let $\varphi :k\rightarrow R$ be a ring homomorphism, where $k$ is a field and $R$ is a
+nonzero ring. Prove that $\varphi$ is \textit{injective.} $[\mathsection$V.4.2, $\mathsection$V.5.2]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.11; book page(s) 144.
+\begin{exercise}[3.11]
+Let $R$ be a ring containing $\mathbb{C}$ as a subring. Prove that there are no ring
+homomorphisms $R\rightarrow \mathbb{R}.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.12; book page(s) 144.
+\begin{exercise}[3.12]
+$\triangleright$ Let $R$ be a \textit{commutative} ring. Prove that the set of nilpotent elements of $R$
+is an ideal of $R.$ (Cf. Exercise $1.6.$ This ideal is called the \textit{nilradical} of $R.)$
+Find a noncommutative ring in which the set of nilpotent elements is \textit{not} an
+ideal. $[3.13,\allowbreak 4.18,\allowbreak $ V.3.13, $\mathsection$VII.2.3]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.13; book page(s) 144.
+\begin{exercise}[3.13]
+$\neg$ Let $R$ be a commutative ring, and let $N$ be its nilradical (cf. Exercise $3.12).$
+Prove that $R/N$ contains no nonzero nilpotent elements. (Such a ring is said to be
+\textit{reduced.}$)[4.6,\allowbreak $ VII.2.8]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.14; book page(s) 144.
+\begin{exercise}[3.14]
+$\neg$ Prove that the characteristic of an integral domain is either $0$ or a prime
+integer. Do you know any ring of characteristic $1?$ [V.4.17]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.15; book page(s) 144.
+\begin{exercise}[3.15]
+$\neg$ A ring $R$ is\textsuperscript{14} \textit{Boolean} if $a^{2}=a$ for all $a\in R.$ Prove that $\mathscr{P}(S)$ is
+Boolean, for every set $S$ (cf. Exercise $1.2).$ Prove that every nonzero Boolean ring
+\[
+\bookbox{360.048}{24.032}{15.659}{%
+  \bookrun{cmr10}{9.9626}{0.700}{15.639}{is}%
+  \bookrun{cmr10}{9.9626}{11.802}{15.639}{comm}%
+  \bookrun{cmr10}{9.9626}{37.495}{15.639}{utativ}%
+  \bookrun{cmr10}{9.9626}{63.491}{15.639}{e}%
+  \bookrun{cmr10}{9.9626}{72.371}{15.639}{and}%
+  \bookrun{cmr10}{9.9626}{92.843}{15.639}{has}%
+  \bookrun{cmr10}{9.9626}{111.760}{15.639}{c}%
+  \bookrun{cmr10}{9.9626}{115.901}{15.639}{haracteristic}%
+  \bookrun{cmr10}{9.9626}{174.061}{15.639}{\char50{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{189.541}{15.639}{Pro}%
+  \bookrun{cmr10}{9.9626}{204.900}{15.639}{v}%
+  \bookrun{cmr10}{9.9626}{209.881}{15.639}{e}%
+  \bookrun{cmr10}{9.9626}{218.760}{15.639}{that}%
+  \bookrun{cmr10}{9.9626}{241.425}{15.639}{if}%
+  \bookrun{cmr10}{9.9626}{251.688}{15.639}{an}%
+  \bookrun{cmr10}{9.9626}{266.632}{15.639}{in}%
+  \bookrun{cmr10}{9.9626}{274.615}{15.639}{tegral}%
+  \bookrun{cmr10}{9.9626}{303.976}{15.639}{domain}%
+  \bookrun{cmmi10}{9.9626}{340.542}{15.639}{R}%
+  \bookrun{cmr10}{9.9626}{352.663}{15.639}{is}%
+  \bookrun{cmsy10}{9.9626}{74.860}{6.099}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.459}{Boolean\char44{}}%
+  \bookrun{cmr10}{9.9626}{41.823}{3.459}{then}%
+  \bookrun{cmmi10}{9.9626}{64.481}{3.459}{R}%
+  \bookrun{msbm10}{9.9626}{85.359}{3.459}{Z}%
+  \bookrun{cmmi10}{9.9626}{92.019}{3.459}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{97.000}{3.459}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{101.980}{3.459}{Z}%
+  \bookrun{cmr10}{9.9626}{108.640}{3.459}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{115.840}{3.459}{\char91{}\char52{}\char46{}\char50{}\char51{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{142.419}{3.459}{V\char46{}\char54{}\char46{}\char51{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{74.860}{2.979}{\char61{}}%
+}
+\]
+
+% Source footnote 14.
+\[
+\bookbox{83.312}{10.652}{0.000}{%
+  \bookrun{cmr6}{5.9776}{0.700}{5.336}{\char49{}\char52{}}%
+  \bookrun{cmr8}{7.9701}{8.560}{2.516}{After}%
+  \bookrun{cmr8}{7.9701}{30.644}{2.516}{George}%
+  \bookrun{cmr8}{7.9701}{59.361}{2.516}{Boole\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.16; book page(s) 144.
+\begin{exercise}[3.16]
+$\neg$ Let $S$ be a set and $T\subseteq S$ a subset. Prove that the subsets of $S$ contained
+in $T$ form an ideal of the power set ring $\mathscr{P}(S).$ Prove that if $S$ is finite, then \textit{every}
+ideal of $\mathscr{P}(S)$ is of this form. For $S$ infinite, find an ideal of $\mathscr{P}(S)$ that is \textit{not} of
+this form. [V.1.5]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 3.17; book page(s) 144.
+\begin{exercise}[3.17]
+$\triangleright$ Let $I,\allowbreak J$ be ideals of a ring $R.$ State and prove a precise result relating the
+ideals $(I+J)/I$ of $R/I$ and $J/(I\cap J)$ of $R/(I\cap J).[\mathsection 3.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

@@ -1,0 +1,1909 @@
+% !TeX root = ../../main.tex
+
+\subsection{Multilinear algebra}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.1; book page(s) 532.
+\begin{exercise}[4.1]
+\[
+\bookbox{360.018}{27.754}{5.003}{%
+  \bookrun{msbm10}{9.9626}{131.980}{24.123}{V}%
+  \bookrun{cmmi7}{6.9739}{139.180}{21.663}{\char96{}}%
+  \bookrun{cmmi10}{9.9626}{23.020}{17.283}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{30.819}{17.283}{V}%
+  \bookrun{cmr10}{9.9626}{37.479}{17.283}{erify}%
+  \bookrun{cmr10}{9.9626}{59.611}{17.283}{that}%
+  \bookrun{cmr10}{9.9626}{80.665}{17.283}{the}%
+  \bookrun{cmr10}{9.9626}{97.332}{17.283}{module}%
+  \bookrun{cmr10}{9.9626}{145.720}{17.283}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{149.620}{17.283}{M}%
+  \bookrun{cmr10}{9.9626}{160.360}{17.283}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{167.020}{17.283}{constructed}%
+  \bookrun{cmr10}{9.9626}{220.241}{17.283}{in}%
+  \bookrun{cmsy10}{9.9626}{231.340}{17.283}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{235.779}{17.283}{\char52{}\char46{}\char50{}}%
+  \bookrun{cmr10}{9.9626}{251.324}{17.283}{does}%
+  \bookrun{cmr10}{9.9626}{273.285}{17.283}{satisfy}%
+  \bookrun{cmr10}{9.9626}{303.865}{17.283}{the}%
+  \bookrun{cmr10}{9.9626}{320.464}{17.283}{univ}%
+  \bookrun{cmr10}{9.9626}{339.268}{17.283}{ersal}%
+  \bookrun{cmmi7}{6.9739}{139.180}{14.763}{R}%
+  \bookrun{cmmi7}{6.9739}{289.360}{8.643}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.043}{propert}%
+  \bookrun{cmr10}{9.9626}{32.850}{5.043}{y}%
+  \bookrun{cmr10}{9.9626}{41.970}{5.043}{for}%
+  \bookrun{cmr10}{9.9626}{57.732}{5.043}{alternating}%
+  \bookrun{cmr10}{9.9626}{109.210}{5.043}{m}%
+  \bookrun{cmr10}{9.9626}{117.190}{5.043}{ultilinear}%
+  \bookrun{cmr10}{9.9626}{160.356}{5.043}{maps\char46{}}%
+  \bookrun{cmr10}{9.9626}{192.015}{5.043}{Construct}%
+  \bookrun{cmr10}{9.9626}{239.165}{5.043}{a}%
+  \bookrun{cmr10}{9.9626}{247.985}{5.043}{module}%
+  \bookrun{msbm10}{9.9626}{283.842}{5.043}{S}%
+  \bookrun{cmr10}{9.9626}{295.900}{5.043}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{299.800}{5.043}{M}%
+  \bookrun{cmr10}{9.9626}{310.540}{5.043}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{318.280}{5.043}{satisfying}%
+  \bookrun{cmmi7}{6.9739}{289.360}{2.283}{R}%
+}
+\]
+the universal property for symmetric multilinear maps. $[\mathsection 4.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.2; book page(s) 532.
+\begin{exercise}[4.2]
+\[
+\bookbox{337.415}{15.514}{5.083}{%
+  \bookrun{msbm10}{9.9626}{126.218}{11.884}{V}%
+  \bookrun{cmmi7}{6.9739}{133.418}{9.424}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{95.738}{8.643}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{113.738}{8.643}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.043}{De\char12{}ne}%
+  \bookrun{cmr10}{9.9626}{31.315}{5.043}{the}%
+  \bookrun{cmr10}{9.9626}{48.285}{5.043}{action}%
+  \bookrun{cmr10}{9.9626}{77.967}{5.043}{of}%
+  \bookrun{msbm10}{9.9626}{89.080}{5.043}{T}%
+  \bookrun{cmr10}{9.9626}{102.278}{5.044}{\char44{}}%
+  \bookrun{msbm10}{9.9626}{108.217}{5.044}{S}%
+  \bookrun{cmr10}{9.9626}{120.278}{5.044}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{143.078}{5.044}{on}%
+  \bookrun{cmmi10}{9.9626}{156.698}{5.044}{R}%
+  \bookrun{cmr10}{9.9626}{164.318}{5.044}{\char45{}linear}%
+  \bookrun{cmr10}{9.9626}{195.169}{5.044}{maps\char44{}}%
+  \bookrun{cmr10}{9.9626}{223.885}{5.044}{making}%
+  \bookrun{cmr10}{9.9626}{258.804}{5.044}{co}%
+  \bookrun{cmr10}{9.9626}{267.908}{5.044}{v}%
+  \bookrun{cmr10}{9.9626}{272.648}{5.044}{arian}%
+  \bookrun{cmr10}{9.9626}{294.485}{5.044}{t}%
+  \bookrun{cmr10}{9.9626}{301.505}{5.044}{functors}%
+  \bookrun{cmmi7}{6.9739}{133.418}{2.584}{R}%
+  \bookrun{cmmi7}{6.9739}{95.738}{2.283}{R}%
+  \bookrun{cmmi7}{6.9739}{113.738}{2.283}{R}%
+}
+\]
+out of these notions.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.3; book page(s) 532.
+\begin{exercise}[4.3]
+Let $I$ be the ideal $(x,\allowbreak y)$ in $k[x,\allowbreak y];$ so every element of $I$ may be written (of
+course, not uniquely) in the form $fx+gy$ for some polynomials $f,\allowbreak g\in k[x,\allowbreak y].$ Define
+a function $\varphi :I\times I\rightarrow k$ by prescribing
+\[
+\bookbox{260.177}{12.459}{3.769}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.789}{\char39{}}%
+  \bookrun{cmr10}{9.9626}{7.240}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{11.141}{3.789}{f}%
+  \bookrun{cmmi10}{9.9626}{20.438}{3.789}{x}%
+  \bookrun{cmr10}{9.9626}{28.358}{3.789}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{38.318}{3.789}{g}%
+  \bookrun{cmmi10}{9.9626}{47.558}{3.789}{y}%
+  \bookrun{cmmi10}{9.9626}{52.778}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{57.219}{3.789}{f}%
+  \bookrun{cmmi10}{9.9626}{66.578}{3.789}{x}%
+  \bookrun{cmr10}{9.9626}{74.438}{3.789}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{84.398}{3.789}{g}%
+  \bookrun{cmmi10}{9.9626}{93.638}{3.789}{y}%
+  \bookrun{cmr10}{9.9626}{98.858}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{105.518}{3.789}{\char58{}\char61{}}%
+  \bookrun{cmmi10}{9.9626}{118.838}{3.789}{f}%
+  \bookrun{cmr10}{9.9626}{128.138}{3.789}{\char40{}\char48{}}%
+  \bookrun{cmmi10}{9.9626}{137.018}{3.789}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{141.458}{3.789}{\char48{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{150.338}{3.789}{g}%
+  \bookrun{cmr10}{9.9626}{159.518}{3.789}{\char40{}\char48{}}%
+  \bookrun{cmmi10}{9.9626}{168.398}{3.789}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{172.838}{3.789}{\char48{}\char41{}}%
+  \bookrun{cmsy10}{9.9626}{183.879}{3.789}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{193.838}{3.789}{f}%
+  \bookrun{cmr10}{9.9626}{203.198}{3.789}{\char40{}\char48{}}%
+  \bookrun{cmmi10}{9.9626}{212.078}{3.789}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{216.518}{3.789}{\char48{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{225.398}{3.789}{g}%
+  \bookrun{cmr10}{9.9626}{234.518}{3.789}{\char40{}\char48{}}%
+  \bookrun{cmmi10}{9.9626}{243.398}{3.789}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{247.838}{3.789}{\char48{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{256.718}{3.789}{\char58{}}%
+  \bookrun{cmr7}{6.9739}{15.998}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{43.058}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{62.078}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{89.138}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{123.698}{2.289}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{155.078}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{198.698}{2.289}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{230.138}{2.289}{\char49{}}%
+}
+\]
+
+$\bullet$ Prove that $\varphi$ is well-defined.
+$\bullet$ Prove that $\varphi$ is $k[x,\allowbreak y$]-bilinear and alternating.
+\[
+\bookbox{127.940}{13.682}{4.129}{%
+  \bookrun{msbm10}{9.9626}{65.500}{10.989}{V}%
+  \bookrun{cmsy10}{9.9626}{0.700}{4.090}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{4.090}{Pro}%
+  \bookrun{cmr10}{9.9626}{26.010}{4.090}{v}%
+  \bookrun{cmr10}{9.9626}{30.990}{4.090}{e}%
+  \bookrun{cmr10}{9.9626}{38.730}{4.090}{that}%
+  \bookrun{cmmi10}{9.9626}{60.340}{4.090}{I}%
+  \bookrun{cmr10}{9.9626}{93.280}{4.089}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{97.180}{4.089}{I}%
+  \bookrun{cmr10}{9.9626}{102.340}{4.089}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{108.940}{4.089}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{108.940}{4.089}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{119.500}{4.089}{\char48{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{72.700}{2.289}{k}%
+  \bookrun{cmr7}{6.9739}{77.140}{2.289}{\char91{}}%
+  \bookrun{cmmi7}{6.9739}{79.421}{2.289}{x\char59{}y}%
+  \bookrun{cmr7}{6.9739}{90.522}{2.289}{\char93{}}%
+}
+\]
+
+Note that $I$ has $\mathrm{ra}\mathrm{nk}1$ as a $k[x,\allowbreak y$]-module; if it were free, its wedge with itself
+would have to vanish.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.4; book page(s) 532.
+\begin{exercise}[4.4]
+Let $F_{1}$ and $F_{2}$ be free $R$-modules of finite rank.
+\[
+\bookbox{329.899}{60.279}{48.929}{%
+  \bookrun{cmsy10}{9.9626}{260.379}{51.609}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{48.909}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{48.909}{Construct}%
+  \bookrun{cmr10}{9.9626}{57.170}{48.909}{a}%
+  \bookrun{cmr10}{9.9626}{65.450}{48.909}{\char96{}meaningful\char39{}}%
+  \bookrun{cmr10}{9.9626}{122.176}{48.909}{isomorphism}%
+  \bookrun{cmr10}{9.9626}{180.481}{48.909}{det\char40{}}%
+  \bookrun{cmmi10}{9.9626}{198.221}{48.909}{F}%
+  \bookrun{cmr10}{9.9626}{209.079}{48.909}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{215.199}{48.909}{\char10{}}%
+  \bookrun{cmr10}{9.9626}{225.159}{48.909}{det\char40{}}%
+  \bookrun{cmmi10}{9.9626}{242.859}{48.909}{F}%
+  \bookrun{cmr10}{9.9626}{253.719}{48.909}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{270.879}{48.909}{det\char40{}}%
+  \bookrun{cmmi10}{9.9626}{288.639}{48.909}{F}%
+  \bookrun{cmsy10}{9.9626}{301.719}{48.909}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{311.679}{48.909}{F}%
+  \bookrun{cmr10}{9.9626}{322.539}{48.909}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{260.379}{48.429}{\char61{}}%
+  \bookrun{cmr7}{6.9739}{204.639}{47.409}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{249.279}{47.409}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{295.059}{47.409}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{318.099}{47.409}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{0.701}{33.369}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{33.369}{More}%
+  \bookrun{cmr10}{9.9626}{36.411}{33.369}{generally}%
+  \bookrun{cmr10}{9.9626}{74.629}{33.369}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{80.749}{33.369}{pro}%
+  \bookrun{cmr10}{9.9626}{94.848}{33.369}{v}%
+  \bookrun{cmr10}{9.9626}{99.828}{33.369}{e}%
+  \bookrun{cmr10}{9.9626}{107.568}{33.369}{that}%
+  \bookrun{cmex10}{9.9626}{155.980}{23.469}{\char77{}}%
+  \bookrun{msbm10}{9.9626}{83.499}{20.889}{V}%
+  \bookrun{msbm10}{9.9626}{178.719}{20.889}{V}%
+  \bookrun{msbm10}{9.9626}{229.779}{20.889}{V}%
+  \bookrun{cmmi7}{6.9739}{236.979}{18.789}{j}%
+  \bookrun{cmmi7}{6.9739}{90.699}{18.429}{r}%
+  \bookrun{cmmi7}{6.9739}{185.919}{18.429}{i}%
+  \bookrun{cmsy10}{9.9626}{141.639}{16.689}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{97.239}{14.049}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{101.140}{14.049}{F}%
+  \bookrun{cmsy10}{9.9626}{114.159}{14.049}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{124.119}{14.049}{F}%
+  \bookrun{cmr10}{9.9626}{135.039}{14.049}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{174.819}{14.049}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{192.459}{14.049}{F}%
+  \bookrun{cmr10}{9.9626}{203.319}{14.049}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{209.439}{14.049}{\char10{}}%
+  \bookrun{cmr10}{9.9626}{225.939}{14.049}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{243.519}{14.049}{F}%
+  \bookrun{cmr10}{9.9626}{254.379}{14.049}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{258.280}{14.049}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{141.639}{13.509}{\char61{}}%
+  \bookrun{cmr7}{6.9739}{107.559}{12.549}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{130.539}{12.549}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{198.879}{12.549}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{217.179}{12.549}{R}%
+  \bookrun{cmr7}{6.9739}{249.939}{12.549}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{90.699}{11.589}{R}%
+  \bookrun{cmmi7}{6.9739}{185.919}{11.589}{R}%
+  \bookrun{cmmi7}{6.9739}{236.979}{11.109}{R}%
+  \bookrun{cmmi7}{6.9739}{152.199}{2.289}{i}%
+  \bookrun{cmr7}{6.9739}{155.020}{2.289}{\char43{}}%
+  \bookrun{cmmi7}{6.9739}{161.140}{2.289}{j}%
+  \bookrun{cmr7}{6.9739}{164.860}{2.289}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{170.981}{2.289}{r}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.5; book page(s) 532.
+\begin{exercise}[4.5]
+$\triangleright$ Verify that the multilinear map $\varphi _{I}$ defined in the proof of Lemma $4.3$ is
+alternating. $[\mathsection 4.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.6; book page(s) 532.
+\begin{exercise}[4.6]
+Let $V$ be a vector space, and let $v_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak v_{\ell }\in V.$ Prove that $v_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak v_{\ell }$ are
+linearly independent if and only if $v_{1}\wedge \cdot \cdot \cdot \wedge v_{\ell }\not =0.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.7; book page(s) 532.
+\begin{exercise}[4.7]
+$\neg$ Let $V$ be a $k$-vector space, and let $\{v_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak v_{\ell }\},\allowbreak \{w_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak w_{\ell }\}$ be two sets of
+linearly independent vectors in $V.$ Prove that $\{v_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak v_{\ell }\},\allowbreak \{w_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak w_{\ell }\}$ span the
+\[
+\bookbox{360.019}{25.593}{4.763}{%
+  \bookrun{cmr10}{9.9626}{0.701}{16.923}{same}%
+  \bookrun{cmr10}{9.9626}{24.723}{16.923}{subspace}%
+  \bookrun{cmr10}{9.9626}{65.350}{16.923}{of}%
+  \bookrun{cmmi10}{9.9626}{75.701}{16.923}{V}%
+  \bookrun{cmr10}{9.9626}{86.081}{16.923}{if}%
+  \bookrun{cmr10}{9.9626}{94.238}{16.923}{and}%
+  \bookrun{cmr10}{9.9626}{112.662}{16.923}{only}%
+  \bookrun{cmr10}{9.9626}{133.606}{16.923}{if}%
+  \bookrun{cmmi10}{9.9626}{141.761}{16.923}{v}%
+  \bookrun{cmsy10}{9.9626}{151.299}{16.923}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{158.259}{16.923}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{162.699}{16.923}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{167.139}{16.923}{\char1{}\char94{}}%
+  \bookrun{cmmi10}{9.9626}{177.099}{16.923}{v}%
+  \bookrun{cmr10}{9.9626}{188.139}{16.923}{and}%
+  \bookrun{cmmi10}{9.9626}{206.499}{16.923}{w}%
+  \bookrun{cmsy10}{9.9626}{218.439}{16.923}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{225.399}{16.923}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{229.839}{16.923}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{234.280}{16.923}{\char1{}\char94{}}%
+  \bookrun{cmmi10}{9.9626}{244.179}{16.923}{w}%
+  \bookrun{cmr10}{9.9626}{257.499}{16.923}{are}%
+  \bookrun{cmr10}{9.9626}{273.165}{16.923}{nonzero}%
+  \bookrun{cmr10}{9.9626}{309.343}{16.923}{m}%
+  \bookrun{cmr10}{9.9626}{317.323}{16.923}{ultiples}%
+  \bookrun{cmr10}{9.9626}{351.285}{16.923}{of}%
+  \bookrun{cmr7}{6.9739}{146.559}{15.423}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{181.899}{15.423}{\char96{}}%
+  \bookrun{cmr7}{6.9739}{213.639}{15.423}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{251.319}{15.423}{\char96{}}%
+  \bookrun{msbm10}{9.9626}{62.019}{11.583}{V}%
+  \bookrun{cmmi7}{6.9739}{69.159}{9.123}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{eac}%
+  \bookrun{cmr10}{9.9626}{14.265}{4.743}{h}%
+  \bookrun{cmr10}{9.9626}{23.505}{4.743}{other}%
+  \bookrun{cmr10}{9.9626}{49.904}{4.743}{in}%
+  \bookrun{cmr10}{9.9626}{74.019}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{77.919}{4.743}{V}%
+  \bookrun{cmr10}{9.9626}{85.959}{4.743}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{98.174}{4.743}{\char40{}F}%
+  \bookrun{cmr10}{9.9626}{107.690}{4.743}{or}%
+  \bookrun{cmr10}{9.9626}{120.301}{4.743}{the}%
+  \bookrun{cmr10}{9.9626}{137.815}{4.743}{in}%
+  \bookrun{cmr10}{9.9626}{145.796}{4.743}{teresting}%
+  \bookrun{cmr10}{9.9626}{187.313}{4.743}{direction\char44{}}%
+  \bookrun{cmr10}{9.9626}{232.109}{4.743}{if}%
+  \bookrun{cmsy10}{9.9626}{241.661}{4.743}{\char104{}}%
+  \bookrun{cmmi10}{9.9626}{245.561}{4.743}{v}%
+  \bookrun{cmmi10}{9.9626}{254.859}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{259.299}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{263.740}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{268.180}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{272.560}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{277.000}{4.743}{v}%
+  \bookrun{cmsy10}{9.9626}{285.639}{4.743}{\char105{}}%
+  \bookrun{cmsy10}{9.9626}{292.958}{4.743}{\char54{}}%
+  \bookrun{cmr10}{9.9626}{292.958}{4.743}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{304.119}{4.743}{\char104{}}%
+  \bookrun{cmmi10}{9.9626}{308.019}{4.743}{w}%
+  \bookrun{cmmi10}{9.9626}{319.599}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{324.039}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{328.480}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{332.920}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{337.300}{4.743}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{341.740}{4.743}{w}%
+  \bookrun{cmsy10}{9.9626}{352.659}{4.743}{\char105{}}%
+  \bookrun{cmr10}{9.9626}{356.559}{4.743}{\char44{}}%
+  \bookrun{cmr7}{6.9739}{250.359}{3.243}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{281.799}{3.243}{\char96{}}%
+  \bookrun{cmr7}{6.9739}{315.159}{3.243}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{348.879}{3.243}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{69.159}{2.283}{k}%
+}
+\]
+there must be a vector $u$ belonging to the first subspace but not to the second.
+\[
+\bookbox{343.305}{15.402}{4.783}{%
+  \bookrun{msbm10}{9.9626}{306.159}{11.643}{V}%
+  \bookrun{cmsy7}{6.9739}{313.359}{9.123}{\char3{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{What}%
+  \bookrun{cmr10}{9.9626}{28.573}{4.743}{can}%
+  \bookrun{cmr10}{9.9626}{46.852}{4.743}{y}%
+  \bookrun{cmr10}{9.9626}{51.832}{4.743}{ou}%
+  \bookrun{cmr10}{9.9626}{65.630}{4.743}{sa}%
+  \bookrun{cmr10}{9.9626}{74.233}{4.743}{y}%
+  \bookrun{cmr10}{9.9626}{82.873}{4.743}{about}%
+  \bookrun{cmr10}{9.9626}{111.380}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{115.301}{4.743}{v}%
+  \bookrun{cmsy10}{9.9626}{126.819}{4.743}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{135.639}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{140.079}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{144.519}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{149.500}{4.743}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{158.379}{4.743}{v}%
+  \bookrun{cmr10}{9.9626}{167.019}{4.743}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{173.139}{4.743}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{181.959}{4.743}{u}%
+  \bookrun{cmr10}{9.9626}{191.019}{4.743}{and}%
+  \bookrun{cmr10}{9.9626}{210.339}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{214.238}{4.743}{w}%
+  \bookrun{cmsy10}{9.9626}{228.039}{4.743}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{236.918}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{241.359}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{245.799}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{250.719}{4.743}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{259.599}{4.743}{w}%
+  \bookrun{cmr10}{9.9626}{270.579}{4.743}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{276.639}{4.743}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{285.519}{4.743}{u}%
+  \bookrun{cmr10}{9.9626}{294.519}{4.743}{in}%
+  \bookrun{cmr10}{9.9626}{318.279}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{322.179}{4.743}{V}%
+  \bookrun{cmr10}{9.9626}{330.159}{4.743}{\char41{}\char63{}\char41{}}%
+  \bookrun{cmr7}{6.9739}{120.099}{3.243}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{163.179}{3.243}{\char96{}}%
+  \bookrun{cmr7}{6.9739}{221.379}{3.243}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{266.739}{3.243}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{313.359}{2.283}{k}%
+}
+\]
+Deduce that there is an injective function from the Grassmannian of $\ell$-di-
+\[
+\bookbox{360.073}{15.274}{4.803}{%
+  \bookrun{msbm10}{9.9626}{313.478}{11.643}{V}%
+  \bookrun{cmmi7}{6.9739}{320.678}{9.183}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.803}{mensional}%
+  \bookrun{cmr10}{9.9626}{47.645}{4.803}{subspaces}%
+  \bookrun{cmr10}{9.9626}{93.605}{4.803}{of}%
+  \bookrun{cmmi10}{9.9626}{105.341}{4.803}{V}%
+  \bookrun{cmr10}{9.9626}{117.041}{4.803}{\char40{}Exercise}%
+  \bookrun{cmr10}{9.9626}{160.549}{4.803}{VI\char46{}\char50{}\char46{}\char49{}\char51{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{199.747}{4.803}{to}%
+  \bookrun{cmr10}{9.9626}{212.347}{4.803}{the}%
+  \bookrun{cmr10}{9.9626}{229.881}{4.803}{pro}%
+  \bookrun{cmr10}{9.9626}{244.834}{4.803}{jectiv}%
+  \bookrun{cmr10}{9.9626}{268.362}{4.803}{e}%
+  \bookrun{cmr10}{9.9626}{276.523}{4.803}{space}%
+  \bookrun{msbm10}{9.9626}{303.520}{4.803}{P}%
+  \bookrun{cmr10}{9.9626}{309.580}{4.803}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{325.598}{4.803}{V}%
+  \bookrun{cmr10}{9.9626}{333.638}{4.803}{\char41{}\char58{}}%
+  \bookrun{cmr10}{9.9626}{345.507}{4.803}{the}%
+  \bookrun{cmmi7}{6.9739}{320.678}{2.283}{k}%
+}
+\]
+Grassmannian is identified with the set of `pure wedges' in the projectivization of
+\[
+\bookbox{359.922}{15.214}{4.763}{%
+  \bookrun{msbm10}{9.9626}{84.279}{11.583}{V}%
+  \bookrun{cmmi7}{6.9739}{91.479}{9.123}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{the}%
+  \bookrun{cmr10}{9.9626}{17.985}{4.743}{exterior}%
+  \bookrun{cmr10}{9.9626}{55.071}{4.743}{po}%
+  \bookrun{cmr10}{9.9626}{65.571}{4.743}{w}%
+  \bookrun{cmr10}{9.9626}{72.472}{4.743}{er}%
+  \bookrun{cmr10}{9.9626}{96.399}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{100.300}{4.743}{V}%
+  \bookrun{cmr10}{9.9626}{108.280}{4.743}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{119.891}{4.743}{This}%
+  \bookrun{cmr10}{9.9626}{142.831}{4.743}{is}%
+  \bookrun{cmr10}{9.9626}{153.037}{4.743}{called}%
+  \bookrun{cmr10}{9.9626}{181.414}{4.743}{the}%
+  \bookrun{cmti10}{9.9626}{198.760}{4.743}{Plu}%
+  \bookrun{cmti10}{9.9626}{208.181}{4.743}{\char127{}cker}%
+  \bookrun{cmti10}{9.9626}{235.152}{4.743}{emb}%
+  \bookrun{cmti10}{9.9626}{251.936}{4.743}{e}%
+  \bookrun{cmti10}{9.9626}{256.016}{4.743}{dding}%
+  \bookrun{cmr10}{9.9626}{283.781}{4.743}{of}%
+  \bookrun{cmr10}{9.9626}{295.298}{4.743}{the}%
+  \bookrun{cmr10}{9.9626}{312.603}{4.743}{Grassman\char45{}}%
+  \bookrun{cmmi7}{6.9739}{91.479}{2.283}{k}%
+}
+\]
+nian. $[4.8]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.8; book page(s) 533.
+\begin{exercise}[4.8]
+The Plu¨cker embedding described in Exercise $4.7$ realizes the Grassman-
+\[
+\bookbox{360.090}{39.508}{29.843}{%
+  \bookrun{cmr7}{6.9739}{202.780}{33.423}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{29.823}{nian}%
+  \bookrun{cmr10}{9.9626}{22.952}{29.823}{Gr}%
+  \bookrun{cmr10}{9.9626}{39.580}{29.823}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{48.460}{29.823}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{52.900}{29.823}{\char52{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{65.259}{29.823}{of}%
+  \bookrun{cmr10}{9.9626}{76.777}{29.823}{\char50{}\char45{}dimensional}%
+  \bookrun{cmr10}{9.9626}{140.118}{29.823}{subspaces}%
+  \bookrun{cmr10}{9.9626}{185.838}{29.823}{of}%
+  \bookrun{cmmi10}{9.9626}{197.321}{29.823}{k}%
+  \bookrun{cmr10}{9.9626}{210.760}{29.823}{as}%
+  \bookrun{cmr10}{9.9626}{223.189}{29.823}{a}%
+  \bookrun{cmr10}{9.9626}{231.650}{29.823}{subset}%
+  \bookrun{cmr10}{9.9626}{262.429}{29.823}{of}%
+  \bookrun{cmr10}{9.9626}{273.959}{29.823}{the}%
+  \bookrun{cmr10}{9.9626}{291.290}{29.823}{pro}%
+  \bookrun{cmr10}{9.9626}{306.234}{29.823}{jectivization}%
+  \bookrun{cmmi7}{6.9739}{34.720}{28.323}{k}%
+  \bookrun{msbm10}{9.9626}{12.040}{24.303}{V}%
+  \bookrun{cmr7}{6.9739}{19.240}{21.843}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{33.520}{21.063}{\char52{}}%
+  \bookrun{cmr7}{6.9739}{60.700}{21.063}{\char54{}}%
+  \bookrun{cmr7}{6.9739}{130.720}{21.063}{\char53{}}%
+  \bookrun{cmsy10}{9.9626}{44.680}{20.103}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{17.464}{of}%
+  \bookrun{cmr10}{9.9626}{24.160}{17.463}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{28.060}{17.463}{k}%
+  \bookrun{cmr10}{9.9626}{38.020}{17.463}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{55.240}{17.463}{k}%
+  \bookrun{cmr10}{9.9626}{65.260}{17.463}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{72.520}{17.463}{Gr}%
+  \bookrun{cmr10}{9.9626}{89.140}{17.463}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{98.020}{17.463}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{102.460}{17.463}{\char52{}\char41{}}%
+  \bookrun{cmsy10}{9.9626}{114.100}{17.463}{\char18{}}%
+  \bookrun{msbm10}{9.9626}{124.661}{17.463}{P}%
+  \bookrun{cmr10}{9.9626}{135.640}{17.463}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{142.960}{17.463}{Choose}%
+  \bookrun{cmr10}{9.9626}{177.693}{17.463}{pro}%
+  \bookrun{cmr10}{9.9626}{192.635}{17.463}{jectiv}%
+  \bookrun{cmr10}{9.9626}{216.156}{17.463}{e}%
+  \bookrun{cmr10}{9.9626}{223.896}{17.463}{coordinates}%
+  \bookrun{cmr10}{9.9626}{276.882}{17.463}{\char40{}Exercise}%
+  \bookrun{cmr10}{9.9626}{319.985}{17.463}{VI}%
+  \bookrun{cmr10}{9.9626}{331.385}{17.463}{I\char46{}\char50{}\char46{}\char50{}\char48{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{44.680}{16.923}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{84.220}{15.963}{k}%
+  \bookrun{cmmi7}{6.9739}{19.240}{14.943}{k}%
+  \bookrun{cmmi7}{6.9739}{130.720}{14.583}{k}%
+  \bookrun{msbm10}{9.9626}{148.420}{11.583}{V}%
+  \bookrun{cmr7}{6.9739}{155.620}{9.123}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{166.000}{8.343}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{0.701}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.601}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{20.320}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{24.760}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{40.540}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{44.980}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{60.760}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{65.200}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{81.040}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{85.420}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{101.260}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{105.640}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{119.800}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{126.940}{4.743}{in}%
+  \bookrun{msbm10}{9.9626}{138.460}{4.743}{P}%
+  \bookrun{cmr10}{9.9626}{144.520}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{160.540}{4.743}{k}%
+  \bookrun{cmr10}{9.9626}{170.500}{4.743}{\char41{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{180.367}{4.743}{listed}%
+  \bookrun{cmr10}{9.9626}{206.925}{4.743}{according}%
+  \bookrun{cmr10}{9.9626}{251.674}{4.743}{to}%
+  \bookrun{cmr10}{9.9626}{263.795}{4.743}{the}%
+  \bookrun{cmr10}{9.9626}{280.906}{4.743}{corresponding}%
+  \bookrun{cmr10}{9.9626}{344.889}{4.743}{mi\char45{}}%
+  \bookrun{cmr7}{6.9739}{10.300}{3.243}{\char49{}\char50{}}%
+  \bookrun{cmr7}{6.9739}{30.460}{3.243}{\char49{}\char51{}}%
+  \bookrun{cmr7}{6.9739}{50.680}{3.243}{\char49{}\char52{}}%
+  \bookrun{cmr7}{6.9739}{70.900}{3.243}{\char50{}\char51{}}%
+  \bookrun{cmr7}{6.9739}{91.120}{3.243}{\char50{}\char52{}}%
+  \bookrun{cmr7}{6.9739}{111.340}{3.243}{\char51{}\char52{}}%
+  \bookrun{cmmi7}{6.9739}{155.620}{2.283}{k}%
+}
+\]
+nors, as in Example $4.5.$ Prove that Gr\bookbox{28.430}{12.176}{3.823}{%
+  \bookrun{cmr10}{9.9626}{5.560}{3.783}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{14.440}{3.783}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{18.880}{3.783}{\char52{}\char41{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+} is the locus of zeros
+\[
+\bookbox{127.245}{12.459}{3.769}{%
+  \bookrun{rsfs10}{9.9626}{0.700}{3.789}{V}%
+  \bookrun{cmr10}{9.9626}{9.640}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{13.541}{3.789}{x}%
+  \bookrun{cmmi10}{9.9626}{27.640}{3.789}{x}%
+  \bookrun{cmsy10}{9.9626}{43.960}{3.789}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{53.919}{3.789}{x}%
+  \bookrun{cmmi10}{9.9626}{68.080}{3.789}{x}%
+  \bookrun{cmr10}{9.9626}{84.400}{3.789}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{94.359}{3.789}{x}%
+  \bookrun{cmmi10}{9.9626}{108.520}{3.789}{x}%
+  \bookrun{cmr10}{9.9626}{122.680}{3.789}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{19.240}{2.289}{\char49{}\char50{}}%
+  \bookrun{cmr7}{6.9739}{33.340}{2.289}{\char51{}\char52{}}%
+  \bookrun{cmr7}{6.9739}{59.620}{2.289}{\char49{}\char51{}}%
+  \bookrun{cmr7}{6.9739}{73.780}{2.289}{\char50{}\char52{}}%
+  \bookrun{cmr7}{6.9739}{100.060}{2.289}{\char49{}\char52{}}%
+  \bookrun{cmr7}{6.9739}{114.220}{2.289}{\char50{}\char51{}}%
+}
+\]
+(notation as in Exercise VII.2.21). (Remember that you know how to write every
+point of Gr\bookbox{31.194}{12.176}{3.743}{%
+  \bookrun{cmr10}{9.9626}{5.560}{3.783}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{14.440}{3.783}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{18.880}{3.783}{\char52{}\char41{}\char58{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+} look back at Exercise VI.2.14.)
+Thus, Gr\bookbox{28.490}{12.176}{3.783}{%
+  \bookrun{cmr10}{9.9626}{5.620}{3.783}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{14.500}{3.783}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{18.940}{3.783}{\char52{}\char41{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{k}%
+} may be viewed as a projective algebraic set. In fact, all Grassmannians may be similarly realized as projective algebraic sets (in the sense of
+Exercise $4.11)$ via the corresponding Plu¨cker embeddings.
+\[
+\bookbox{360.043}{39.208}{17.263}{%
+  \bookrun{cmr7}{6.9739}{266.319}{33.123}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{18.579}{29.463}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.929}{29.463}{v}%
+  \bookrun{cmr10}{9.9626}{38.910}{29.463}{e}%
+  \bookrun{cmr10}{9.9626}{46.650}{29.463}{that}%
+  \bookrun{cmr10}{9.9626}{68.141}{29.463}{Gr}%
+  \bookrun{cmr10}{9.9626}{84.759}{29.463}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{93.639}{29.463}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{98.079}{29.463}{\char52{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{110.145}{29.463}{ma}%
+  \bookrun{cmr10}{9.9626}{123.128}{29.463}{y}%
+  \bookrun{cmr10}{9.9626}{131.648}{29.463}{be}%
+  \bookrun{cmr10}{9.9626}{145.148}{29.463}{co}%
+  \bookrun{cmr10}{9.9626}{154.269}{29.463}{v}%
+  \bookrun{cmr10}{9.9626}{159.249}{29.463}{ered}%
+  \bookrun{cmr10}{9.9626}{180.764}{29.463}{with}%
+  \bookrun{cmr10}{9.9626}{203.294}{29.463}{six}%
+  \bookrun{cmr10}{9.9626}{218.567}{29.463}{copies}%
+  \bookrun{cmr10}{9.9626}{247.857}{29.463}{of}%
+  \bookrun{msbm10}{9.9626}{259.120}{29.463}{A}%
+  \bookrun{cmr10}{9.9626}{271.179}{29.463}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{278.379}{29.463}{\char40{}Recall}%
+  \bookrun{cmr10}{9.9626}{312.174}{29.463}{from}%
+  \bookrun{cmr10}{9.9626}{335.630}{29.463}{Exer\char45{}}%
+  \bookrun{cmmi7}{6.9739}{79.839}{27.963}{k}%
+  \bookrun{cmmi7}{6.9739}{266.319}{26.643}{k}%
+  \bookrun{cmr7}{6.9739}{84.999}{20.883}{\char53{}}%
+  \bookrun{cmr7}{6.9739}{247.539}{20.883}{\char53{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{17.283}{cise}%
+  \bookrun{cmr10}{9.9626}{19.258}{17.283}{VI}%
+  \bookrun{cmr10}{9.9626}{30.633}{17.283}{I\char46{}\char50{}\char46{}\char50{}\char48{}}%
+  \bookrun{cmr10}{9.9626}{57.643}{17.283}{that}%
+  \bookrun{msbm10}{9.9626}{78.941}{17.283}{P}%
+  \bookrun{cmr10}{9.9626}{92.919}{17.283}{ma}%
+  \bookrun{cmr10}{9.9626}{105.903}{17.283}{y}%
+  \bookrun{cmr10}{9.9626}{114.243}{17.283}{be}%
+  \bookrun{cmr10}{9.9626}{127.503}{17.283}{co}%
+  \bookrun{cmr10}{9.9626}{136.624}{17.283}{v}%
+  \bookrun{cmr10}{9.9626}{141.604}{17.283}{ered}%
+  \bookrun{cmr10}{9.9626}{162.881}{17.283}{with}%
+  \bookrun{cmr10}{9.9626}{185.234}{17.283}{six}%
+  \bookrun{cmr10}{9.9626}{200.209}{17.283}{copies}%
+  \bookrun{cmr10}{9.9626}{229.323}{17.283}{of}%
+  \bookrun{msbm10}{9.9626}{240.339}{17.283}{A}%
+  \bookrun{cmr10}{9.9626}{252.459}{17.283}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{258.339}{17.283}{pro}%
+  \bookrun{cmr10}{9.9626}{272.443}{17.283}{v}%
+  \bookrun{cmr10}{9.9626}{277.423}{17.283}{e}%
+  \bookrun{cmr10}{9.9626}{284.863}{17.283}{that}%
+  \bookrun{cmr10}{9.9626}{306.163}{17.283}{the}%
+  \bookrun{cmr10}{9.9626}{323.014}{17.283}{in}%
+  \bookrun{cmr10}{9.9626}{330.994}{17.283}{tersec\char45{}}%
+  \bookrun{cmmi7}{6.9739}{84.999}{14.463}{k}%
+  \bookrun{cmmi7}{6.9739}{247.539}{14.463}{k}%
+  \bookrun{cmr7}{6.9739}{228.159}{8.703}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.103}{tion}%
+  \bookrun{cmr10}{9.9626}{21.147}{5.103}{of}%
+  \bookrun{cmr10}{9.9626}{32.496}{5.103}{eac}%
+  \bookrun{cmr10}{9.9626}{46.055}{5.103}{h}%
+  \bookrun{cmr10}{9.9626}{54.934}{5.103}{with}%
+  \bookrun{cmr10}{9.9626}{77.593}{5.103}{Gr}%
+  \bookrun{cmr10}{9.9626}{94.239}{5.103}{\char40{}\char50{}}%
+  \bookrun{cmmi10}{9.9626}{103.119}{5.103}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{107.559}{5.103}{\char52{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{119.685}{5.103}{ma}%
+  \bookrun{cmr10}{9.9626}{132.670}{5.103}{y}%
+  \bookrun{cmr10}{9.9626}{141.309}{5.103}{be}%
+  \bookrun{cmr10}{9.9626}{154.869}{5.103}{iden}%
+  \bookrun{cmr10}{9.9626}{172.812}{5.103}{ti\char12{}ed}%
+  \bookrun{cmr10}{9.9626}{198.319}{5.103}{with}%
+  \bookrun{msbm10}{9.9626}{220.959}{5.103}{A}%
+  \bookrun{cmr10}{9.9626}{236.379}{5.103}{in}%
+  \bookrun{cmr10}{9.9626}{248.022}{5.103}{a}%
+  \bookrun{cmr10}{9.9626}{256.302}{5.103}{natural}%
+  \bookrun{cmr10}{9.9626}{291.215}{5.103}{w}%
+  \bookrun{cmr10}{9.9626}{298.115}{5.103}{a}%
+  \bookrun{cmr10}{9.9626}{302.796}{5.103}{y}%
+  \bookrun{cmr10}{9.9626}{307.236}{5.103}{\char46{}\char41{}}%
+  \bookrun{cmmi7}{6.9739}{89.319}{3.603}{k}%
+  \bookrun{cmmi7}{6.9739}{228.159}{2.283}{k}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.9; book page(s) 533.
+\begin{exercise}[4.9]
+Assume $2$ is a unit in $R,\allowbreak $ and let $F$ be a free $R$-module of finite rank.
+\[
+\bookbox{360.044}{150.928}{35.423}{%
+  \bookrun{msbm10}{9.9626}{116.619}{147.303}{V}%
+  \bookrun{cmr7}{6.9739}{123.819}{144.843}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{171.219}{144.063}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{8.441}{140.404}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.400}{140.404}{De\char12{}ne}%
+  \bookrun{cmr10}{9.9626}{50.196}{140.404}{a}%
+  \bookrun{cmr10}{9.9626}{59.436}{140.404}{function}%
+  \bookrun{cmmi10}{9.9626}{99.401}{140.404}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{109.541}{140.404}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{130.359}{140.403}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{134.259}{140.403}{F}%
+  \bookrun{cmr10}{9.9626}{142.059}{140.403}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{150.279}{140.403}{\char33{}}%
+  \bookrun{msbm10}{9.9626}{164.559}{140.403}{T}%
+  \bookrun{cmr10}{9.9626}{177.759}{140.403}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{181.659}{140.403}{F}%
+  \bookrun{cmr10}{9.9626}{189.459}{140.403}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{197.569}{140.403}{on}%
+  \bookrun{cmr10}{9.9626}{212.324}{140.403}{a}%
+  \bookrun{cmr10}{9.9626}{221.550}{140.403}{basis}%
+  \bookrun{cmmi10}{9.9626}{246.999}{140.403}{e}%
+  \bookrun{cmsy10}{9.9626}{257.799}{140.403}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{267.279}{140.403}{e}%
+  \bookrun{cmr10}{9.9626}{276.099}{140.403}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{283.359}{140.403}{i}%
+  \bookrun{cmmi10}{9.9626}{291.158}{140.403}{\char60{}}%
+  \bookrun{cmmi10}{9.9626}{303.218}{140.403}{j}%
+  \bookrun{cmr10}{9.9626}{307.898}{140.403}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{315.158}{140.403}{b}%
+  \bookrun{cmr10}{9.9626}{320.379}{140.403}{y}%
+  \bookrun{cmr10}{9.9626}{329.919}{140.403}{setting}%
+  \bookrun{cmmi7}{6.9739}{251.619}{138.903}{i}%
+  \bookrun{cmmi7}{6.9739}{271.899}{138.903}{j}%
+  \bookrun{cmmi7}{6.9739}{123.819}{137.943}{R}%
+  \bookrun{cmmi7}{6.9739}{171.219}{137.703}{R}%
+  \bookrun{cmr7}{6.9739}{73.959}{132.063}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{18.399}{128.163}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{24.219}{128.163}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{28.120}{128.163}{e}%
+  \bookrun{cmsy10}{9.9626}{38.079}{128.163}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{46.779}{128.163}{e}%
+  \bookrun{cmr10}{9.9626}{55.599}{128.163}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{62.259}{128.163}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{79.119}{128.163}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{83.019}{128.163}{e}%
+  \bookrun{cmsy10}{9.9626}{93.039}{128.163}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{102.819}{128.163}{e}%
+  \bookrun{cmsy10}{9.9626}{113.739}{128.163}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{123.519}{128.163}{e}%
+  \bookrun{cmsy10}{9.9626}{134.439}{128.163}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{144.219}{128.163}{e}%
+  \bookrun{cmr10}{9.9626}{152.199}{128.163}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{159.279}{128.163}{and}%
+  \bookrun{cmr10}{9.9626}{178.613}{128.163}{extending}%
+  \bookrun{cmr10}{9.9626}{224.175}{128.163}{b}%
+  \bookrun{cmr10}{9.9626}{229.395}{128.163}{y}%
+  \bookrun{cmr10}{9.9626}{237.915}{128.163}{linearit}%
+  \bookrun{cmr10}{9.9626}{268.652}{128.163}{y}%
+  \bookrun{cmr10}{9.9626}{273.092}{128.163}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{280.292}{128.163}{Pro}%
+  \bookrun{cmr10}{9.9626}{295.650}{128.163}{v}%
+  \bookrun{cmr10}{9.9626}{300.631}{128.163}{e}%
+  \bookrun{cmr10}{9.9626}{308.311}{128.163}{that}%
+  \bookrun{cmmi10}{9.9626}{329.800}{128.163}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{338.860}{128.163}{is}%
+  \bookrun{cmr10}{9.9626}{348.819}{128.163}{an}%
+  \bookrun{cmmi7}{6.9739}{32.739}{126.663}{i}%
+  \bookrun{cmmi7}{6.9739}{51.399}{126.663}{j}%
+  \bookrun{cmmi7}{6.9739}{87.639}{126.663}{i}%
+  \bookrun{cmmi7}{6.9739}{107.439}{126.663}{j}%
+  \bookrun{cmmi7}{6.9739}{128.139}{126.663}{j}%
+  \bookrun{cmmi7}{6.9739}{148.839}{126.663}{i}%
+  \bookrun{cmr7}{6.9739}{73.959}{124.743}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{270.879}{119.223}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{115.324}{injectiv}%
+  \bookrun{cmr10}{9.9626}{50.172}{115.324}{e}%
+  \bookrun{cmr10}{9.9626}{58.271}{115.324}{homomorphism}%
+  \bookrun{cmr10}{9.9626}{129.142}{115.324}{of}%
+  \bookrun{cmmi10}{9.9626}{140.920}{115.324}{R}%
+  \bookrun{cmr10}{9.9626}{148.541}{115.324}{\char45{}modules}%
+  \bookrun{cmr10}{9.9626}{191.401}{115.324}{and}%
+  \bookrun{cmmi10}{9.9626}{211.121}{115.324}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{216.941}{115.324}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{220.841}{115.324}{f}%
+  \bookrun{cmsy10}{9.9626}{232.659}{115.323}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{241.779}{115.323}{f}%
+  \bookrun{cmr10}{9.9626}{251.139}{115.323}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{258.458}{115.323}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{276.039}{115.323}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{279.939}{115.323}{f}%
+  \bookrun{cmsy10}{9.9626}{291.759}{115.323}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{301.959}{115.323}{f}%
+  \bookrun{cmsy10}{9.9626}{313.779}{115.323}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{324.039}{115.323}{f}%
+  \bookrun{cmsy10}{9.9626}{335.859}{115.323}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{346.119}{115.323}{f}%
+  \bookrun{cmr10}{9.9626}{355.479}{115.323}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{225.699}{113.823}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{246.639}{113.823}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{284.799}{113.823}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{306.819}{113.823}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{328.899}{113.823}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{350.979}{113.823}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{270.879}{111.903}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{18.400}{103.083}{for}%
+  \bookrun{cmr10}{9.9626}{33.630}{103.083}{all}%
+  \bookrun{cmmi10}{9.9626}{47.500}{103.083}{f}%
+  \bookrun{cmmi10}{9.9626}{56.799}{103.083}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{61.239}{103.083}{f}%
+  \bookrun{cmsy10}{9.9626}{73.359}{103.083}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{82.778}{103.083}{F}%
+  \bookrun{cmr10}{9.9626}{90.578}{103.083}{\char46{}}%
+  \bookrun{cmr7}{6.9739}{52.359}{101.583}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{66.099}{101.583}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{122.499}{91.503}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{169.959}{91.503}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{87.903}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.398}{87.903}{De\char12{}ne}%
+  \bookrun{cmr10}{9.9626}{50.194}{87.903}{a}%
+  \bookrun{cmr10}{9.9626}{59.434}{87.903}{function}%
+  \bookrun{cmmi10}{9.9626}{99.459}{87.903}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{109.839}{87.903}{\char58{}}%
+  \bookrun{msbm10}{9.9626}{116.979}{87.903}{S}%
+  \bookrun{cmr10}{9.9626}{129.039}{87.903}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{132.939}{87.903}{F}%
+  \bookrun{cmr10}{9.9626}{140.739}{87.903}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{148.959}{87.903}{\char33{}}%
+  \bookrun{msbm10}{9.9626}{163.299}{87.903}{T}%
+  \bookrun{cmr10}{9.9626}{176.439}{87.903}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{180.339}{87.903}{F}%
+  \bookrun{cmr10}{9.9626}{188.139}{87.903}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{196.279}{87.903}{on}%
+  \bookrun{cmr10}{9.9626}{211.064}{87.903}{a}%
+  \bookrun{cmr10}{9.9626}{220.320}{87.903}{basis}%
+  \bookrun{cmmi10}{9.9626}{245.740}{87.903}{e}%
+  \bookrun{cmsy10}{9.9626}{256.539}{87.903}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{267.159}{87.903}{e}%
+  \bookrun{cmr10}{9.9626}{275.979}{87.903}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{283.298}{87.903}{i}%
+  \bookrun{cmsy10}{9.9626}{291.098}{87.903}{\char20{}}%
+  \bookrun{cmmi10}{9.9626}{303.158}{87.903}{j}%
+  \bookrun{cmr10}{9.9626}{307.838}{87.903}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{315.158}{87.903}{b}%
+  \bookrun{cmr10}{9.9626}{320.378}{87.903}{y}%
+  \bookrun{cmr10}{9.9626}{329.918}{87.903}{setting}%
+  \bookrun{cmmi7}{6.9739}{250.359}{86.403}{i}%
+  \bookrun{cmmi7}{6.9739}{271.779}{86.403}{j}%
+  \bookrun{cmmi7}{6.9739}{122.499}{85.143}{R}%
+  \bookrun{cmmi7}{6.9739}{169.959}{85.143}{R}%
+  \bookrun{cmr7}{6.9739}{75.039}{79.563}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{18.399}{75.663}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{24.459}{75.663}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{28.359}{75.663}{e}%
+  \bookrun{cmsy10}{9.9626}{38.199}{75.663}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{47.859}{75.663}{e}%
+  \bookrun{cmr10}{9.9626}{56.679}{75.663}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{63.339}{75.663}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{80.199}{75.663}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{84.099}{75.663}{e}%
+  \bookrun{cmsy10}{9.9626}{93.999}{75.663}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{103.659}{75.663}{e}%
+  \bookrun{cmr10}{9.9626}{114.399}{75.663}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{124.119}{75.663}{e}%
+  \bookrun{cmsy10}{9.9626}{134.859}{75.663}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{144.519}{75.663}{e}%
+  \bookrun{cmr10}{9.9626}{152.499}{75.663}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{159.518}{75.663}{and}%
+  \bookrun{cmr10}{9.9626}{178.792}{75.663}{extending}%
+  \bookrun{cmr10}{9.9626}{224.234}{75.663}{b}%
+  \bookrun{cmr10}{9.9626}{229.454}{75.663}{y}%
+  \bookrun{cmr10}{9.9626}{237.974}{75.663}{linearit}%
+  \bookrun{cmr10}{9.9626}{268.711}{75.663}{y}%
+  \bookrun{cmr10}{9.9626}{273.151}{75.663}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{280.291}{75.663}{Pro}%
+  \bookrun{cmr10}{9.9626}{295.649}{75.663}{v}%
+  \bookrun{cmr10}{9.9626}{300.630}{75.663}{e}%
+  \bookrun{cmr10}{9.9626}{308.250}{75.663}{that}%
+  \bookrun{cmmi10}{9.9626}{329.740}{75.663}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{338.920}{75.663}{is}%
+  \bookrun{cmr10}{9.9626}{348.819}{75.663}{an}%
+  \bookrun{cmmi7}{6.9739}{32.979}{74.163}{i}%
+  \bookrun{cmmi7}{6.9739}{52.479}{74.163}{j}%
+  \bookrun{cmmi7}{6.9739}{88.719}{74.163}{i}%
+  \bookrun{cmmi7}{6.9739}{108.279}{74.163}{j}%
+  \bookrun{cmmi7}{6.9739}{128.739}{74.163}{j}%
+  \bookrun{cmmi7}{6.9739}{149.139}{74.163}{i}%
+  \bookrun{cmr7}{6.9739}{75.039}{72.243}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{271.239}{66.723}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{62.824}{injectiv}%
+  \bookrun{cmr10}{9.9626}{50.172}{62.824}{e}%
+  \bookrun{cmr10}{9.9626}{58.212}{62.824}{homomorphism}%
+  \bookrun{cmr10}{9.9626}{128.962}{62.824}{of}%
+  \bookrun{cmmi10}{9.9626}{140.620}{62.824}{R}%
+  \bookrun{cmr10}{9.9626}{148.241}{62.824}{\char45{}modules}%
+  \bookrun{cmr10}{9.9626}{190.981}{62.824}{and}%
+  \bookrun{cmmi10}{9.9626}{210.642}{62.824}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{216.702}{62.824}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{220.602}{62.824}{f}%
+  \bookrun{cmsy10}{9.9626}{232.359}{62.823}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{242.499}{62.823}{f}%
+  \bookrun{cmr10}{9.9626}{251.859}{62.823}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{258.999}{62.823}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{276.399}{62.823}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{280.299}{62.823}{f}%
+  \bookrun{cmsy10}{9.9626}{292.059}{62.823}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{302.259}{62.823}{f}%
+  \bookrun{cmr10}{9.9626}{314.019}{62.823}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{324.159}{62.823}{f}%
+  \bookrun{cmsy10}{9.9626}{335.919}{62.823}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{346.119}{62.823}{f}%
+  \bookrun{cmr10}{9.9626}{355.479}{62.823}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{225.459}{61.323}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{247.359}{61.323}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{285.159}{61.323}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{307.119}{61.323}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{329.019}{61.323}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{350.979}{61.323}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{271.239}{59.343}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{18.400}{50.583}{for}%
+  \bookrun{cmr10}{9.9626}{33.630}{50.583}{all}%
+  \bookrun{cmmi10}{9.9626}{47.500}{50.583}{f}%
+  \bookrun{cmmi10}{9.9626}{56.799}{50.583}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{61.239}{50.583}{f}%
+  \bookrun{cmsy10}{9.9626}{73.359}{50.583}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{82.778}{50.583}{F}%
+  \bookrun{cmr10}{9.9626}{90.578}{50.583}{\char46{}}%
+  \bookrun{cmr7}{6.9739}{52.359}{49.083}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{66.099}{49.083}{\char50{}}%
+  \bookrun{msbm10}{9.9626}{117.939}{42.243}{V}%
+  \bookrun{cmr7}{6.9739}{125.139}{39.783}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{275.079}{39.003}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{318.159}{39.003}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{35.403}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.398}{35.403}{Pro}%
+  \bookrun{cmr10}{9.9626}{33.749}{35.403}{v}%
+  \bookrun{cmr10}{9.9626}{38.729}{35.403}{e}%
+  \bookrun{cmr10}{9.9626}{46.229}{35.403}{that}%
+  \bookrun{cmmi10}{9.9626}{67.539}{35.403}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{76.359}{35.403}{iden}%
+  \bookrun{cmr10}{9.9626}{94.318}{35.403}{ti\char12{}es}%
+  \bookrun{cmr10}{9.9626}{131.679}{35.403}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{135.579}{35.403}{F}%
+  \bookrun{cmr10}{9.9626}{143.379}{35.403}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{150.219}{35.403}{with}%
+  \bookrun{cmr10}{9.9626}{172.634}{35.403}{the}%
+  \bookrun{cmr10}{9.9626}{189.509}{35.403}{k}%
+  \bookrun{cmr10}{9.9626}{194.489}{35.403}{ernel}%
+  \bookrun{cmr10}{9.9626}{218.612}{35.403}{of}%
+  \bookrun{cmr10}{9.9626}{229.659}{35.403}{the}%
+  \bookrun{cmr10}{9.9626}{246.564}{35.403}{map}%
+  \bookrun{msbm10}{9.9626}{268.419}{35.403}{T}%
+  \bookrun{cmr10}{9.9626}{281.619}{35.403}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{285.519}{35.403}{F}%
+  \bookrun{cmr10}{9.9626}{293.319}{35.403}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{299.919}{35.403}{\char33{}}%
+  \bookrun{msbm10}{9.9626}{312.639}{35.403}{S}%
+  \bookrun{cmr10}{9.9626}{324.699}{35.403}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{328.599}{35.403}{F}%
+  \bookrun{cmr10}{9.9626}{336.399}{35.403}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{343.299}{35.403}{and}%
+  \bookrun{cmmi7}{6.9739}{125.139}{32.943}{R}%
+  \bookrun{cmmi7}{6.9739}{275.079}{32.643}{R}%
+  \bookrun{cmmi7}{6.9739}{318.159}{32.643}{R}%
+  \bookrun{msbm10}{9.9626}{264.579}{29.643}{V}%
+  \bookrun{cmr7}{6.9739}{271.779}{27.183}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{75.099}{26.403}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{227.019}{26.403}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{18.400}{22.744}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{27.760}{22.744}{iden}%
+  \bookrun{cmr10}{9.9626}{45.719}{22.744}{ti\char12{}es}%
+  \bookrun{msbm10}{9.9626}{69.580}{22.744}{S}%
+  \bookrun{cmr10}{9.9626}{81.699}{22.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{85.599}{22.743}{F}%
+  \bookrun{cmr10}{9.9626}{93.399}{22.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{100.539}{22.743}{with}%
+  \bookrun{cmr10}{9.9626}{123.194}{22.743}{the}%
+  \bookrun{cmr10}{9.9626}{140.369}{22.743}{k}%
+  \bookrun{cmr10}{9.9626}{145.349}{22.743}{ernel}%
+  \bookrun{cmr10}{9.9626}{169.712}{22.743}{of}%
+  \bookrun{cmr10}{9.9626}{181.059}{22.743}{the}%
+  \bookrun{cmr10}{9.9626}{198.203}{22.743}{map}%
+  \bookrun{msbm10}{9.9626}{220.359}{22.743}{T}%
+  \bookrun{cmr10}{9.9626}{233.559}{22.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{237.459}{22.743}{F}%
+  \bookrun{cmr10}{9.9626}{245.259}{22.743}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{251.859}{22.743}{\char33{}}%
+  \bookrun{cmr10}{9.9626}{278.319}{22.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{282.219}{22.743}{F}%
+  \bookrun{cmr10}{9.9626}{290.019}{22.743}{\char41{}\char46{}}%
+  \bookrun{cmmi7}{6.9739}{271.779}{20.283}{R}%
+  \bookrun{cmmi7}{6.9739}{75.099}{20.043}{R}%
+  \bookrun{cmmi7}{6.9739}{227.019}{20.043}{R}%
+  \bookrun{msbm10}{9.9626}{268.239}{11.943}{V}%
+  \bookrun{cmr7}{6.9739}{275.439}{9.483}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{315.219}{8.643}{\char50{}}%
+  \bookrun{cmsy10}{9.9626}{257.739}{7.743}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.044}{In}%
+  \bookrun{cmr10}{9.9626}{13.115}{5.044}{particular\char44{}}%
+  \bookrun{cmr10}{9.9626}{61.845}{5.044}{there}%
+  \bookrun{cmr10}{9.9626}{87.331}{5.044}{is}%
+  \bookrun{cmr10}{9.9626}{97.349}{5.044}{a}%
+  \bookrun{cmr10}{9.9626}{105.629}{5.044}{\char96{}meaningful\char39{}}%
+  \bookrun{cmr10}{9.9626}{162.329}{5.044}{isomorphism}%
+  \bookrun{cmmi10}{9.9626}{220.661}{5.044}{F}%
+  \bookrun{cmsy10}{9.9626}{230.682}{5.044}{\char10{}}%
+  \bookrun{cmmi10}{9.9626}{247.179}{5.043}{F}%
+  \bookrun{cmr10}{9.9626}{281.979}{5.043}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{285.879}{5.043}{F}%
+  \bookrun{cmr10}{9.9626}{293.679}{5.043}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{299.739}{5.043}{\char8{}}%
+  \bookrun{msbm10}{9.9626}{309.699}{5.043}{S}%
+  \bookrun{cmr10}{9.9626}{321.759}{5.043}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{325.659}{5.043}{F}%
+  \bookrun{cmr10}{9.9626}{333.459}{5.043}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{257.739}{4.563}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{238.419}{3.543}{R}%
+  \bookrun{cmmi7}{6.9739}{275.439}{2.583}{R}%
+  \bookrun{cmmi7}{6.9739}{315.219}{2.283}{R}%
+  \bookpath{draw=none,fill=black!87.20}{(73.959,130.863) rectangle (77.979,130.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(270.879,118.023) rectangle (274.899,117.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.039,78.363) rectangle (79.059,77.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(271.239,65.523) rectangle (275.259,65.103);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.10; book page(s) 533.
+\begin{exercise}[4.10]
+$\triangleright$ Prove the equivalence (ii) \bookbox{19.643}{11.363}{2.692}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{2.693}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{8.980}{2.693}{\char41{}}%
+} (iii) in Lemma $4.9.[\mathsection 4.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.11; book page(s) 533.
+\begin{exercise}[4.11]
+$\neg$ Let $I\subseteq k[x_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak x_{n}]$ be a \textit{homogeneous} ideal. Prove that the condition
+$\bookglyph{cmr10}{96}F(c_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak c_{n})=0$ for all $F\in I\bookglyph{cmr10}{39}$ for a point $(c_{0}:\ldotp \ldotp \ldotp :c_{n})\in \mathbb{P}^{n}_{k}$ is well-defined: it
+does not depend on the representative $(c_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak c_{n})$ chosen for the point $(c_{0}:\ldotp \ldotp \ldotp :c_{n}).$
+(Cf. Exercise VII.2.21, but note that not all $F$ in $I$ are homogeneous.)
+Thus, every homogeneous ideal $I\subseteq k[x_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak x_{n}]$ determines a `projective algebraic set'
+$\mathscr{V}(I):=\{(c_{0}:\ldotp \ldotp \ldotp :c_{n})\in \mathbb{P}^{n}_{K}\mid (\forall F\in I),\allowbreak F(c_{0},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak c_{n})=0\}\ldotp$
+\[
+\bookbox{342.164}{27.219}{11.029}{%
+  \bookrun{cmex10}{9.9626}{260.799}{18.549}{\char76{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{11.049}{Note}%
+  \bookrun{cmr10}{9.9626}{25.643}{11.049}{that}%
+  \bookrun{rsfs10}{9.9626}{48.040}{11.049}{V}%
+  \bookrun{cmr10}{9.9626}{56.981}{11.049}{\char40{}\char40{}}%
+  \bookrun{cmmi10}{9.9626}{64.780}{11.049}{x}%
+  \bookrun{cmmi10}{9.9626}{74.919}{11.049}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{79.359}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{83.799}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{88.240}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{92.619}{11.049}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{97.060}{11.049}{x}%
+  \bookrun{cmr10}{9.9626}{108.159}{11.049}{\char41{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{120.039}{11.049}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{131.979}{11.049}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{136.960}{11.049}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{146.619}{11.049}{The}%
+  \bookrun{cmr10}{9.9626}{167.979}{11.049}{ideal}%
+  \bookrun{cmr10}{9.9626}{192.580}{11.049}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{196.480}{11.049}{x}%
+  \bookrun{cmmi10}{9.9626}{206.619}{11.049}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{211.059}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{215.499}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{219.940}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{224.319}{11.049}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{228.760}{11.049}{x}%
+  \bookrun{cmr10}{9.9626}{239.859}{11.049}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{247.899}{11.049}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{272.799}{11.049}{k}%
+  \bookrun{cmr10}{9.9626}{278.259}{11.049}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{281.019}{11.049}{x}%
+  \bookrun{cmmi10}{9.9626}{291.279}{11.049}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{295.719}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{300.159}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{304.600}{11.049}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{308.979}{11.049}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{313.420}{11.049}{x}%
+  \bookrun{cmr10}{9.9626}{324.519}{11.049}{\char93{}}%
+  \bookrun{cmr10}{9.9626}{334.779}{11.049}{is}%
+  \bookrun{cmr7}{6.9739}{70.479}{9.549}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{102.759}{9.549}{n}%
+  \bookrun{cmr7}{6.9739}{202.179}{9.549}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{234.459}{9.549}{n}%
+  \bookrun{cmr7}{6.9739}{286.719}{9.549}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{319.119}{9.549}{n}%
+  \bookrun{cmmi7}{6.9739}{327.279}{9.549}{i}%
+  \bookrun{cmmi7}{6.9739}{259.839}{2.289}{i\char62{}}%
+  \bookrun{cmr7}{6.9739}{268.900}{2.289}{\char48{}}%
+}
+\]
+irreverently called the \textit{irrelevant} \textit{ideal.} $[4.8,\allowbreak 4.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.12; book page(s) 533.
+\begin{exercise}[4.12]
+(Cf. Exercise $4.11.)$ Prove the `weak homogeneous Nullstellensatz': if $k$ is
+\[
+\bookbox{360.034}{38.913}{17.503}{%
+  \bookrun{cmr10}{9.9626}{0.701}{30.243}{algebraically}%
+  \bookrun{cmr10}{9.9626}{58.360}{30.243}{closed}%
+  \bookrun{cmr10}{9.9626}{87.523}{30.243}{and}%
+  \bookrun{cmmi10}{9.9626}{106.722}{30.243}{I}%
+  \bookrun{cmsy10}{9.9626}{114.642}{30.243}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{125.142}{30.243}{k}%
+  \bookrun{cmr10}{9.9626}{130.602}{30.243}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{133.362}{30.243}{x}%
+  \bookrun{cmmi10}{9.9626}{143.560}{30.243}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{148.000}{30.243}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{152.440}{30.243}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{156.881}{30.243}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{161.260}{30.243}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{165.701}{30.243}{x}%
+  \bookrun{cmr10}{9.9626}{176.860}{30.243}{\char93{}}%
+  \bookrun{cmr10}{9.9626}{182.740}{30.243}{is}%
+  \bookrun{cmr10}{9.9626}{192.519}{30.243}{a}%
+  \bookrun{cmr10}{9.9626}{200.618}{30.243}{homogeneous}%
+  \bookrun{cmr10}{9.9626}{261.417}{30.243}{ideal\char44{}}%
+  \bookrun{cmr10}{9.9626}{287.810}{30.243}{then}%
+  \bookrun{rsfs10}{9.9626}{310.301}{30.243}{V}%
+  \bookrun{cmr10}{9.9626}{319.241}{30.243}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{323.141}{30.243}{I}%
+  \bookrun{cmr10}{9.9626}{328.301}{30.243}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{334.901}{30.243}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{345.401}{30.243}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{353.501}{30.243}{if}%
+  \bookrun{cmr7}{6.9739}{139.060}{28.743}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{171.400}{28.743}{n}%
+  \bookrun{cmsy10}{9.9626}{49.720}{25.983}{\char112{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{17.523}{and}%
+  \bookrun{cmr10}{9.9626}{19.601}{17.523}{only}%
+  \bookrun{cmr10}{9.9626}{41.021}{17.523}{if}%
+  \bookrun{cmmi10}{9.9626}{58.000}{17.523}{I}%
+  \bookrun{cmr10}{9.9626}{66.040}{17.523}{is}%
+  \bookrun{cmr10}{9.9626}{75.650}{17.523}{either}%
+  \bookrun{cmmi10}{9.9626}{103.420}{17.523}{k}%
+  \bookrun{cmr10}{9.9626}{108.881}{17.523}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{111.640}{17.523}{x}%
+  \bookrun{cmmi10}{9.9626}{121.840}{17.523}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{126.280}{17.523}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{130.720}{17.523}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{135.161}{17.523}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{139.601}{17.523}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{144.041}{17.523}{x}%
+  \bookrun{cmr10}{9.9626}{155.140}{17.523}{\char93{}}%
+  \bookrun{cmr10}{9.9626}{160.779}{17.523}{or}%
+  \bookrun{cmr10}{9.9626}{172.539}{17.523}{the}%
+  \bookrun{cmr10}{9.9626}{189.232}{17.523}{irrelev}%
+  \bookrun{cmr10}{9.9626}{216.147}{17.523}{an}%
+  \bookrun{cmr10}{9.9626}{226.347}{17.523}{t}%
+  \bookrun{cmr10}{9.9626}{233.127}{17.523}{ideal}%
+  \bookrun{cmr10}{9.9626}{256.472}{17.523}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{260.381}{17.523}{x}%
+  \bookrun{cmmi10}{9.9626}{270.520}{17.523}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{274.960}{17.523}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{279.400}{17.523}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{283.841}{17.523}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{288.220}{17.523}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{292.661}{17.523}{x}%
+  \bookrun{cmr10}{9.9626}{303.760}{17.523}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{314.661}{17.523}{\char40{}T}%
+  \bookrun{cmr10}{9.9626}{324.902}{17.523}{ranslate}%
+  \bookrun{cmr7}{6.9739}{117.340}{16.023}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{149.740}{16.023}{n}%
+  \bookrun{cmr7}{6.9739}{266.080}{16.023}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{298.360}{16.023}{n}%
+  \bookrun{cmmi7}{6.9739}{123.940}{9.543}{n}%
+  \bookrun{cmr7}{6.9739}{128.860}{9.543}{\char43{}\char49{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.283}{this}%
+  \bookrun{cmr10}{9.9626}{20.073}{5.283}{in}%
+  \bookrun{cmr10}{9.9626}{28.059}{5.283}{to}%
+  \bookrun{cmr10}{9.9626}{40.270}{5.283}{a}%
+  \bookrun{cmr10}{9.9626}{48.550}{5.283}{question}%
+  \bookrun{cmr10}{9.9626}{88.230}{5.283}{about}%
+  \bookrun{msbm10}{9.9626}{116.741}{5.283}{A}%
+  \bookrun{cmr10}{9.9626}{139.420}{5.283}{\char46{}\char41{}}%
+  \bookrun{cmmi7}{6.9739}{123.940}{2.283}{k}%
+  \bookpath{draw=none,fill=black!87.20}{(58.000,26.403) rectangle (63.220,25.983);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.13; book page(s) 534.
+\begin{exercise}[4.13]
+Let $k$ be a field of characteristic zero. A \textit{differential} \textit{operator} in one variable,
+with polynomial coefficients, is a linear combination
+\[
+\bookbox{249.391}{14.974}{4.783}{%
+  \bookrun{cmmi7}{6.9739}{244.719}{8.883}{r}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{\char40{}\char42{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{110.859}{4.743}{a}%
+  \bookrun{cmr10}{9.9626}{120.639}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{124.539}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{130.239}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{136.299}{4.743}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{146.259}{4.743}{a}%
+  \bookrun{cmr10}{9.9626}{155.979}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{159.879}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{165.579}{4.743}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{169.479}{4.743}{\char64{}}%
+  \bookrun{cmr10}{9.9626}{181.959}{4.743}{\char43{}}%
+  \bookrun{cmsy10}{9.9626}{191.919}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{196.359}{4.743}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{200.799}{4.743}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{205.719}{4.743}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{215.678}{4.743}{a}%
+  \bookrun{cmr10}{9.9626}{225.399}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{229.299}{4.743}{x}%
+  \bookrun{cmr10}{9.9626}{234.999}{4.743}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{238.899}{4.743}{\char64{}}%
+  \bookrun{cmr7}{6.9739}{116.139}{3.243}{\char48{}}%
+  \bookrun{cmr7}{6.9739}{151.539}{3.243}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{174.759}{3.243}{x}%
+  \bookrun{cmmi7}{6.9739}{220.959}{3.243}{r}%
+  \bookrun{cmmi7}{6.9739}{244.179}{2.283}{x}%
+}
+\]
+where $a_{i}(x)\in k[x].$ Here $x$ acts on a polynomial $f(x)\in k[x]$ by multiplication
+by $x,\allowbreak $ while $\partial _{x}$ acts by taking a formal derivative (as in $\mathsection$VII.4.2). With the evident
+operations, differential operators form a ring, called the (first) \textit{Weyl} \textit{algebra.} Note
+that the Weyl algebra is noncommutative: for example,
+\[
+\bookbox{88.520}{14.202}{3.803}{%
+  \bookrun{cmsy7}{6.9739}{68.740}{7.923}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{3.783}{x\char64{}}%
+  \bookrun{cmr10}{9.9626}{20.560}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{24.460}{3.783}{f}%
+  \bookrun{cmr10}{9.9626}{30.400}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{34.301}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{40.000}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{46.600}{3.783}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{57.100}{3.783}{xf}%
+  \bookrun{cmr10}{9.9626}{71.560}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{75.460}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{81.160}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{85.060}{3.783}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{15.580}{2.283}{x}%
+}
+\]
+while
+\[
+\bookbox{176.540}{14.202}{3.823}{%
+  \bookrun{cmsy7}{6.9739}{156.760}{7.923}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.784}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{3.784}{\char64{}}%
+  \bookrun{cmmi10}{9.9626}{14.920}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{20.619}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{24.520}{3.783}{f}%
+  \bookrun{cmr10}{9.9626}{30.459}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{34.360}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{40.059}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{46.659}{3.783}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{57.159}{3.783}{\char64{}}%
+  \bookrun{cmr10}{9.9626}{67.480}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{71.380}{3.783}{xf}%
+  \bookrun{cmr10}{9.9626}{83.020}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{86.921}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{92.620}{3.783}{\char41{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{103.061}{3.783}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{113.561}{3.783}{f}%
+  \bookrun{cmr10}{9.9626}{119.500}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{123.401}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{129.100}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{135.161}{3.783}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{145.120}{3.783}{xf}%
+  \bookrun{cmr10}{9.9626}{159.580}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{163.480}{3.783}{x}%
+  \bookrun{cmr10}{9.9626}{169.180}{3.783}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{173.080}{3.783}{\char58{}}%
+  \bookrun{cmmi7}{6.9739}{9.880}{2.283}{x}%
+  \bookrun{cmmi7}{6.9739}{62.440}{2.283}{x}%
+}
+\]
+Therefore, $(\partial _{x}x-x\partial _{x})f(x)=f(x),\allowbreak $ or put otherwise
+\[
+\bookbox{211.942}{12.453}{3.743}{%
+  \bookrun{cmr10}{9.9626}{0.700}{3.783}{\char40{}\char42{}\char42{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{148.779}{3.783}{\char64{}}%
+  \bookrun{cmmi10}{9.9626}{159.101}{3.783}{x}%
+  \bookrun{cmsy10}{9.9626}{167.021}{3.783}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{176.981}{3.783}{x\char64{}}%
+  \bookrun{cmr10}{9.9626}{195.701}{3.783}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{206.261}{3.783}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{154.061}{2.283}{x}%
+  \bookrun{cmmi7}{6.9739}{187.961}{2.283}{x}%
+}
+\]
+in the Weyl algebra. Prove that the Weyl algebra is isomorphic to the quotient
+$\mathbb{T}^{\ast }_{k}(\langle x,\allowbreak y\rangle )/(yx-xy-1).$ (Use $(**)$ to write any element of the Weyl algebra in the
+form given in $(*).$ Show that this representation is unique, and deduce that $(**)$
+generates all relations among $x$ and $\partial _{x}.$ Then use the first isomorphism theorem.)
+The relation $(**)$ expresses (up to a factor) the basic fact that in quantum
+mechanics the position and momentum operators do not commute. The Weyl
+algebra was introduced to study this phenomenon. Modules over rings of differential
+operators are called $D$\textit{-modules.}
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.14; book page(s) 534.
+\begin{exercise}[4.14]
+Let $F$ be a free $R$-module of $\mathrm{ra}\mathrm{nk}r.$ Prove that $\mathbb{S}^{\ell }_{R}(F)$ is free, and compute
+its rank.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.15; book page(s) 534.
+\begin{exercise}[4.15]
+\[
+\bookbox{360.020}{28.533}{17.243}{%
+  \bookrun{cmsy7}{6.9739}{296.918}{20.823}{\char3{}}%
+  \bookrun{cmsy10}{9.9626}{351.579}{19.863}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{29.920}{17.223}{Let}%
+  \bookrun{cmmi10}{9.9626}{49.000}{17.223}{F}%
+  \bookrun{cmr10}{9.9626}{59.918}{17.223}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{67.539}{17.223}{F}%
+  \bookrun{cmr10}{9.9626}{82.958}{17.223}{be}%
+  \bookrun{cmr10}{9.9626}{97.719}{17.223}{free}%
+  \bookrun{cmmi10}{9.9626}{118.118}{17.223}{R}%
+  \bookrun{cmr10}{9.9626}{125.739}{17.223}{\char45{}modules}%
+  \bookrun{cmr10}{9.9626}{169.421}{17.223}{of}%
+  \bookrun{cmr10}{9.9626}{182.027}{17.223}{\char12{}nite}%
+  \bookrun{cmr10}{9.9626}{208.726}{17.223}{rank\char46{}}%
+  \bookrun{cmr10}{9.9626}{239.259}{17.223}{Pro}%
+  \bookrun{cmr10}{9.9626}{254.619}{17.223}{v}%
+  \bookrun{cmr10}{9.9626}{259.599}{17.223}{e}%
+  \bookrun{cmr10}{9.9626}{268.600}{17.223}{that}%
+  \bookrun{msbm10}{9.9626}{291.400}{17.223}{S}%
+  \bookrun{cmr10}{9.9626}{303.458}{17.223}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{307.359}{17.223}{F}%
+  \bookrun{cmsy10}{9.9626}{321.218}{17.223}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{332.019}{17.223}{F}%
+  \bookrun{cmr10}{9.9626}{342.878}{17.223}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{351.579}{16.683}{\char61{}}%
+  \bookrun{cmr7}{6.9739}{55.418}{15.723}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{73.958}{15.723}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{313.778}{15.723}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{338.438}{15.723}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{296.918}{14.463}{R}%
+  \bookrun{cmsy7}{6.9739}{6.218}{8.643}{\char3{}}%
+  \bookrun{cmsy7}{6.9739}{55.598}{8.643}{\char3{}}%
+  \bookrun{msbm10}{9.9626}{0.700}{4.983}{S}%
+  \bookrun{cmr10}{9.9626}{12.758}{4.983}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{16.659}{4.983}{F}%
+  \bookrun{cmr10}{9.9626}{27.518}{4.983}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{33.579}{4.983}{\char10{}}%
+  \bookrun{msbm10}{9.9626}{50.078}{4.983}{S}%
+  \bookrun{cmr10}{9.9626}{62.138}{4.983}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{66.039}{4.983}{F}%
+  \bookrun{cmr10}{9.9626}{76.898}{4.983}{\char41{}\char46{}}%
+  \bookrun{cmr7}{6.9739}{23.078}{3.483}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{41.318}{3.483}{R}%
+  \bookrun{cmr7}{6.9739}{72.458}{3.483}{\char50{}}%
+  \bookrun{cmmi7}{6.9739}{6.218}{2.283}{R}%
+  \bookrun{cmmi7}{6.9739}{55.598}{2.283}{R}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.16; book page(s) 534.
+\begin{exercise}[4.16]
+$\triangleright$ Verify the skew commutativity of the exterior algebra, stated in Remark $4.11.[\mathsection 4.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.17; book page(s) 534.
+\begin{exercise}[4.17]
+Let $V$ be a $k$-vector space of dimension $r.$ Prove that, as a vector space, the
+\[
+\bookbox{181.339}{15.402}{4.743}{%
+  \bookrun{msbm10}{9.9626}{72.399}{11.583}{V}%
+  \bookrun{cmsy7}{6.9739}{79.599}{9.123}{\char3{}}%
+  \bookrun{cmmi7}{6.9739}{173.499}{8.343}{r}%
+  \bookrun{cmr10}{9.9626}{0.700}{4.743}{exterior}%
+  \bookrun{cmr10}{9.9626}{37.495}{4.743}{algebra}%
+  \bookrun{cmr10}{9.9626}{84.519}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{88.419}{4.743}{V}%
+  \bookrun{cmr10}{9.9626}{96.399}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{103.599}{4.743}{has}%
+  \bookrun{cmr10}{9.9626}{121.415}{4.743}{dimension}%
+  \bookrun{cmr10}{9.9626}{168.523}{4.743}{\char50{}}%
+  \bookrun{cmr10}{9.9626}{177.879}{4.743}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{79.599}{2.283}{k}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.18; book page(s) 534.
+\begin{exercise}[4.18]
+$\neg$ Prove that the Rees algebra Rees\bookbox{20.805}{12.176}{3.743}{%
+  \bookrun{cmr10}{9.9626}{7.180}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{11.080}{3.783}{I}%
+  \bookrun{cmr10}{9.9626}{16.240}{3.783}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{R}%
+} of an ideal $I$ is Noetherian if $R$ is
+Noetherian. $[4.19]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.19; book page(s) 534, 535.
+\begin{exercise}[4.19]
+\[
+\bookbox{360.049}{85.179}{76.469}{%
+  \bookrun{cmsy10}{9.9626}{28.839}{76.509}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{38.380}{76.509}{Let}%
+  \bookrun{cmmi10}{9.9626}{55.840}{76.509}{R}%
+  \bookrun{cmr10}{9.9626}{66.340}{76.509}{be}%
+  \bookrun{cmr10}{9.9626}{79.480}{76.509}{a}%
+  \bookrun{cmr10}{9.9626}{87.401}{76.509}{Noetherian}%
+  \bookrun{cmr10}{9.9626}{138.439}{76.509}{ring\char44{}}%
+  \bookrun{cmmi10}{9.9626}{161.441}{76.509}{I}%
+  \bookrun{cmr10}{9.9626}{169.480}{76.509}{an}%
+  \bookrun{cmr10}{9.9626}{182.923}{76.509}{ideal}%
+  \bookrun{cmr10}{9.9626}{206.320}{76.509}{of}%
+  \bookrun{cmmi10}{9.9626}{217.241}{76.509}{R}%
+  \bookrun{cmr10}{9.9626}{224.861}{76.509}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{230.622}{76.509}{and}%
+  \bookrun{cmr10}{9.9626}{249.596}{76.509}{consider}%
+  \bookrun{cmr10}{9.9626}{288.035}{76.509}{the}%
+  \bookrun{cmr10}{9.9626}{304.758}{76.509}{Rees}%
+  \bookrun{cmr10}{9.9626}{327.773}{76.509}{algebra}%
+  \bookrun{cmex10}{9.9626}{53.498}{71.769}{\char76{}}%
+  \bookrun{cmmi7}{6.9739}{85.419}{67.929}{\char96{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{64.329}{Rees}%
+  \bookrun{cmr10}{9.9626}{27.339}{64.329}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{31.239}{64.329}{I}%
+  \bookrun{cmr10}{9.9626}{36.399}{64.329}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{42.999}{64.329}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{80.259}{64.329}{I}%
+  \bookrun{cmr10}{9.9626}{89.259}{64.329}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{96.459}{64.329}{By}%
+  \bookrun{cmr10}{9.9626}{112.119}{64.329}{Exercise}%
+  \bookrun{cmr10}{9.9626}{151.351}{64.329}{\char52{}\char46{}\char49{}\char56{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{175.132}{64.329}{Rees}%
+  \bookrun{cmr10}{9.9626}{201.819}{64.329}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{205.719}{64.329}{I}%
+  \bookrun{cmr10}{9.9626}{210.879}{64.329}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{218.019}{64.329}{is}%
+  \bookrun{cmr10}{9.9626}{228.038}{64.329}{Noetherian\char46{}}%
+  \bookrun{cmmi7}{6.9739}{20.799}{62.829}{R}%
+  \bookrun{cmmi7}{6.9739}{195.279}{62.829}{R}%
+  \bookrun{cmmi7}{6.9739}{64.599}{61.329}{\char96{}}%
+  \bookrun{cmsy7}{6.9739}{67.959}{61.329}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{74.199}{61.329}{\char48{}}%
+  \bookrun{cmex10}{9.9626}{239.919}{52.929}{\char76{}}%
+  \bookrun{cmmi7}{6.9739}{105.399}{49.089}{\char96{}}%
+  \bookrun{cmsy10}{9.9626}{8.440}{45.429}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{45.429}{F}%
+  \bookrun{cmr10}{9.9626}{24.039}{45.429}{or}%
+  \bookrun{cmmi10}{9.9626}{35.679}{45.429}{\char96{}}%
+  \bookrun{cmsy10}{9.9626}{42.639}{45.429}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{53.139}{45.429}{\char48{}\char44{}}%
+  \bookrun{cmr10}{9.9626}{63.764}{45.429}{let}%
+  \bookrun{cmmi10}{9.9626}{77.559}{45.429}{J}%
+  \bookrun{cmsy10}{9.9626}{89.679}{45.429}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{100.239}{45.429}{I}%
+  \bookrun{cmr10}{9.9626}{111.999}{45.429}{be}%
+  \bookrun{cmr10}{9.9626}{124.959}{45.429}{ideals}%
+  \bookrun{cmr10}{9.9626}{152.137}{45.429}{of}%
+  \bookrun{cmmi10}{9.9626}{162.939}{45.429}{R}%
+  \bookrun{cmr10}{9.9626}{170.560}{45.429}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{176.200}{45.429}{and}%
+  \bookrun{cmr10}{9.9626}{194.980}{45.429}{view}%
+  \bookrun{cmmi10}{9.9626}{217.420}{45.429}{J}%
+  \bookrun{cmr10}{9.9626}{226.660}{45.429}{\char58{}\char61{}}%
+  \bookrun{cmmi10}{9.9626}{266.679}{45.429}{J}%
+  \bookrun{cmr10}{9.9626}{278.799}{45.429}{as}%
+  \bookrun{cmr10}{9.9626}{290.494}{45.429}{a}%
+  \bookrun{cmr10}{9.9626}{298.234}{45.429}{sub\char45{}}%
+  \bookrun{cmmi10}{9.9626}{316.479}{45.429}{R}%
+  \bookrun{cmr10}{9.9626}{324.100}{45.429}{\char45{}module}%
+  \bookrun{cmmi7}{6.9739}{83.079}{43.929}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{272.199}{43.929}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{251.019}{42.429}{\char96{}}%
+  \bookrun{cmsy7}{6.9739}{254.379}{42.429}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{260.620}{42.429}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{309.459}{36.309}{n}%
+  \bookrun{cmr10}{9.9626}{18.400}{32.709}{of}%
+  \bookrun{cmr10}{9.9626}{30.167}{32.709}{Rees}%
+  \bookrun{cmr10}{9.9626}{56.799}{32.709}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{60.699}{32.709}{I}%
+  \bookrun{cmr10}{9.9626}{65.859}{32.709}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{78.196}{32.709}{Pro}%
+  \bookrun{cmr10}{9.9626}{93.571}{32.709}{v}%
+  \bookrun{cmr10}{9.9626}{98.551}{32.709}{e}%
+  \bookrun{cmr10}{9.9626}{106.771}{32.709}{that}%
+  \bookrun{cmmi10}{9.9626}{128.799}{32.709}{J}%
+  \bookrun{cmr10}{9.9626}{138.999}{32.709}{is}%
+  \bookrun{cmr10}{9.9626}{149.444}{32.709}{an}%
+  \bookrun{cmr10}{9.9626}{163.730}{32.709}{ideal}%
+  \bookrun{cmr10}{9.9626}{187.984}{32.709}{of}%
+  \bookrun{cmr10}{9.9626}{199.744}{32.709}{Rees}%
+  \bookrun{cmr10}{9.9626}{226.359}{32.709}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{230.259}{32.709}{I}%
+  \bookrun{cmr10}{9.9626}{235.419}{32.709}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{243.039}{32.709}{if}%
+  \bookrun{cmr10}{9.9626}{252.639}{32.709}{and}%
+  \bookrun{cmr10}{9.9626}{272.445}{32.709}{only}%
+  \bookrun{cmr10}{9.9626}{294.703}{32.709}{if}%
+  \bookrun{cmmi10}{9.9626}{304.299}{32.709}{I}%
+  \bookrun{cmmi10}{9.9626}{314.859}{32.709}{J}%
+  \bookrun{cmsy10}{9.9626}{327.699}{32.709}{\char18{}}%
+  \bookrun{cmmi10}{9.9626}{338.918}{32.709}{J}%
+  \bookrun{cmmi7}{6.9739}{50.259}{31.209}{R}%
+  \bookrun{cmmi7}{6.9739}{219.879}{31.209}{R}%
+  \bookrun{cmmi7}{6.9739}{320.379}{31.209}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{344.439}{31.209}{\char96{}}%
+  \bookrun{cmr7}{6.9739}{347.799}{31.209}{\char43{}}%
+  \bookrun{cmmi7}{6.9739}{353.919}{31.209}{n}%
+  \bookrun{cmr10}{9.9626}{18.399}{20.469}{for}%
+  \bookrun{cmr10}{9.9626}{33.628}{20.469}{all}%
+  \bookrun{cmmi10}{9.9626}{47.498}{20.469}{\char96{}\char59{}}%
+  \bookrun{cmmi10}{9.9626}{56.079}{20.469}{n}%
+  \bookrun{cmsy10}{9.9626}{64.778}{20.469}{\char21{}}%
+  \bookrun{cmr10}{9.9626}{75.339}{20.469}{\char48{}\char46{}}%
+  \bookrun{cmex10}{9.9626}{77.559}{12.729}{\char76{}}%
+  \bookrun{cmsy10}{9.9626}{8.439}{5.289}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{18.399}{5.289}{Assume}%
+  \bookrun{cmmi10}{9.9626}{55.059}{5.289}{J}%
+  \bookrun{cmr10}{9.9626}{64.299}{5.289}{\char58{}\char61{}}%
+  \bookrun{cmmi10}{9.9626}{104.319}{5.289}{J}%
+  \bookrun{cmti10}{9.9626}{116.739}{5.289}{is}%
+  \bookrun{cmr10}{9.9626}{127.778}{5.289}{an}%
+  \bookrun{cmr10}{9.9626}{141.345}{5.289}{ideal}%
+  \bookrun{cmr10}{9.9626}{164.943}{5.289}{of}%
+  \bookrun{cmr10}{9.9626}{175.983}{5.289}{Rees}%
+  \bookrun{cmr10}{9.9626}{202.659}{5.289}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{206.559}{5.289}{I}%
+  \bookrun{cmr10}{9.9626}{211.719}{5.289}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{222.616}{5.289}{Pro}%
+  \bookrun{cmr10}{9.9626}{237.990}{5.289}{v}%
+  \bookrun{cmr10}{9.9626}{242.970}{5.289}{e}%
+  \bookrun{cmr10}{9.9626}{250.530}{5.289}{that}%
+  \bookrun{cmmi10}{9.9626}{271.839}{5.289}{J}%
+  \bookrun{cmr10}{9.9626}{281.379}{5.289}{admits}%
+  \bookrun{cmr10}{9.9626}{313.850}{5.289}{a}%
+  \bookrun{cmr10}{9.9626}{321.890}{5.289}{\char12{}nite}%
+  \bookrun{cmr10}{9.9626}{347.121}{5.289}{set}%
+  \bookrun{cmmi7}{6.9739}{109.839}{3.789}{\char96{}}%
+  \bookrun{cmmi7}{6.9739}{196.119}{3.789}{R}%
+  \bookrun{cmmi7}{6.9739}{88.659}{2.289}{\char96{}}%
+  \bookrun{cmsy7}{6.9739}{92.019}{2.289}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{98.259}{2.289}{\char48{}}%
+}
+\]
+of homogeneous generators.
+$\bullet$ Choose a finite set of homogeneous generators for $J,\allowbreak $ and let $s$ be the largest
+degree of an element in this set. Prove that $J_{s+1}\subseteq I^{s+1}J_{0}+I^{s}J_{1}+\cdot \cdot \cdot +IJ_{s}$
+(as ideals of $R).$
+
+$\bullet$ Prove that $J_{s+\ell }=I^{\ell }J_{s}$ for all $\ell \geq 0.$
+
+This is a particular case of the `Artin-Rees' lemma. $[4.20]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.20; book page(s) 535.
+\begin{exercise}[4.20]
+\[
+\bookbox{360.050}{26.140}{17.469}{%
+  \bookrun{cmsy10}{9.9626}{30.101}{17.469}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{41.620}{17.469}{Let}%
+  \bookrun{cmmi10}{9.9626}{61.001}{17.469}{R}%
+  \bookrun{cmr10}{9.9626}{73.481}{17.469}{be}%
+  \bookrun{cmr10}{9.9626}{88.541}{17.469}{a}%
+  \bookrun{cmr10}{9.9626}{98.381}{17.469}{Noetherian}%
+  \bookrun{cmr10}{9.9626}{151.400}{17.469}{ring\char44{}}%
+  \bookrun{cmr10}{9.9626}{176.563}{17.469}{and}%
+  \bookrun{cmr10}{9.9626}{197.461}{17.469}{let}%
+  \bookrun{cmmi10}{9.9626}{213.402}{17.469}{I}%
+  \bookrun{cmr10}{9.9626}{223.361}{17.469}{be}%
+  \bookrun{cmr10}{9.9626}{238.481}{17.469}{an}%
+  \bookrun{cmr10}{9.9626}{253.844}{17.469}{ideal}%
+  \bookrun{cmr10}{9.9626}{279.162}{17.469}{of}%
+  \bookrun{cmmi10}{9.9626}{292.001}{17.469}{R}%
+  \bookrun{cmr10}{9.9626}{299.622}{17.469}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{311.441}{17.469}{Pro}%
+  \bookrun{cmr10}{9.9626}{326.803}{17.469}{v}%
+  \bookrun{cmr10}{9.9626}{331.783}{17.469}{e}%
+  \bookrun{cmr10}{9.9626}{341.083}{17.469}{that}%
+  \bookrun{cmex10}{9.9626}{13.061}{12.729}{\char84{}}%
+  \bookrun{cmex10}{9.9626}{62.499}{12.729}{\char84{}}%
+  \bookrun{cmmi7}{6.9739}{43.779}{8.889}{n}%
+  \bookrun{cmmi7}{6.9739}{93.219}{8.889}{n}%
+  \bookrun{cmmi10}{9.9626}{0.700}{5.229}{I}%
+  \bookrun{cmsy10}{9.9626}{8.021}{5.229}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{38.619}{5.229}{I}%
+  \bookrun{cmr10}{9.9626}{51.939}{5.229}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{88.059}{5.229}{I}%
+  \bookrun{cmr10}{9.9626}{98.619}{5.229}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{105.819}{5.229}{\char40{}Hin}%
+  \bookrun{cmr10}{9.9626}{125.179}{5.229}{t\char58{}}%
+  \bookrun{cmr10}{9.9626}{136.280}{5.229}{Exercise}%
+  \bookrun{cmr10}{9.9626}{175.499}{5.229}{\char52{}\char46{}\char49{}\char57{}\char46{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{204.258}{5.229}{\char91{}\char49{}\char46{}\char49{}\char56{}\char93{}}%
+  \bookrun{cmmi7}{6.9739}{21.339}{2.289}{n}%
+  \bookrun{cmsy7}{6.9739}{26.260}{2.289}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{32.500}{2.289}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{70.779}{2.289}{n}%
+  \bookrun{cmsy7}{6.9739}{75.700}{2.289}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{81.940}{2.289}{\char48{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.21; book page(s) 535.
+\begin{exercise}[4.21]
+\[
+\bookbox{360.021}{25.862}{5.309}{%
+  \bookrun{cmmi10}{9.9626}{29.380}{17.470}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{37.900}{17.470}{Let}%
+  \bookrun{cmmi10}{9.9626}{56.020}{17.470}{k}%
+  \bookrun{cmr10}{9.9626}{65.080}{17.470}{be}%
+  \bookrun{cmr10}{9.9626}{78.940}{17.470}{a}%
+  \bookrun{cmr10}{9.9626}{87.460}{17.470}{\char12{}eld\char44{}}%
+  \bookrun{cmr10}{9.9626}{112.164}{17.470}{and}%
+  \bookrun{cmr10}{9.9626}{131.788}{17.470}{consider}%
+  \bookrun{cmr10}{9.9626}{170.858}{17.470}{the}%
+  \bookrun{cmr10}{9.9626}{188.265}{17.470}{ideal}%
+  \bookrun{cmmi10}{9.9626}{212.321}{17.470}{I}%
+  \bookrun{cmr10}{9.9626}{220.722}{17.470}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{231.642}{17.470}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{235.542}{17.470}{x\char59{}}%
+  \bookrun{cmmi10}{9.9626}{245.682}{17.470}{y}%
+  \bookrun{cmr10}{9.9626}{250.903}{17.470}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{258.343}{17.470}{in}%
+  \bookrun{cmr10}{9.9626}{270.222}{17.470}{the}%
+  \bookrun{cmr10}{9.9626}{287.627}{17.470}{ring}%
+  \bookrun{cmmi10}{9.9626}{308.383}{17.470}{R}%
+  \bookrun{cmr10}{9.9626}{319.243}{17.470}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{330.163}{17.470}{k}%
+  \bookrun{cmr10}{9.9626}{335.623}{17.470}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{338.382}{17.470}{x\char59{}}%
+  \bookrun{cmmi10}{9.9626}{348.522}{17.470}{y}%
+  \bookrun{cmr10}{9.9626}{353.743}{17.470}{\char93{}\char46{}}%
+  \bookrun{cmex10}{9.9626}{124.600}{12.789}{\char76{}}%
+  \bookrun{cmmi7}{6.9739}{156.879}{8.889}{j}%
+  \bookrun{cmr10}{9.9626}{0.700}{5.289}{Pro}%
+  \bookrun{cmr10}{9.9626}{16.054}{5.289}{v}%
+  \bookrun{cmr10}{9.9626}{21.035}{5.289}{e}%
+  \bookrun{cmr10}{9.9626}{28.534}{5.289}{that}%
+  \bookrun{cmr10}{9.9626}{49.909}{5.289}{the}%
+  \bookrun{cmr10}{9.9626}{66.781}{5.289}{Rees}%
+  \bookrun{cmr10}{9.9626}{89.986}{5.289}{algebra}%
+  \bookrun{cmmi10}{9.9626}{151.719}{5.289}{I}%
+  \bookrun{cmr10}{9.9626}{164.199}{5.289}{is}%
+  \bookrun{cmr10}{9.9626}{173.919}{5.289}{isomorphic}%
+  \bookrun{cmr10}{9.9626}{224.199}{5.289}{to}%
+  \bookrun{cmr10}{9.9626}{236.139}{5.289}{the}%
+  \bookrun{cmr10}{9.9626}{253.069}{5.289}{quotien}%
+  \bookrun{cmr10}{9.9626}{285.098}{5.289}{t}%
+  \bookrun{cmr10}{9.9626}{291.999}{5.289}{of}%
+  \bookrun{cmr10}{9.9626}{303.100}{5.289}{a}%
+  \bookrun{cmr10}{9.9626}{311.199}{5.289}{polynomial}%
+  \bookrun{cmmi7}{6.9739}{135.699}{2.289}{j}%
+  \bookrun{cmsy7}{6.9739}{139.420}{2.289}{\char21{}}%
+  \bookrun{cmr7}{6.9739}{145.660}{2.289}{\char48{}}%
+}
+\]
+ring $k[x,\allowbreak y,\allowbreak s,\allowbreak t]$ by the ideal $(tx-sy).$ Deduce that, in this case, the Rees algebra
+of $I$ is isomorphic to the symmetric algebra $\mathbb{S}^{\ast }_{k[x,\allowbreak y]}(I).$
+(For the last point, use the exact sequence mentioned at the end of $\mathsection 4.4.$ It will
+be helpful to have an explicit presentation of $I$ as a $k[x,\allowbreak y$]-module; for this, looking
+back at Exercise VI.4.15 may help.) $[\mathsection 4.3,\allowbreak \mathsection 4.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter VIII, Exercise 4.22; book page(s) 535.
+\begin{exercise}[4.22]
+\[
+\bookbox{360.090}{28.233}{16.923}{%
+  \bookrun{cmmi7}{6.9739}{311.200}{20.523}{n}%
+  \bookrun{cmsy10}{9.9626}{292.780}{19.563}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{29.380}{16.924}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{39.520}{16.924}{Let}%
+  \bookrun{cmmi10}{9.9626}{57.521}{16.924}{a}%
+  \bookrun{cmr10}{9.9626}{66.281}{16.923}{denote}%
+  \bookrun{cmr10}{9.9626}{98.555}{16.923}{a}%
+  \bookrun{cmr10}{9.9626}{107.015}{16.923}{list}%
+  \bookrun{cmmi10}{9.9626}{123.881}{16.923}{a}%
+  \bookrun{cmmi10}{9.9626}{133.600}{16.923}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{138.040}{16.923}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{142.481}{16.923}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{146.921}{16.923}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{151.301}{16.923}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{155.741}{16.923}{a}%
+  \bookrun{cmr10}{9.9626}{169.960}{16.923}{of}%
+  \bookrun{cmr10}{9.9626}{181.492}{16.923}{elemen}%
+  \bookrun{cmr10}{9.9626}{211.091}{16.923}{ts}%
+  \bookrun{cmr10}{9.9626}{222.346}{16.923}{of}%
+  \bookrun{cmmi10}{9.9626}{233.860}{16.923}{R}%
+  \bookrun{cmr10}{9.9626}{241.481}{16.923}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{247.841}{16.923}{and}%
+  \bookrun{cmr10}{9.9626}{267.410}{16.923}{let}%
+  \bookrun{cmmi10}{9.9626}{281.921}{16.923}{F}%
+  \bookrun{cmmi10}{9.9626}{303.580}{16.923}{R}%
+  \bookrun{cmr10}{9.9626}{316.660}{16.923}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{324.400}{16.923}{Rename}%
+  \bookrun{cmr10}{9.9626}{292.780}{16.443}{\char61{}}%
+  \bookrun{cmr7}{6.9739}{129.160}{15.423}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{161.020}{15.423}{n}%
+  \bookrun{msbm10}{9.9626}{0.700}{11.583}{V}%
+  \bookrun{cmmi7}{6.9739}{7.900}{9.123}{r}%
+  \bookrun{cmr10}{9.9626}{14.440}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{18.340}{4.743}{F}%
+  \bookrun{cmr10}{9.9626}{26.140}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{34.541}{4.743}{b}%
+  \bookrun{cmr10}{9.9626}{39.761}{4.743}{y}%
+  \bookrun{cmmi10}{9.9626}{49.540}{4.743}{K}%
+  \bookrun{cmr10}{9.9626}{62.440}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{66.340}{4.743}{a}%
+  \bookrun{cmr10}{9.9626}{71.560}{4.743}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{86.176}{4.743}{De\char12{}ne}%
+  \bookrun{cmmi10}{9.9626}{118.240}{4.743}{R}%
+  \bookrun{cmr10}{9.9626}{125.860}{4.743}{\char45{}module}%
+  \bookrun{cmr10}{9.9626}{165.585}{4.743}{homomorphisms}%
+  \bookrun{cmmi10}{9.9626}{241.061}{4.743}{d}%
+  \bookrun{cmr10}{9.9626}{255.400}{4.743}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{262.900}{4.743}{K}%
+  \bookrun{cmr10}{9.9626}{275.800}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{279.700}{4.743}{a}%
+  \bookrun{cmr10}{9.9626}{284.920}{4.743}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{293.560}{4.743}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{308.259}{4.743}{K}%
+  \bookrun{cmr10}{9.9626}{331.360}{4.743}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{335.260}{4.743}{a}%
+  \bookrun{cmr10}{9.9626}{340.480}{4.743}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{348.881}{4.743}{on}%
+  \bookrun{cmmi7}{6.9739}{58.000}{3.243}{r}%
+  \bookrun{cmmi7}{6.9739}{246.220}{3.243}{r}%
+  \bookrun{cmmi7}{6.9739}{271.360}{3.243}{r}%
+  \bookrun{cmmi7}{6.9739}{316.720}{3.243}{r}%
+  \bookrun{cmsy7}{6.9739}{320.680}{3.243}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{326.921}{3.243}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{7.900}{2.283}{R}%
+  \bookpath{draw=none,fill=black!87.20}{(57.520,15.723) rectangle (62.800,15.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.340,3.543) rectangle (71.620,3.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(279.700,3.543) rectangle (284.980,3.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(335.260,3.543) rectangle (340.540,3.123);}%
+}
+\]
+bases by setting
+\[
+\bookbox{256.939}{32.560}{14.069}{%
+  \bookrun{cmmi7}{6.9739}{94.119}{26.469}{r}%
+  \bookrun{cmex10}{9.9626}{88.899}{23.529}{\char88{}}%
+  \bookrun{cmmi7}{6.9739}{123.819}{18.129}{j}%
+  \bookrun{cmsy7}{6.9739}{127.540}{18.129}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{133.780}{18.129}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{14.049}{d}%
+  \bookrun{cmr10}{9.9626}{10.299}{14.049}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{14.199}{14.049}{e}%
+  \bookrun{cmsy10}{9.9626}{28.239}{14.049}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{37.059}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{41.499}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{45.940}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{50.920}{14.049}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{59.739}{14.049}{e}%
+  \bookrun{cmr10}{9.9626}{71.739}{14.049}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{78.399}{14.049}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{103.299}{14.049}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{107.199}{14.049}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{114.939}{14.049}{\char49{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{138.159}{14.049}{a}%
+  \bookrun{cmmi10}{9.9626}{150.459}{14.049}{e}%
+  \bookrun{cmsy10}{9.9626}{164.499}{14.049}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{173.379}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{177.819}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{182.259}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{187.179}{14.049}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{196.060}{14.049}{e}%
+  \bookrun{cmr10}{9.9626}{199.419}{14.049}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{209.979}{14.049}{\char94{}}%
+  \bookrun{cmsy10}{9.9626}{218.799}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{223.239}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{227.680}{14.049}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{232.660}{14.049}{\char94{}}%
+  \bookrun{cmmi10}{9.9626}{241.479}{14.049}{e}%
+  \bookrun{cmmi10}{9.9626}{253.479}{14.049}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{5.859}{12.549}{r}%
+  \bookrun{cmmi7}{6.9739}{18.819}{12.549}{i}%
+  \bookrun{cmmi7}{6.9739}{64.359}{12.549}{i}%
+  \bookrun{cmmi7}{6.9739}{143.439}{12.549}{i}%
+  \bookrun{cmmi7}{6.9739}{155.079}{12.549}{i}%
+  \bookrun{cmmi7}{6.9739}{200.679}{12.549}{i}%
+  \bookrun{cmmi7}{6.9739}{246.099}{12.549}{i}%
+  \bookrun{cmr5}{4.9813}{21.639}{11.529}{\char49{}}%
+  \bookrun{cmmi5}{4.9813}{67.179}{11.529}{r}%
+  \bookrun{cmmi5}{4.9813}{146.259}{11.529}{j}%
+  \bookrun{cmr5}{4.9813}{157.899}{11.529}{\char49{}}%
+  \bookrun{cmmi5}{4.9813}{203.499}{11.529}{j}%
+  \bookrun{cmmi5}{4.9813}{248.919}{11.529}{r}%
+  \bookrun{cmmi7}{6.9739}{89.199}{2.289}{j}%
+  \bookrun{cmr7}{6.9739}{92.920}{2.289}{\char61{}\char49{}}%
+}
+\]
+
+where the hat denotes that the hatted element is omitted.
+
+$\bullet$ Prove that $d_{r-1}\circ d_{r}=0.$
+
+Thus, a collection $a_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak a_{n}$ of elements of $R$ determines a complex of $R$-modules
+\[
+\bookbox{329.718}{36.880}{3.749}{%
+  \bookrun{cmmi7}{6.9739}{97.419}{30.789}{d}%
+  \bookrun{cmmi7}{6.9739}{135.519}{30.789}{d}%
+  \bookrun{cmmi7}{6.9739}{187.539}{30.789}{d}%
+  \bookrun{cmmi5}{4.9813}{101.559}{29.769}{n}%
+  \bookrun{cmr5}{4.9813}{139.659}{29.769}{\char50{}}%
+  \bookrun{cmr5}{4.9813}{191.679}{29.769}{\char49{}}%
+  \bookrun{xycmat10}{9.9626}{58.959}{26.769}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{58.959}{26.769}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{111.879}{26.769}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{111.879}{26.769}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{149.499}{26.769}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{149.499}{26.769}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{201.519}{26.769}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{201.519}{26.769}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{274.419}{26.769}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{274.419}{26.769}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{318.218}{26.769}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{318.218}{26.769}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{30.999}{24.250}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{62.019}{24.249}{K}%
+  \bookrun{cmr10}{9.9626}{75.879}{24.249}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{79.779}{24.249}{a}%
+  \bookrun{cmr10}{9.9626}{84.999}{24.249}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{114.939}{24.249}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{119.379}{24.249}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{123.819}{24.249}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{152.559}{24.249}{K}%
+  \bookrun{cmr10}{9.9626}{165.519}{24.249}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{169.419}{24.249}{a}%
+  \bookrun{cmr10}{9.9626}{174.639}{24.249}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{204.579}{24.249}{K}%
+  \bookrun{cmr10}{9.9626}{217.479}{24.249}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{221.379}{24.249}{a}%
+  \bookrun{cmr10}{9.9626}{226.599}{24.249}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{233.259}{24.249}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{243.759}{24.249}{R}%
+  \bookrun{cmmi10}{9.9626}{277.419}{24.249}{R\char61{}I}%
+  \bookrun{cmr10}{9.9626}{321.279}{24.249}{\char48{}}%
+  \bookrun{cmmi10}{9.9626}{326.259}{24.249}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{70.479}{22.749}{n}%
+  \bookrun{cmr7}{6.9739}{161.019}{22.749}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{213.039}{22.749}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{where}%
+  \bookrun{cmmi10}{9.9626}{29.500}{3.789}{I}%
+  \bookrun{cmr10}{9.9626}{37.420}{3.789}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{47.920}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{51.820}{3.789}{a}%
+  \bookrun{cmmi10}{9.9626}{61.539}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{65.979}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{70.419}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{74.860}{3.789}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{79.239}{3.789}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{83.679}{3.789}{a}%
+  \bookrun{cmr10}{9.9626}{94.359}{3.789}{\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{105.430}{3.789}{This}%
+  \bookrun{cmr10}{9.9626}{128.190}{3.789}{is}%
+  \bookrun{cmr10}{9.9626}{138.215}{3.789}{called}%
+  \bookrun{cmr10}{9.9626}{166.412}{3.789}{the}%
+  \bookrun{cmti10}{9.9626}{183.580}{3.789}{Koszul}%
+  \bookrun{cmti10}{9.9626}{215.871}{3.789}{c}%
+  \bookrun{cmti10}{9.9626}{219.951}{3.789}{omplex}%
+  \bookrun{cmr10}{9.9626}{254.620}{3.789}{of}%
+  \bookrun{cmmi10}{9.9626}{265.960}{3.789}{a}%
+  \bookrun{cmr10}{9.9626}{271.240}{3.789}{\char46{}}%
+  \bookrun{cmr7}{6.9739}{57.099}{2.289}{\char49{}}%
+  \bookrun{cmmi7}{6.9739}{88.959}{2.289}{n}%
+  \bookpath{draw=none,fill=black!87.20}{(39.039,26.949) rectangle (59.019,26.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(91.959,26.949) rectangle (111.939,26.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(129.579,26.949) rectangle (149.559,26.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(181.599,26.949) rectangle (201.579,26.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(254.499,26.949) rectangle (274.479,26.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(298.299,26.949) rectangle (318.279,26.529);}%
+  \bookpath{draw=none,fill=black!87.20}{(79.779,23.049) rectangle (85.059,22.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(169.419,23.049) rectangle (174.699,22.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(221.378,23.049) rectangle (226.658,22.629);}%
+  \bookpath{draw=none,fill=black!87.20}{(265.959,2.589) rectangle (271.239,2.169);}%
+}
+\]
+
+$\bullet$ Check that the complexes constructed in Exercises VI.4.13 and VI.4.14 are
+Koszul complexes.
+
+As proven for $n=2,\allowbreak 3$ in Exercises VI.4.13 and VI.4.14, the Koszul complex is
+exact if $(a_{1},\allowbreak \ldotp \ldotp \ldotp ,\allowbreak a_{n})$ is a \textit{regular} sequence in $R,\allowbreak $ providing a free resolution for $R/I$
+in that case. Try to prove this in general. [VI.4.14]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

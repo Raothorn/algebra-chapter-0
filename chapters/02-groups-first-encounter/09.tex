@@ -1,0 +1,610 @@
+% !TeX root = ../../main.tex
+
+\subsection{Group actions}
+
+% Source: Aluffi, Chapter II, Exercise 9.1; book page(s) 113.
+\begin{exercise}[9.1]
+(Once more, if you are already familiar with a little linear algebra... $)$ The
+matrix groups listed in Exercise $6.1$ all come with evident actions on a vector
+space: if $M$ is an $n\times n$ matrix with (say) real entries, multiplication to the right by
+a column $n$-vector \textbf{v} returns a column $n$-vector $M$\textbf{v}, and this defines a left-action
+on $\mathbb{R}^{n}$ viewed as the space of column $n$-vectors.
+
+$\bullet$ Prove that, through this action, matrices $M\in$ O\bookbox{21.826}{12.453}{3.763}{%
+  \bookrun{cmr10}{9.9626}{6.160}{3.783}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{10.060}{3.783}{R}%
+  \bookrun{cmr10}{9.9626}{17.260}{3.783}{\char41{}}%
+  \bookrun{cmmi7}{6.9739}{0.700}{2.283}{n}%
+} preserve lengths and
+angles in $\mathbb{R}^{n}.$
+$\bullet$ Find an interesting action of SU(2) on $\mathbb{R}^{3}.$ (Hint: Exercise $8.9.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.2; book page(s) 113.
+\begin{exercise}[9.2]
+\[
+\bookbox{208.291}{37.344}{29.000}{%
+  \bookrun{cmr10}{9.9626}{0.700}{28.960}{The}%
+  \bookrun{cmr10}{9.9626}{21.182}{28.960}{e\char11{}ect}%
+  \bookrun{cmr10}{9.9626}{47.448}{28.960}{of}%
+  \bookrun{cmr10}{9.9626}{58.799}{28.960}{the}%
+  \bookrun{cmr10}{9.9626}{75.954}{28.960}{matrices}%
+  \bookrun{cmex10}{9.9626}{106.840}{23.080}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{141.819}{23.079}{\char19{}}%
+  \bookrun{cmex10}{9.9626}{165.219}{23.079}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{200.259}{23.078}{\char19{}}%
+  \bookrun{cmr10}{9.9626}{114.159}{15.160}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{132.999}{15.160}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{176.439}{15.159}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{195.280}{15.159}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{150.819}{9.039}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{114.159}{2.980}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{129.099}{2.980}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{136.839}{2.980}{\char49{}}%
+  \bookrun{cmsy10}{9.9626}{172.539}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{180.279}{2.979}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{195.279}{2.979}{\char48{}}%
+}
+\]
+on the plane is to respectively flip the plane about the $y$-axis and to rotate it $90^{\circ }$
+clockwise about the origin. With this in mind, construct an action of $D_{8}$ on $\mathbb{R}^{2}.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.3; book page(s) 113.
+\begin{exercise}[9.3]
+If $G=(G,\allowbreak \cdot )$ is a group, we can define an `opposite' group $G^{\circ }=(G,\allowbreak \bullet )$
+supported on the same set $G,\allowbreak $ by prescribing
+\[
+\bookbox{125.362}{11.649}{2.939}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char40{}}%
+  \bookrun{cmsy10}{9.9626}{4.600}{2.979}{\char56{}}%
+  \bookrun{cmmi10}{9.9626}{10.121}{2.979}{g}%
+  \bookrun{cmmi10}{9.9626}{15.220}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{19.661}{2.979}{h}%
+  \bookrun{cmsy10}{9.9626}{28.181}{2.979}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{37.600}{2.979}{G}%
+  \bookrun{cmr10}{9.9626}{45.461}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{52.061}{2.979}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{67.541}{2.979}{g}%
+  \bookrun{cmsy10}{9.9626}{74.862}{2.979}{\char15{}}%
+  \bookrun{cmmi10}{9.9626}{82.062}{2.979}{h}%
+  \bookrun{cmr10}{9.9626}{90.582}{2.979}{\char58{}\char61{}}%
+  \bookrun{cmmi10}{9.9626}{103.842}{2.979}{h}%
+  \bookrun{cmsy10}{9.9626}{111.822}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{116.802}{2.979}{g}%
+  \bookrun{cmmi10}{9.9626}{121.902}{2.979}{\char58{}}%
+}
+\]
+$\bullet$ Verify that $G^{\circ }$ is indeed a group.
+$\bullet$ Show that the `identity': $G^{\circ }\rightarrow G,\allowbreak g\mapstochar \rightarrow g$ is an isomorphism if and only if $G$ is
+commutative.
+\[
+\bookbox{236.231}{14.829}{3.559}{%
+  \bookrun{cmsy7}{6.9739}{66.398}{7.119}{\char14{}}%
+  \bookrun{cmsy10}{9.9626}{73.718}{6.159}{\char24{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.519}{\char15{}}%
+  \bookrun{cmr10}{9.9626}{10.660}{3.519}{Sho}%
+  \bookrun{cmr10}{9.9626}{26.385}{3.519}{w}%
+  \bookrun{cmr10}{9.9626}{36.945}{3.519}{that}%
+  \bookrun{cmmi10}{9.9626}{58.540}{3.519}{G}%
+  \bookrun{cmmi10}{9.9626}{84.217}{3.519}{G}%
+  \bookrun{cmr10}{9.9626}{95.377}{3.519}{\char40{}ev}%
+  \bookrun{cmr10}{9.9626}{108.698}{3.519}{en}%
+  \bookrun{cmr10}{9.9626}{121.959}{3.519}{if}%
+  \bookrun{cmmi10}{9.9626}{131.077}{3.519}{G}%
+  \bookrun{cmr10}{9.9626}{142.238}{3.519}{is}%
+  \bookrun{cmr10}{9.9626}{152.263}{3.519}{not}%
+  \bookrun{cmr10}{9.9626}{169.985}{3.519}{comm}%
+  \bookrun{cmr10}{9.9626}{195.698}{3.519}{utativ}%
+  \bookrun{cmr10}{9.9626}{221.694}{3.519}{e\char33{}\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{73.718}{2.979}{\char61{}}%
+}
+\]
+$\bullet$ Show that giving a \textit{right}-action of $G$ on a set $A$ is the same as giving a homomorphism $G^{\circ }\rightarrow S_{A},\allowbreak $ that is, a \textit{left}-action of $G^{\circ }$ on $A.$
+$\bullet$ Show that the notions of left- and right-actions coincide `on the nose' for \textit{com-}
+\textit{mutative} groups. (That is, if $(g,\allowbreak a)\mapstochar \rightarrow ag$ defines a right-action of a commutative
+group $G$ on a set $A,\allowbreak $ then setting $ga=ag$ defines a left-action).
+$\bullet$ For any group $G,\allowbreak $ explain how to turn a right-action of $G$ into a left-action
+of $G.$ (Note that the simple `flip' $ga=ag$ does \textit{not} work in general if $G$ is not
+commutative.)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.4; book page(s) 113.
+\begin{exercise}[9.4]
+As mentioned in the text, \textit{right}-multiplication defines a right-action of a group
+on itself. Find \textit{another} natural right-action of a group on itself.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.5; book page(s) 113.
+\begin{exercise}[9.5]
+Prove that the action by left-multiplication of a group on itself is free.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.6; book page(s) 113.
+\begin{exercise}[9.6]
+Let $O$ be an orbit of an action of a group $G$ on a set. Prove that the induced
+action of $G$ on $O$ is transitive.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.7; book page(s) 113.
+\begin{exercise}[9.7]
+Prove that stabilizers are indeed subgroups.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.8; book page(s) 113.
+\begin{exercise}[9.8]
+For $G$ a group, verify that $G-\mathsf{Se}\mathsf{t}$ is indeed a category, and verify that the
+isomorphisms in $G-\mathsf{Se}\mathsf{t}$ are precisely the equivariant bijections.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.9; book page(s) 114.
+\begin{exercise}[9.9]
+Prove that $G-\mathsf{Se}\mathsf{t}$ has products and coproducts and that every object of $G-\mathsf{Se}\mathsf{t}$
+is a coproduct of objects of the type $G/H=\{$left-cosets of $H\},\allowbreak $ where $H$ is a
+subgroup of $G$ and $G$ acts on $G/H$ by left-multiplication.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.10; book page(s) 114.
+\begin{exercise}[9.10]
+Let $H$ be any subgroup of a group $G.$ Prove that there is a bijection between
+the set $G/H$ of \textit{left}-cosets of $H$ and the set $H\setminus G$ of \textit{right}-cosets of $H$ in $G.$ (Hint:
+$G$ acts on the right on the set of right-cosets; use Exercise $9.3$ and Proposition $9.9.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.11; book page(s) 114.
+\begin{exercise}[9.11]
+$\neg$ Let $G$ be a finite group, and let $H$ be a subgroup of index $p,\allowbreak $ where $p$ is
+the \textit{smallest} \textit{prime} \textit{dividing} $\mid G\mid .$ Prove that $H$ is normal in $G,\allowbreak $ as follows:
+
+$\bullet$ Interpret the action of $G$ on $G/H$ by left-multiplication as a homomorphism
+\[
+\bookbox{52.521}{12.452}{3.783}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{3.782}{\char27{}}%
+  \bookrun{cmr10}{9.9626}{9.520}{3.782}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{15.040}{3.782}{G}%
+  \bookrun{cmsy10}{9.9626}{25.660}{3.782}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{38.381}{3.782}{S}%
+  \bookrun{cmr10}{9.9626}{49.061}{3.783}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{44.501}{2.283}{p}%
+}
+\]
+$\bullet$ Then $G/\mathrm{ke}\mathrm{r}\sigma$ is (isomorphic to) a subgroup of $S_{p}.$ What does this say about
+the index of $\mathrm{ke}\mathrm{r}\sigma$ in $G?$
+$\bullet$ Show that $\mathrm{ke}\mathrm{r}\sigma \subseteq H.$
+$\bullet$ Conclude that $H=\mathrm{ke}\mathrm{r}\sigma ,\allowbreak $ by index considerations.
+
+Thus $H$ is a kernel, proving that it is normal. (This exercise generalizes the result
+of Exercise $8.2.)[9.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.12; book page(s) 114.
+\begin{exercise}[9.12]
+$\neg$ Generalize the result of Exercise $9.11,\allowbreak $ as follows. Let $G$ be a group, and
+let $H\subseteq G$ be a subgroup of index $n.$ Prove that $H$ contains a subgroup $K$ that is
+normal in $G$ and such that $[G:K]$ divides the $\mathrm{gc}\mathrm{d}$ of $\mid G\mid$ and $n!.$ (In particular,
+$[G:K]\leq n!.)$ [IV.2.23]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.13; book page(s) 114.
+\begin{exercise}[9.13]
+$\triangleright$ Prove `by hand' that for all subgroups $H$ of a group $G$ and $\forall g\in G,\allowbreak G/H$ and
+$G/(gHg^{-1})$ (endowed with the action of $G$ by left-multiplication) are isomorphic
+in $G-\mathsf{Se}\mathsf{t}.[\mathsection 9.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.14; book page(s) 114, 115.
+\begin{exercise}[9.14]
+\[
+\bookbox{360.044}{49.839}{3.789}{%
+  \bookrun{cmsy10}{9.9626}{28.539}{41.169}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{37.780}{41.169}{Pro}%
+  \bookrun{cmr10}{9.9626}{53.120}{41.169}{v}%
+  \bookrun{cmr10}{9.9626}{58.100}{41.169}{e}%
+  \bookrun{cmr10}{9.9626}{65.181}{41.169}{that}%
+  \bookrun{cmr10}{9.9626}{86.061}{41.169}{the}%
+  \bookrun{cmr10}{9.9626}{102.506}{41.169}{modular}%
+  \bookrun{cmr10}{9.9626}{141.400}{41.169}{group}%
+  \bookrun{cmr10}{9.9626}{168.927}{41.169}{PSL}%
+  \bookrun{cmr10}{9.9626}{191.979}{41.169}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{195.879}{41.169}{Z}%
+  \bookrun{cmr10}{9.9626}{202.539}{41.169}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{208.959}{41.169}{is}%
+  \bookrun{cmr10}{9.9626}{218.259}{41.169}{isomorphic}%
+  \bookrun{cmr10}{9.9626}{268.027}{41.169}{to}%
+  \bookrun{cmr10}{9.9626}{279.487}{41.169}{the}%
+  \bookrun{cmr10}{9.9626}{295.932}{41.169}{coproduct}%
+  \bookrun{cmmi10}{9.9626}{341.980}{41.169}{C}%
+  \bookrun{cmsy10}{9.9626}{354.339}{41.169}{\char3{}}%
+  \bookrun{cmr7}{6.9739}{187.479}{39.669}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{349.119}{39.669}{\char50{}}%
+  \bookrun{cmex10}{9.9626}{309.218}{37.029}{\char0{}}%
+  \bookrun{cmex10}{9.9626}{334.059}{37.029}{\char1{}}%
+  \bookrun{cmr7}{6.9739}{315.459}{32.649}{\char48{}}%
+  \bookrun{cmsy7}{6.9739}{322.179}{32.649}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{328.420}{32.649}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{28.989}{C}%
+  \bookrun{cmr10}{9.9626}{12.279}{28.989}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{23.439}{28.989}{\char40{}Recall}%
+  \bookrun{cmr10}{9.9626}{58.644}{28.989}{that}%
+  \bookrun{cmr10}{9.9626}{81.544}{28.989}{the}%
+  \bookrun{cmr10}{9.9626}{100.000}{28.989}{modular}%
+  \bookrun{cmr10}{9.9626}{140.944}{28.989}{group}%
+  \bookrun{cmr10}{9.9626}{170.534}{28.989}{PSL}%
+  \bookrun{cmr10}{9.9626}{193.599}{28.989}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{197.499}{28.989}{Z}%
+  \bookrun{cmr10}{9.9626}{204.159}{28.989}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{212.619}{28.989}{is}%
+  \bookrun{cmr10}{9.9626}{223.959}{28.989}{generated}%
+  \bookrun{cmr10}{9.9626}{270.704}{28.989}{b}%
+  \bookrun{cmr10}{9.9626}{275.925}{28.989}{y}%
+  \bookrun{cmmi10}{9.9626}{285.819}{28.989}{x}%
+  \bookrun{cmr10}{9.9626}{296.499}{28.989}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{343.299}{28.989}{and}%
+  \bookrun{cmr7}{6.9739}{7.839}{27.489}{\char51{}}%
+  \bookrun{cmr7}{6.9739}{189.099}{27.489}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{315.459}{25.809}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{328.419}{25.809}{\char48{}}%
+  \bookrun{cmex10}{9.9626}{21.040}{24.069}{\char0{}}%
+  \bookrun{cmex10}{9.9626}{45.879}{24.069}{\char1{}}%
+  \bookrun{cmr7}{6.9739}{27.279}{19.689}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{33.999}{19.689}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{40.239}{19.689}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{166.599}{19.629}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{191.439}{19.629}{\char51{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{16.029}{y}%
+  \bookrun{cmr10}{9.9626}{9.580}{16.029}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{50.438}{16.029}{\char44{}}%
+  \bookrun{cmr10}{9.9626}{57.218}{16.029}{satisfying}%
+  \bookrun{cmr10}{9.9626}{102.139}{16.029}{the}%
+  \bookrun{cmr10}{9.9626}{119.853}{16.029}{relations}%
+  \bookrun{cmmi10}{9.9626}{160.899}{16.029}{x}%
+  \bookrun{cmr10}{9.9626}{174.759}{16.029}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{186.219}{16.029}{y}%
+  \bookrun{cmr10}{9.9626}{199.599}{16.029}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{211.059}{16.029}{e}%
+  \bookrun{cmr10}{9.9626}{219.579}{16.029}{in}%
+  \bookrun{cmr10}{9.9626}{231.757}{16.029}{PSL}%
+  \bookrun{cmr10}{9.9626}{254.739}{16.029}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{258.639}{16.029}{Z}%
+  \bookrun{cmr10}{9.9626}{265.299}{16.029}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{273.039}{16.029}{\char40{}Exercise}%
+  \bookrun{cmr10}{9.9626}{316.691}{16.029}{\char55{}\char46{}\char53{}\char41{}\char46{}}%
+  \bookrun{cmr10}{9.9626}{342.111}{16.029}{The}%
+  \bookrun{cmr7}{6.9739}{250.299}{14.529}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{27.278}{12.849}{\char49{}}%
+  \bookrun{cmr7}{6.9739}{40.238}{12.849}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.789}{task}%
+  \bookrun{cmr10}{9.9626}{21.745}{3.789}{is}%
+  \bookrun{cmr10}{9.9626}{31.474}{3.789}{to}%
+  \bookrun{cmr10}{9.9626}{43.328}{3.789}{pro}%
+  \bookrun{cmr10}{9.9626}{57.451}{3.789}{v}%
+  \bookrun{cmr10}{9.9626}{62.431}{3.789}{e}%
+  \bookrun{cmr10}{9.9626}{69.931}{3.789}{that}%
+  \bookrun{cmmi10}{9.9626}{91.241}{3.789}{x}%
+  \bookrun{cmr10}{9.9626}{100.001}{3.789}{and}%
+  \bookrun{cmmi10}{9.9626}{119.082}{3.789}{y}%
+  \bookrun{cmr10}{9.9626}{127.362}{3.789}{satisfy}%
+  \bookrun{cmti10}{9.9626}{158.142}{3.789}{no}%
+  \bookrun{cmr10}{9.9626}{172.542}{3.789}{other}%
+  \bookrun{cmr10}{9.9626}{198.254}{3.789}{relation\char58{}}%
+  \bookrun{cmr10}{9.9626}{238.495}{3.789}{this}%
+  \bookrun{cmr10}{9.9626}{257.618}{3.789}{will}%
+  \bookrun{cmr10}{9.9626}{276.159}{3.789}{sho}%
+  \bookrun{cmr10}{9.9626}{290.300}{3.789}{w}%
+  \bookrun{cmr10}{9.9626}{300.620}{3.789}{that}%
+  \bookrun{cmr10}{9.9626}{321.905}{3.789}{PSL}%
+  \bookrun{cmr10}{9.9626}{344.919}{3.789}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{348.819}{3.789}{Z}%
+  \bookrun{cmr10}{9.9626}{355.479}{3.789}{\char41{}}%
+  \bookrun{cmr7}{6.9739}{340.479}{2.289}{\char50{}}%
+}
+\]
+is presented by $(x,\allowbreak y\mid x^{2},\allowbreak y^{3}),\allowbreak $ and we have agreed that this is a presentation for
+$C_{2}\ast C_{3}$ (Exercise $3.8$ or $8.7).$ Reduce this to verifying that no products
+\[
+\bookbox{251.849}{13.338}{2.939}{%
+  \bookrun{cmsy7}{6.9739}{9.820}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{16.061}{7.059}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{39.280}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{45.521}{7.059}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{83.560}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{89.801}{7.059}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{141.760}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{148.001}{7.059}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{171.160}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{177.401}{7.059}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{215.440}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{221.681}{7.059}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{240.940}{7.059}{\char6{}}%
+  \bookrun{cmr7}{6.9739}{247.181}{7.059}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{4.600}{2.979}{y}%
+  \bookrun{cmmi10}{9.9626}{20.560}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{26.260}{2.979}{\char41{}\char40{}}%
+  \bookrun{cmmi10}{9.9626}{34.060}{2.979}{y}%
+  \bookrun{cmmi10}{9.9626}{49.900}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{55.600}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{61.180}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{65.620}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{70.061}{2.979}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{74.440}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{78.341}{2.979}{y}%
+  \bookrun{cmmi10}{9.9626}{94.240}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{99.940}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{113.785}{2.979}{or}%
+  \bookrun{cmr10}{9.9626}{132.640}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{136.540}{2.979}{y}%
+  \bookrun{cmmi10}{9.9626}{152.440}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{158.140}{2.979}{\char41{}\char40{}}%
+  \bookrun{cmmi10}{9.9626}{165.940}{2.979}{y}%
+  \bookrun{cmmi10}{9.9626}{181.840}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{187.540}{2.979}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{193.120}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{197.560}{2.979}{\char1{}}%
+  \bookrun{cmsy10}{9.9626}{202.001}{2.979}{\char1{}}%
+  \bookrun{cmr10}{9.9626}{206.320}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{210.221}{2.979}{y}%
+  \bookrun{cmmi10}{9.9626}{226.120}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{231.820}{2.979}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{235.720}{2.979}{y}%
+}
+\]
+
+with one or more factors can equal the identity. This latter verification is traditionally carried out by cleverly exploiting an action\bookbox{12.560}{12.663}{2.979}{%
+  \bookrun{cmr7}{6.9739}{0.700}{6.579}{\char52{}\char50{}}%
+  \bookrun{cmr10}{9.9626}{9.100}{2.979}{\char46{}}%
+} Let the modular group act
+\[
+\bookbox{227.778}{40.771}{32.359}{%
+  \bookrun{cmr10}{9.9626}{0.700}{32.378}{on}%
+  \bookrun{cmr10}{9.9626}{14.508}{32.378}{the}%
+  \bookrun{cmr10}{9.9626}{31.657}{32.378}{set}%
+  \bookrun{cmr10}{9.9626}{47.187}{32.378}{of}%
+  \bookrun{cmti10}{9.9626}{58.540}{32.378}{irr}%
+  \bookrun{cmti10}{9.9626}{69.511}{32.378}{ational}%
+  \bookrun{cmr10}{9.9626}{103.660}{32.378}{real}%
+  \bookrun{cmr10}{9.9626}{123.042}{32.378}{n}%
+  \bookrun{cmr10}{9.9626}{128.262}{32.378}{um}%
+  \bookrun{cmr10}{9.9626}{141.762}{32.378}{bers}%
+  \bookrun{cmr10}{9.9626}{163.236}{32.378}{b}%
+  \bookrun{cmr10}{9.9626}{168.456}{32.378}{y}%
+  \bookrun{cmex10}{9.9626}{132.879}{23.858}{\char18{}}%
+  \bookrun{cmex10}{9.9626}{160.659}{23.858}{\char19{}}%
+  \bookrun{cmmi10}{9.9626}{196.660}{16.598}{ar}%
+  \bookrun{cmr10}{9.9626}{208.900}{16.598}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{218.860}{16.598}{b}%
+  \bookrun{cmmi10}{9.9626}{140.259}{15.999}{a}%
+  \bookrun{cmmi10}{9.9626}{155.919}{15.999}{b}%
+  \bookrun{cmr10}{9.9626}{169.660}{9.818}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{173.560}{9.818}{r}%
+  \bookrun{cmr10}{9.9626}{178.360}{9.818}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{184.960}{9.818}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{224.318}{9.819}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{140.739}{3.759}{c}%
+  \bookrun{cmmi10}{9.9626}{155.439}{3.759}{d}%
+  \bookrun{cmmi10}{9.9626}{196.659}{2.979}{cr}%
+  \bookrun{cmr10}{9.9626}{207.939}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{217.899}{2.979}{d}%
+  \bookpath{draw=none,fill=black!87.20}{(196.659,12.099) -- (223.179,12.099)  -- (223.179,12.519)  -- (196.659,12.519);}%
+}
+\]
+
+Check that this does define an action of $\mathrm{PS}\mathrm{L}_{2}(\mathbb{Z}),\allowbreak $ and note that
+\[
+\bookbox{298.819}{24.991}{9.799}{%
+  \bookrun{cmr10}{9.9626}{50.080}{16.598}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{122.079}{16.598}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{280.839}{16.598}{r}%
+  \bookrun{cmsy7}{6.9739}{75.879}{13.959}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{82.119}{13.959}{\char49{}}%
+  \bookrun{cmsy7}{6.9739}{228.819}{13.959}{\char0{}}%
+  \bookrun{cmr7}{6.9739}{235.059}{13.959}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{9.819}{y}%
+  \bookrun{cmr10}{9.9626}{5.920}{9.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{9.821}{9.819}{r}%
+  \bookrun{cmr10}{9.9626}{14.621}{9.819}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{21.233}{9.819}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{31.721}{9.819}{\char49{}}%
+  \bookrun{cmsy10}{9.9626}{38.921}{9.819}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{56.259}{9.819}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{70.659}{9.819}{y}%
+  \bookrun{cmr10}{9.9626}{86.559}{9.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{90.460}{9.819}{r}%
+  \bookrun{cmr10}{9.9626}{95.260}{9.819}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{101.860}{9.819}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{136.718}{9.819}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{151.118}{9.819}{y}%
+  \bookrun{cmmi10}{9.9626}{156.339}{9.819}{x}%
+  \bookrun{cmr10}{9.9626}{162.038}{9.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{165.939}{9.819}{r}%
+  \bookrun{cmr10}{9.9626}{170.739}{9.819}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{177.352}{9.819}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{187.840}{9.819}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{195.040}{9.819}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{204.999}{9.819}{r}%
+  \bookrun{cmmi10}{9.9626}{209.199}{9.819}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{223.599}{9.819}{y}%
+  \bookrun{cmmi10}{9.9626}{239.559}{9.819}{x}%
+  \bookrun{cmr10}{9.9626}{245.259}{9.819}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{249.159}{9.819}{r}%
+  \bookrun{cmr10}{9.9626}{253.959}{9.819}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{260.500}{9.819}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{295.360}{9.819}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{50.199}{2.979}{r}%
+  \bookrun{cmr10}{9.9626}{113.559}{2.979}{\char49{}}%
+  \bookrun{cmsy10}{9.9626}{120.759}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{130.719}{2.979}{r}%
+  \bookrun{cmr10}{9.9626}{272.259}{2.979}{\char49{}}%
+  \bookrun{cmr10}{9.9626}{279.399}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{289.420}{2.979}{r}%
+  \bookpath{draw=none,fill=black!87.20}{(50.079,12.579) rectangle (55.119,12.159);}%
+  \bookpath{draw=none,fill=black!87.20}{(113.559,12.579) rectangle (135.519,12.159);}%
+  \bookpath{draw=none,fill=black!87.20}{(272.259,12.579) rectangle (294.219,12.159);}%
+}
+\]
+
+Now complete the verification with a case-by-case analysis. For example, a product
+$(y^{\pm 1}x)(y^{\pm 1}x)\cdot \cdot \cdot (y^{\pm 1}x)y$ cannot equal the identity in $\mathrm{PS}\mathrm{L}_{2}(\mathbb{Z})$ because if it did, it
+would act as the identity on $\mathbb{R}\smallsetminus \mathbb{Q},\allowbreak $ while if $r<0,\allowbreak $ then $y(r)>0,\allowbreak $ and both $yx$ and
+$y^{-1}x$ send positive irrationals to positive irrationals.) $[3.8]$
+
+% Source footnote 42.
+\[
+\bookbox{360.060}{20.612}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.580}{15.296}{\char52{}\char50{}}%
+  \bookrun{cmr8}{7.9701}{26.440}{12.476}{The}%
+  \bookrun{cmr8}{7.9701}{43.852}{12.476}{modular}%
+  \bookrun{cmr8}{7.9701}{77.563}{12.476}{group}%
+  \bookrun{cmr8}{7.9701}{101.562}{12.476}{acts}%
+  \bookrun{cmr8}{7.9701}{119.093}{12.476}{on}%
+  \bookrun{msbm10}{7.9701}{130.906}{12.476}{C}%
+  \bookrun{cmsy8}{7.9701}{138.586}{12.476}{\char91{}}%
+  \bookrun{cmsy8}{7.9701}{146.146}{12.476}{\char102{}\char49{}\char103{}}%
+  \bookrun{cmr8}{7.9701}{165.947}{12.476}{b}%
+  \bookrun{cmr8}{7.9701}{170.387}{12.476}{y}%
+  \bookrun{cmti8}{7.9701}{177.708}{12.476}{M\char127{}}%
+  \bookrun{cmti8}{7.9701}{185.389}{12.476}{obius}%
+  \bookrun{cmti8}{7.9701}{207.474}{12.476}{tr}%
+  \bookrun{cmti8}{7.9701}{213.474}{12.476}{ansformations\char46{}}%
+  \bookrun{cmr8}{7.9701}{272.814}{12.476}{The}%
+  \bookrun{cmr8}{7.9701}{290.299}{12.476}{observ}%
+  \bookrun{cmr8}{7.9701}{313.642}{12.476}{ation}%
+  \bookrun{cmr8}{7.9701}{335.352}{12.476}{that}%
+  \bookrun{cmr8}{7.9701}{353.713}{12.476}{it}%
+  \bookrun{cmr8}{7.9701}{0.700}{2.516}{su\char14{}ces}%
+  \bookrun{cmr8}{7.9701}{29.434}{2.516}{to}%
+  \bookrun{cmr8}{7.9701}{39.825}{2.516}{act}%
+  \bookrun{cmr8}{7.9701}{53.918}{2.516}{on}%
+  \bookrun{msbm10}{7.9701}{65.683}{2.516}{R}%
+  \bookrun{msbm10}{7.9701}{73.363}{2.516}{\char114{}}%
+  \bookrun{msbm10}{7.9701}{81.404}{2.516}{Q}%
+  \bookrun{cmr8}{7.9701}{90.465}{2.516}{for}%
+  \bookrun{cmr8}{7.9701}{103.356}{2.516}{the}%
+  \bookrun{cmr8}{7.9701}{117.948}{2.516}{purpose}%
+  \bookrun{cmr8}{7.9701}{149.820}{2.516}{of}%
+  \bookrun{cmr8}{7.9701}{159.420}{2.516}{this}%
+  \bookrun{cmr8}{7.9701}{175.972}{2.516}{v}%
+  \bookrun{cmr8}{7.9701}{180.172}{2.516}{eri\char12{}cation}%
+  \bookrun{cmr8}{7.9701}{219.714}{2.516}{is}%
+  \bookrun{cmr8}{7.9701}{228.234}{2.516}{due}%
+  \bookrun{cmr8}{7.9701}{244.216}{2.516}{to}%
+  \bookrun{cmr8}{7.9701}{254.577}{2.516}{Roger}%
+  \bookrun{cmr8}{7.9701}{279.151}{2.516}{Alperin\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.15; book page(s) 115.
+\begin{exercise}[9.15]
+$\neg$ Prove that every (finitely generated) group $G$ acts freely on any corresponding Cayley graph. (Cf. Exercise $8.6.$ Actions on a directed graph are defined
+as actions on the set of vertices preserving incidence: if the vertices $v_{1},\allowbreak v_{2}$ are
+connected by an edge, then so must be $gv_{1},\allowbreak gv_{2}$ for every $g\in G.)$ In particular,
+conclude that every free group acts freely on a tree. $[9.16]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.16; book page(s) 115.
+\begin{exercise}[9.16]
+$\triangleright$ The converse of the last statement in Exercise $9.15$ is also true: only free
+groups can act freely on a tree. Assuming this, prove that every subgroup of a free
+group (on a finite set) is free. $[\mathsection 6.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.17; book page(s) 115.
+\begin{exercise}[9.17]
+\[
+\bookbox{360.052}{24.421}{16.069}{%
+  \bookrun{cmmi10}{9.9626}{30.100}{16.028}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{39.940}{16.028}{Consider}%
+  \bookrun{cmmi10}{9.9626}{83.020}{16.028}{G}%
+  \bookrun{cmr10}{9.9626}{95.740}{16.028}{as}%
+  \bookrun{cmr10}{9.9626}{109.481}{16.028}{a}%
+  \bookrun{cmmi10}{9.9626}{119.321}{16.028}{G}%
+  \bookrun{cmr10}{9.9626}{127.181}{16.028}{\char45{}set\char44{}}%
+  \bookrun{cmr10}{9.9626}{150.661}{16.028}{b}%
+  \bookrun{cmr10}{9.9626}{155.881}{16.028}{y}%
+  \bookrun{cmr10}{9.9626}{166.021}{16.028}{acting}%
+  \bookrun{cmr10}{9.9626}{197.447}{16.028}{with}%
+  \bookrun{cmr10}{9.9626}{221.607}{16.028}{left\char45{}m}%
+  \bookrun{cmr10}{9.9626}{247.019}{16.028}{ultiplication\char46{}}%
+  \bookrun{cmr10}{9.9626}{311.417}{16.028}{Pro}%
+  \bookrun{cmr10}{9.9626}{326.781}{16.028}{v}%
+  \bookrun{cmr10}{9.9626}{331.761}{16.028}{e}%
+  \bookrun{cmr10}{9.9626}{341.061}{16.028}{that}%
+  \bookrun{cmsy10}{9.9626}{58.899}{6.489}{\char24{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.788}{Aut}%
+  \bookrun{cmr10}{9.9626}{40.538}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{44.439}{3.789}{G}%
+  \bookrun{cmr10}{9.9626}{52.299}{3.789}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{69.460}{3.789}{G}%
+  \bookrun{cmr10}{9.9626}{77.320}{3.789}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{84.460}{3.789}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{87.220}{3.789}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{91.659}{3.789}{\char50{}\char46{}\char49{}\char93{}}%
+  \bookrun{cmr10}{9.9626}{58.899}{3.309}{\char61{}}%
+  \bookrun{cmmi7}{6.9739}{17.558}{2.289}{G}%
+  \bookrun{cmsy7}{6.9739}{23.738}{2.289}{\char0{}}%
+  \bookrun{cmss8}{6.9739}{29.979}{2.289}{Set}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter II, Exercise 9.18; book page(s) 115.
+\begin{exercise}[9.18]
+Show how to construct a \textit{groupoid} carrying the information of the action of
+a group $G$ on a set $A.$ (Hint: $A$ will be the set of objects of the groupoid. What
+will be the morphisms?)
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

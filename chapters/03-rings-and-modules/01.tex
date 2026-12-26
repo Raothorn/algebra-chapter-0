@@ -1,0 +1,647 @@
+% !TeX root = ../../main.tex
+
+\subsection{Definition of ring}
+
+% Source: Aluffi, Chapter III, Exercise 1.1; book page(s) 127.
+\begin{exercise}[1.1]
+$\triangleright$ Prove that if $0=1$ in a ring $R,\allowbreak $ then $R$ is a zero-ring. $[\mathsection 1.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.2; book page(s) 127.
+\begin{exercise}[1.2]
+$\neg$ Let $S$ be a set, and define operations on the power set $\mathscr{P}(S)$ of $S$ by setting
+\[
+\bookbox{327.361}{94.668}{69.519}{%
+  \bookrun{cmsy10}{9.9626}{0.700}{85.998}{\char56{}}%
+  \bookrun{cmmi10}{9.9626}{6.220}{85.998}{A\char59{}}%
+  \bookrun{cmmi10}{9.9626}{18.160}{85.998}{B}%
+  \bookrun{cmsy10}{9.9626}{28.961}{85.998}{\char50{}}%
+  \bookrun{rsfs10}{9.9626}{38.321}{85.998}{P}%
+  \bookrun{cmr10}{9.9626}{49.181}{85.998}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{53.081}{85.998}{S}%
+  \bookrun{cmr10}{9.9626}{59.801}{85.998}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{76.421}{69.498}{A}%
+  \bookrun{cmr10}{9.9626}{86.080}{69.498}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{96.101}{69.498}{B}%
+  \bookrun{cmr10}{9.9626}{106.901}{69.498}{\char58{}\char61{}}%
+  \bookrun{cmr10}{9.9626}{120.161}{69.498}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{124.062}{69.498}{A}%
+  \bookrun{cmsy10}{9.9626}{133.722}{69.498}{\char91{}}%
+  \bookrun{cmmi10}{9.9626}{142.601}{69.498}{B}%
+  \bookrun{cmr10}{9.9626}{150.641}{69.498}{\char41{}}%
+  \bookrun{msbm10}{9.9626}{156.761}{69.498}{\char114{}}%
+  \bookrun{cmr10}{9.9626}{166.721}{69.498}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{170.621}{69.498}{A}%
+  \bookrun{cmsy10}{9.9626}{180.281}{69.498}{\char92{}}%
+  \bookrun{cmmi10}{9.9626}{189.101}{69.498}{B}%
+  \bookrun{cmr10}{9.9626}{197.141}{69.498}{\char41{}}%
+  \bookrun{cmmi10}{9.9626}{201.041}{69.498}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{215.441}{69.498}{A}%
+  \bookrun{cmsy10}{9.9626}{225.101}{69.498}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{230.081}{69.498}{B}%
+  \bookrun{cmr10}{9.9626}{240.941}{69.498}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{251.442}{69.498}{A}%
+  \bookrun{cmsy10}{9.9626}{261.162}{69.498}{\char92{}}%
+  \bookrun{cmmi10}{9.9626}{269.982}{69.498}{B}%
+  \bookrun{cmr10}{9.9626}{280.842}{69.498}{\char58{}}%
+  \bookrun{cmmi10}{9.9626}{77.608}{2.979}{A}%
+  \bookrun{cmr10}{9.9626}{87.268}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{97.228}{2.979}{B}%
+  \bookrun{cmmi10}{9.9626}{250.407}{2.979}{A}%
+  \bookrun{cmsy10}{9.9626}{260.066}{2.979}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{265.047}{2.979}{B}%
+  \bookpath{draw=none,fill=black!0.00}{(204.261,56.979) rectangle (225.861,13.779);}%
+  \bookpath{draw=none,fill=black!0.00}{(305.061,56.979) rectangle (326.661,13.779);}%
+  \bookpath{draw=none,fill=black!0.00}{(204.261,56.979) rectangle (326.661,49.779);}%
+  \bookpath{draw=black,line width=1.4400bp}{(107.621,35.359) .. controls (107.621,25.423) and (91.493,17.359) .. (71.621,17.359)  .. controls (51.749,17.359) and (35.621,25.423) .. (35.621,35.359)  .. controls (35.621,45.295) and (51.749,53.359) .. (71.621,53.359)  .. controls (91.493,53.359) and (107.621,45.295) .. (107.621,35.359);}%
+  \bookpath{draw=black,line width=1.4400bp}{(150.821,35.359) .. controls (150.821,25.423) and (134.693,17.359) .. (114.821,17.359)  .. controls (94.949,17.359) and (78.821,25.423) .. (78.821,35.359)  .. controls (78.821,45.295) and (94.949,53.359) .. (114.821,53.359)  .. controls (134.693,53.359) and (150.821,45.295) .. (150.821,35.359);}%
+  \bookpath{draw=black,line width=1.4400bp}{(279.821,35.359) .. controls (279.821,25.423) and (263.693,17.359) .. (243.821,17.359)  .. controls (223.949,17.359) and (207.821,25.423) .. (207.821,35.359)  .. controls (207.821,45.295) and (223.949,53.359) .. (243.821,53.359)  .. controls (263.693,53.359) and (279.821,45.295) .. (279.821,35.359);}%
+  \bookpath{draw=black,line width=1.4400bp}{(323.021,35.359) .. controls (323.021,25.423) and (306.893,17.359) .. (287.021,17.359)  .. controls (267.149,17.359) and (251.021,25.423) .. (251.021,35.359)  .. controls (251.021,45.295) and (267.149,53.359) .. (287.021,53.359)  .. controls (306.893,53.359) and (323.021,45.295) .. (323.021,35.359);}%
+  \bookpath{draw=black,line width=0.1800bp}{(107.621,35.359) .. controls (107.621,25.423) and (91.493,17.359) .. (71.621,17.359)  .. controls (51.749,17.359) and (35.621,25.423) .. (35.621,35.359)  .. controls (35.621,45.295) and (51.749,53.359) .. (71.621,53.359)  .. controls (91.493,53.359) and (107.621,45.295) .. (107.621,35.359);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.821,35.359) .. controls (279.821,25.423) and (263.693,17.359) .. (243.821,17.359)  .. controls (223.949,17.359) and (207.821,25.423) .. (207.821,35.359)  .. controls (207.821,45.295) and (223.949,53.359) .. (243.821,53.359)  .. controls (263.693,53.359) and (279.821,45.295) .. (279.821,35.359);}%
+  \bookpath{draw=black,line width=0.1800bp}{(245.229,53.307) -- (215.853,24.075);}%
+  \bookpath{draw=black,line width=0.1800bp}{(247.893,53.307) -- (217.725,22.995);}%
+  \bookpath{draw=black,line width=0.1800bp}{(72.957,53.307) -- (43.581,24.075);}%
+  \bookpath{draw=black,line width=0.1800bp}{(75.621,53.307) -- (45.453,22.995);}%
+  \bookpath{draw=black,line width=0.1800bp}{(150.941,35.239) .. controls (150.941,25.303) and (134.813,17.239) .. (114.941,17.239)  .. controls (95.069,17.239) and (78.941,25.303) .. (78.941,35.239)  .. controls (78.941,45.175) and (95.069,53.239) .. (114.941,53.239)  .. controls (134.813,53.239) and (150.941,45.175) .. (150.941,35.239);}%
+  \bookpath{draw=black,line width=0.1800bp}{(323.261,35.239) .. controls (323.261,25.303) and (307.133,17.239) .. (287.261,17.239)  .. controls (267.389,17.239) and (251.261,25.303) .. (251.261,35.239)  .. controls (251.261,45.175) and (267.389,53.239) .. (287.261,53.239)  .. controls (307.133,53.239) and (323.261,45.175) .. (323.261,35.239);}%
+  \bookpath{draw=black,line width=0.1800bp}{(239.325,53.235) -- (212.613,26.379)  -- (212.613,26.523);}%
+  \bookpath{draw=black,line width=0.1800bp}{(242.277,53.235) -- (214.197,25.227);}%
+  \bookpath{draw=black,line width=0.1800bp}{(67.053,53.235) -- (40.341,26.379)  -- (40.341,26.523);}%
+  \bookpath{draw=black,line width=0.1800bp}{(70.005,53.235) -- (41.925,25.227);}%
+  \bookpath{draw=black,line width=0.1800bp}{(145.341,25.707) -- (117.621,53.211);}%
+  \bookpath{draw=black,line width=0.1800bp}{(317.613,25.707) -- (289.893,53.211);}%
+  \bookpath{draw=black,line width=0.1800bp}{(141.813,23.403) -- (112.077,53.139);}%
+  \bookpath{draw=black,line width=0.1800bp}{(143.685,24.411) -- (114.957,53.139);}%
+  \bookpath{draw=black,line width=0.1800bp}{(314.085,23.403) -- (284.349,53.139);}%
+  \bookpath{draw=black,line width=0.1800bp}{(315.957,24.411) -- (287.229,53.139);}%
+  \bookpath{draw=black,line width=0.1800bp}{(250.701,53.091) -- (219.669,22.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(78.429,53.091) -- (47.397,22.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(140.013,22.323) -- (109.413,52.995);}%
+  \bookpath{draw=black,line width=0.1800bp}{(312.285,22.323) -- (281.685,52.995);}%
+  \bookpath{draw=black,line width=0.1800bp}{(146.781,27.075) -- (121.005,52.851);}%
+  \bookpath{draw=black,line width=0.1800bp}{(319.053,27.075) -- (293.277,52.851);}%
+  \bookpath{draw=black,line width=0.1800bp}{(236.229,52.803) -- (211.029,27.747);}%
+  \bookpath{draw=black,line width=0.1800bp}{(63.957,52.803) -- (38.757,27.747);}%
+  \bookpath{draw=black,line width=0.1800bp}{(253.149,52.731) -- (221.685,21.195);}%
+  \bookpath{draw=black,line width=0.1800bp}{(80.877,52.731) -- (49.413,21.195);}%
+  \bookpath{draw=black,line width=0.1800bp}{(137.997,21.459) -- (106.605,52.707);}%
+  \bookpath{draw=black,line width=0.1800bp}{(310.269,21.459) -- (278.877,52.707);}%
+  \bookpath{draw=black,line width=0.1800bp}{(148.293,28.587) -- (124.173,52.563);}%
+  \bookpath{draw=black,line width=0.1800bp}{(320.565,28.587) -- (296.445,52.563);}%
+  \bookpath{draw=black,line width=0.1800bp}{(232.773,52.371) -- (209.733,29.403);}%
+  \bookpath{draw=black,line width=0.1800bp}{(60.501,52.371) -- (37.461,29.403);}%
+  \bookpath{draw=black,line width=0.1800bp}{(255.813,52.299) -- (223.773,20.403);}%
+  \bookpath{draw=black,line width=0.1800bp}{(83.541,52.299) -- (51.501,20.403);}%
+  \bookpath{draw=black,line width=0.1800bp}{(135.837,20.595) -- (104.301,52.275);}%
+  \bookpath{draw=black,line width=0.1800bp}{(308.109,20.595) -- (276.573,52.275);}%
+  \bookpath{draw=black,line width=0.1800bp}{(149.301,30.243) -- (127.557,52.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(321.573,30.243) -- (299.829,52.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(133.677,20.019) -- (101.781,51.843);}%
+  \bookpath{draw=black,line width=0.1800bp}{(305.949,20.019) -- (274.053,51.843);}%
+  \bookpath{draw=black,line width=0.1800bp}{(258.045,51.795) -- (226.005,19.755);}%
+  \bookpath{draw=black,line width=0.1800bp}{(85.773,51.795) -- (53.733,19.755);}%
+  \bookpath{draw=black,line width=0.1800bp}{(229.029,51.651) -- (208.869,31.563);}%
+  \bookpath{draw=black,line width=0.1800bp}{(56.757,51.651) -- (36.597,31.563);}%
+  \bookpath{draw=black,line width=0.1800bp}{(131.589,19.227) -- (99.405,51.411);}%
+  \bookpath{draw=black,line width=0.1800bp}{(303.861,19.227) -- (271.677,51.411);}%
+  \bookpath{draw=black,line width=0.1800bp}{(260.493,51.363) -- (228.309,19.179);}%
+  \bookpath{draw=black,line width=0.1800bp}{(88.221,51.363) -- (56.037,19.179);}%
+  \bookpath{draw=black,line width=0.1800bp}{(150.381,32.115) -- (131.373,51.123);}%
+  \bookpath{draw=black,line width=0.1800bp}{(322.653,32.115) -- (303.645,51.123);}%
+  \bookpath{draw=black,line width=0.1800bp}{(129.141,18.795) -- (97.101,50.835);}%
+  \bookpath{draw=black,line width=0.1800bp}{(301.413,18.795) -- (269.373,50.835);}%
+  \bookpath{draw=black,line width=0.1800bp}{(225.285,50.715) -- (208.005,33.651);}%
+  \bookpath{draw=black,line width=0.1800bp}{(53.013,50.715) -- (35.733,33.651);}%
+  \bookpath{draw=black,line width=0.1800bp}{(262.581,50.571) -- (230.685,18.747);}%
+  \bookpath{draw=black,line width=0.1800bp}{(90.309,50.571) -- (58.413,18.747);}%
+  \bookpath{draw=black,line width=0.1800bp}{(299.181,18.291) -- (267.141,50.187);}%
+  \bookpath{draw=black,line width=0.1800bp}{(264.741,49.995) -- (233.205,18.315);}%
+  \bookpath{draw=black,line width=0.1800bp}{(150.885,34.491) -- (135.549,49.971);}%
+  \bookpath{draw=black,line width=0.1800bp}{(323.157,34.491) -- (307.821,49.971);}%
+  \bookpath{draw=black,line width=0.1800bp}{(89.589,49.779) -- (85.989,46.179);}%
+  \bookpath{draw=black,line width=0.1800bp}{(78.933,36.171) -- (92.541,49.707);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.501,35.019) -- (265.029,49.491);}%
+  \bookpath{draw=black,line width=0.1800bp}{(296.517,17.859) -- (265.053,49.395);}%
+  \bookpath{draw=black,line width=0.1800bp}{(266.901,49.131) -- (235.509,17.883);}%
+  \bookpath{draw=black,line width=0.1800bp}{(79.005,33.507) -- (94.557,49.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(251.349,33.651) -- (266.757,49.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(220.749,48.987) -- (207.933,36.171);}%
+  \bookpath{draw=black,line width=0.1800bp}{(48.477,48.987) -- (35.661,36.171);}%
+  \bookpath{draw=black,line width=0.1800bp}{(93.069,48.939) -- (106.605,35.331);}%
+  \bookpath{draw=black,line width=0.1800bp}{(90.621,48.651) -- (107.109,32.163)  -- (107.253,32.235);}%
+  \bookpath{draw=black,line width=0.1800bp}{(262.941,48.627) -- (279.357,32.211);}%
+  \bookpath{draw=black,line width=0.1800bp}{(294.069,17.499) -- (263.037,48.531);}%
+  \bookpath{draw=black,line width=0.1800bp}{(263.157,48.411) -- (251.277,36.459);}%
+  \bookpath{draw=black,line width=0.1800bp}{(268.917,48.267) -- (238.317,17.595);}%
+  \bookpath{draw=black,line width=0.1800bp}{(268.845,48.267) -- (252.069,31.419);}%
+  \bookpath{draw=black,line width=0.1800bp}{(79.941,31.491) -- (96.717,48.195);}%
+  \bookpath{draw=black,line width=0.1800bp}{(107.181,37.779) -- (97.029,48.075);}%
+  \bookpath{draw=black,line width=0.1800bp}{(150.597,37.803) -- (140.301,47.955);}%
+  \bookpath{draw=black,line width=0.1800bp}{(322.869,37.803) -- (312.573,47.955);}%
+  \bookpath{draw=black,line width=0.1800bp}{(88.797,47.619) -- (106.221,30.123);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.645,37.899) -- (269.637,47.619)  -- (269.565,47.619);}%
+  \bookpath{draw=black,line width=0.1800bp}{(291.261,17.283) -- (261.093,47.595);}%
+  \bookpath{draw=black,line width=0.1800bp}{(278.493,30.123) -- (261.141,47.547);}%
+  \bookpath{draw=black,line width=0.1800bp}{(80.733,29.475) -- (98.661,47.403);}%
+  \bookpath{draw=black,line width=0.1800bp}{(270.717,47.187) -- (240.981,17.451);}%
+  \bookpath{draw=black,line width=0.1800bp}{(253.005,29.475) -- (270.645,47.115);}%
+  \bookpath{draw=black,line width=0.1800bp}{(86.901,46.635) -- (105.045,28.419);}%
+  \bookpath{draw=black,line width=0.1800bp}{(259.197,46.611) -- (277.125,28.755);}%
+  \bookpath{draw=black,line width=0.1800bp}{(288.597,17.283) -- (259.221,46.515);}%
+  \bookpath{draw=black,line width=0.1800bp}{(272.589,46.179) -- (243.861,17.451);}%
+  \bookpath{draw=black,line width=0.1800bp}{(82.101,27.819) -- (100.461,46.107);}%
+  \bookpath{draw=black,line width=0.1800bp}{(272.589,46.107) -- (254.301,27.891);}%
+  \bookpath{draw=black,line width=0.1800bp}{(85.269,45.651) -- (103.701,27.147);}%
+  \bookpath{draw=black,line width=0.1800bp}{(42.333,45.627) -- (37.221,40.659);}%
+  \bookpath{draw=black,line width=0.1800bp}{(214.629,45.603) -- (209.517,40.635);}%
+  \bookpath{draw=black,line width=0.1800bp}{(285.645,17.355) -- (257.565,45.363);}%
+  \bookpath{draw=black,line width=0.1800bp}{(275.973,27.171) -- (257.613,45.243);}%
+  \bookpath{draw=black,line width=0.1800bp}{(255.741,26.667) -- (274.317,44.955);}%
+  \bookpath{draw=black,line width=0.1800bp}{(274.245,44.883) -- (246.525,17.379);}%
+  \bookpath{draw=black,line width=0.1800bp}{(83.469,26.451) -- (101.973,44.883);}%
+  \bookpath{draw=black,line width=0.1800bp}{(83.949,44.451) -- (102.237,26.091);}%
+  \bookpath{draw=black,line width=0.1800bp}{(255.813,44.379) -- (274.461,25.659);}%
+  \bookpath{draw=black,line width=0.1800bp}{(282.693,17.355) -- (255.981,44.211)  -- (255.981,44.067);}%
+  \bookpath{draw=black,line width=0.1800bp}{(84.909,25.083) -- (103.413,43.587);}%
+  \bookpath{draw=black,line width=0.1800bp}{(275.757,43.587) -- (257.253,25.083);}%
+  \bookpath{draw=black,line width=0.1800bp}{(275.685,43.515) -- (249.909,17.739);}%
+  \bookpath{draw=black,line width=0.1800bp}{(82.077,43.227) -- (100.581,24.723);}%
+  \bookpath{draw=black,line width=0.1800bp}{(272.805,24.507) -- (254.373,42.867);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.597,17.787) -- (254.397,42.843);}%
+  \bookpath{draw=black,line width=0.1800bp}{(259.269,24.003) -- (277.341,42.147);}%
+  \bookpath{draw=black,line width=0.1800bp}{(86.709,23.931) -- (104.925,42.075);}%
+  \bookpath{draw=black,line width=0.1800bp}{(277.197,42.003) -- (253.077,18.027);}%
+  \bookpath{draw=black,line width=0.1800bp}{(81.045,41.523) -- (98.973,23.595);}%
+  \bookpath{draw=black,line width=0.1800bp}{(276.141,18.219) -- (253.101,41.187);}%
+  \bookpath{draw=black,line width=0.1800bp}{(253.293,41.067) -- (271.005,23.427);}%
+  \bookpath{draw=black,line width=0.1800bp}{(260.781,22.851) -- (278.421,40.635);}%
+  \bookpath{draw=black,line width=0.1800bp}{(88.653,22.995) -- (106.149,40.419);}%
+  \bookpath{draw=black,line width=0.1800bp}{(278.205,40.347) -- (256.461,18.531);}%
+  \bookpath{draw=black,line width=0.1800bp}{(80.253,39.507) -- (96.957,22.731);}%
+  \bookpath{draw=black,line width=0.1800bp}{(269.133,22.203) -- (251.997,39.339);}%
+  \bookpath{draw=black,line width=0.1800bp}{(272.397,18.939) -- (252.237,39.027);}%
+  \bookpath{draw=black,line width=0.1800bp}{(90.597,21.987) -- (107.085,38.475)  -- (107.013,38.619);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.285,38.475) -- (260.277,19.467);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.285,38.403) -- (262.869,22.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(126.861,18.099) -- (107.613,37.371);}%
+  \bookpath{draw=black,line width=0.1800bp}{(94.725,21.771) -- (79.245,37.107);}%
+  \bookpath{draw=black,line width=0.1800bp}{(251.421,36.963) -- (266.973,21.555);}%
+  \bookpath{draw=black,line width=0.1800bp}{(268.653,19.875) -- (251.373,36.939);}%
+  \bookpath{draw=black,line width=0.1800bp}{(60.717,17.955) -- (78.789,36.243);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.789,36.099) -- (264.453,20.619);}%
+  \bookpath{draw=black,line width=0.1800bp}{(107.517,36.099) -- (92.181,20.619);}%
+  \bookpath{draw=black,line width=0.1800bp}{(265.101,21.411) -- (279.717,35.955);}%
+  \bookpath{draw=black,line width=0.1800bp}{(251.133,34.587) -- (264.093,21.699);}%
+  \bookpath{draw=black,line width=0.1800bp}{(91.845,21.603) -- (79.029,34.419);}%
+  \bookpath{draw=black,line width=0.1800bp}{(264.117,21.603) -- (251.301,34.419);}%
+  \bookpath{draw=black,line width=0.1800bp}{(124.173,17.739) -- (107.781,34.299);}%
+  \bookpath{draw=black,line width=0.1800bp}{(63.165,17.739) -- (78.861,33.435);}%
+  \bookpath{draw=black,line width=0.1800bp}{(107.229,32.787) -- (96.933,22.635);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.501,32.787) -- (269.205,22.635);}%
+  \bookpath{draw=black,line width=0.1800bp}{(279.357,32.715) -- (268.917,22.347);}%
+  \bookpath{draw=black,line width=0.1800bp}{(121.653,17.739) -- (107.253,32.139);}%
+  \bookpath{draw=black,line width=0.1800bp}{(65.829,17.307) -- (79.725,31.347);}%
+  \bookpath{draw=black,line width=0.1800bp}{(258.765,24.435) -- (252.501,30.555);}%
+  \bookpath{draw=black,line width=0.1800bp}{(118.413,17.547) -- (106.341,29.979);}%
+  \bookpath{draw=black,line width=0.1800bp}{(257.997,24.987) -- (252.885,29.955);}%
+  \bookpath{draw=black,line width=0.1800bp}{(85.725,24.987) -- (80.613,29.955);}%
+  \bookpath{draw=black,line width=0.1800bp}{(68.565,17.235) -- (80.805,29.619);}%
+  \bookpath{draw=black,line width=0.1800bp}{(115.701,17.547) -- (104.901,28.539);}%
+  \bookpath{draw=black,line width=0.1800bp}{(71.373,17.307) -- (82.101,27.963);}%
+  \bookpath{draw=black,line width=0.1800bp}{(113.373,17.019) -- (103.821,27.099);}%
+  \bookpath{draw=black,line width=0.1800bp}{(74.181,17.307) -- (83.397,26.523);}%
+  \bookpath{draw=black,line width=0.1800bp}{(109.941,17.547) -- (102.381,25.851);}%
+  \bookpath{draw=black,line width=0.1800bp}{(77.349,17.523) -- (84.981,25.083);}%
+  \bookpath{draw=black,line width=0.1800bp}{(106.893,17.547) -- (100.413,24.771);}%
+  \bookpath{draw=black,line width=0.1800bp}{(80.805,18.027) -- (86.781,24.075);}%
+  \bookpath{draw=black,line width=0.1800bp}{(103.821,18.099) -- (98.781,23.691);}%
+  \bookpath{draw=black,line width=0.1800bp}{(84.333,18.531) -- (88.581,22.923);}%
+  \bookpath{draw=black,line width=0.1800bp}{(97.125,22.419) -- (100.437,18.819);}%
+  \bookpath{draw=black,line width=0.1800bp}{(87.861,19.395) -- (90.597,22.059);}%
+  \bookpath{draw=black,line width=0.1800bp}{(95.037,21.483) -- (96.621,19.827);}%
+  \bookpath{draw=none,fill=black!0.00}{(204.261,20.979) rectangle (326.661,13.779);}%
+}
+\]
+
+(where the solid black contour indicates the set included in the operation). Prove
+that $(\mathscr{P}(S),\allowbreak +,\allowbreak \cdot )$ is a commutative ring. $[2.3,\allowbreak 3.15]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.3; book page(s) 127.
+\begin{exercise}[1.3]
+$\neg$ Let $R$ be a ring, and let $S$ be any set. Explain how to endow the set $R^{S}$ of
+set-functions $S\rightarrow R$ of two operations $+,\allowbreak \cdot$ so as to make $R^{S}$ into a ring, such that
+$R^{S}$ is just a copy of $R$ if $S$ is a singleton. $[2.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.4; book page(s) 127.
+\begin{exercise}[1.4]
+$\triangleright$ The set of $n\times n$ matrices with entries in a ring $R$ is denoted $\mathcal{M}_{n}(R).$ Prove
+that componentwise addition and matrix multiplication make $\mathcal{M}_{n}(R)$ into a ring,
+for any ring $R.$ The notation $\mathfrak{gl}_{n}(R)$ is also commonly used, especially for $R=\mathbb{R}$
+or $\mathbb{C}$ (although this indicates one is considering them as \textit{Lie} \textit{algebras}$)$ in parallel with
+the analogous notation for the corresponding groups of units; cf. Exercise II.6.1. In
+fact, the parallel continues with the definition of the following sets of matrices:
+
+$\bullet \mathfrak{sl}_{n}(\mathbb{R})=\{M\in \mathfrak{gl}_{n}(\mathbb{R})\mid$ tr($M)=0\};$
+$\bullet \mathfrak{sl}_{n}(\mathbb{C})=\{M\in \mathfrak{gl}_{n}(\mathbb{C})\mid$ tr($M)=0\};$
+\[
+\bookbox{178.999}{28.654}{18.923}{%
+  \bookrun{cmmi7}{6.9739}{148.779}{22.563}{t}%
+  \bookrun{cmsy10}{9.9626}{0.701}{18.963}{\char15{}}%
+  \bookrun{eufm10}{9.9626}{10.660}{18.963}{so}%
+  \bookrun{cmr10}{9.9626}{25.359}{18.963}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{29.260}{18.963}{R}%
+  \bookrun{cmr10}{9.9626}{36.460}{18.963}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{43.060}{18.963}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{53.560}{18.963}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{58.540}{18.963}{M}%
+  \bookrun{cmsy10}{9.9626}{72.100}{18.963}{\char50{}}%
+  \bookrun{eufm10}{9.9626}{81.460}{18.963}{sl}%
+  \bookrun{cmr10}{9.9626}{94.119}{18.963}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{98.020}{18.963}{R}%
+  \bookrun{cmr10}{9.9626}{105.220}{18.963}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{110.800}{18.963}{\char106{}}%
+  \bookrun{cmmi10}{9.9626}{115.240}{18.963}{M}%
+  \bookrun{cmr10}{9.9626}{128.080}{18.963}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{138.040}{18.963}{M}%
+  \bookrun{cmr10}{9.9626}{155.079}{18.963}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{165.579}{18.963}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{170.559}{18.963}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{175.540}{18.963}{\char59{}}%
+  \bookrun{cmmi7}{6.9739}{19.959}{17.463}{n}%
+  \bookrun{cmmi7}{6.9739}{88.659}{17.463}{n}%
+  \bookrun{cmsy7}{6.9739}{142.419}{7.383}{\char121{}}%
+  \bookrun{cmsy10}{9.9626}{0.700}{3.783}{\char15{}}%
+  \bookrun{eufm10}{9.9626}{10.660}{3.783}{su}%
+  \bookrun{cmr10}{9.9626}{20.260}{3.783}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{24.160}{3.783}{n}%
+  \bookrun{cmr10}{9.9626}{30.160}{3.783}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{36.701}{3.783}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{47.200}{3.783}{\char102{}}%
+  \bookrun{cmmi10}{9.9626}{52.181}{3.783}{M}%
+  \bookrun{cmsy10}{9.9626}{65.741}{3.783}{\char50{}}%
+  \bookrun{eufm10}{9.9626}{75.101}{3.783}{sl}%
+  \bookrun{cmr10}{9.9626}{87.759}{3.783}{\char40{}}%
+  \bookrun{msbm10}{9.9626}{91.660}{3.783}{C}%
+  \bookrun{cmr10}{9.9626}{98.860}{3.783}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{104.440}{3.783}{\char106{}}%
+  \bookrun{cmmi10}{9.9626}{108.880}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{121.720}{3.783}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{131.680}{3.783}{M}%
+  \bookrun{cmr10}{9.9626}{149.379}{3.783}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{159.879}{3.783}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{164.859}{3.783}{\char103{}}%
+  \bookrun{cmr10}{9.9626}{169.840}{3.783}{\char46{}}%
+  \bookrun{cmmi7}{6.9739}{82.299}{2.283}{n}%
+}
+\]
+
+Here tr($M)$ is the \textit{trace} of $M,\allowbreak $ that is, the sum of its diagonal entries. The other notation matches the notation used in Exercise II.6.1. Can we make rings of these sets
+by endowing them with ordinary addition and multiplication of matrices? (These
+sets are all Lie algebras; cf. Exercise VI.1.4.) $[\mathsection 1.2,\allowbreak 2.4,\allowbreak 5.9,\allowbreak $ VI.1.2, VI.1.4]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.5; book page(s) 127.
+\begin{exercise}[1.5]
+Let $R$ be a ring. If $a,\allowbreak b$ are zero-divisors in $R,\allowbreak $ is $a+b$ necessarily a zero-divisor?
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.6; book page(s) 127, 128.
+\begin{exercise}[1.6]
+$\neg$ An element $a$ of a ring $R$ is \textit{nilpotent} if $a^{n}=0$ for some $n.$
+
+$\bullet$ Prove that if $a$ and $b$ are nilpotent in $R$ and $ab=ba,\allowbreak $ then $a+b$ is also nilpotent.
+$\bullet$ Is the hypothesis $ab=ba$ in the previous statement necessary for its conclusion
+to hold?
+\[
+\bookbox{24.618}{11.363}{2.959}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}\char51{}\char46{}\char49{}\char50{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.7; book page(s) 128.
+\begin{exercise}[1.7]
+Prove that $[m]$ is nilpotent in $\mathbb{Z}/n\mathbb{Z}$ if and only if $m$ is divisible by all prime
+factors of $n.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.8; book page(s) 128.
+\begin{exercise}[1.8]
+Prove that $x=\pm 1$ are the only solutions to the equation $x^{2}=1$ in an integral
+domain. Find a ring in which the equation $x^{2}=1$ has more than $2$ solutions.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.9; book page(s) 128.
+\begin{exercise}[1.9]
+$\triangleright$ Prove Proposition $1.12.[\mathsection 1.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.10; book page(s) 128.
+\begin{exercise}[1.10]
+Let $R$ be a ring. Prove that if $a\in R$ is a right-unit and has two or more
+left-inverses, then $a$ is \textit{not} a left-zero-divisor and \textit{is} a right-zero-divisor.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.11; book page(s) 128.
+\begin{exercise}[1.11]
+$\triangleright$ Construct a field with $4$ elements: as mentioned in the text, the underlying
+abelian group will have to be $\mathbb{Z}/2\mathbb{Z}\times \mathbb{Z}/2\mathbb{Z};(0,\allowbreak 0)$ will be the zero element, and $(1,\allowbreak 1)$
+will be the multiplicative identity. The question is what $(0,\allowbreak 1)\cdot (0,\allowbreak 1),\allowbreak (0,\allowbreak 1)\cdot (1,\allowbreak 0),\allowbreak $
+$(1,\allowbreak 0)\cdot (1,\allowbreak 0)$ must be, in order to get a \textit{field.} $[\mathsection 1.2,\allowbreak \mathsection$V.5.1]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.12; book page(s) 128.
+\begin{exercise}[1.12]
+$\triangleright$ Just as complex numbers may be viewed as combinations $a+bi,\allowbreak $ where
+$a,\allowbreak b\in \mathbb{R}$ and $i$ satisfies the relation $i^{2}=-1$ (and commutes with $\mathbb{R}),\allowbreak $ we may
+construct a ring\bookbox{18.321}{12.377}{2.712}{%
+  \bookrun{cmr7}{6.9739}{0.700}{6.293}{\char51{}}%
+  \bookrun{msbm10}{9.9626}{9.880}{2.693}{H}%
+} by considering linear combinations $a+bi+cj+dk$ where
+$a,\allowbreak b,\allowbreak c,\allowbreak d\in \mathbb{R}$ and $i,\allowbreak j,\allowbreak k$ commute with $\mathbb{R}$ and satisfy the following relations:
+\[
+\bookbox{297.318}{13.203}{2.979}{%
+  \bookrun{cmr7}{6.9739}{4.120}{7.119}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{26.560}{7.119}{\char50{}}%
+  \bookrun{cmr7}{6.9739}{49.780}{7.119}{\char50{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{i}%
+  \bookrun{cmr10}{9.9626}{11.380}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{21.879}{2.979}{j}%
+  \bookrun{cmr10}{9.9626}{33.820}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{44.319}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{57.040}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{67.539}{2.979}{\char0{}}%
+  \bookrun{cmr10}{9.9626}{75.279}{2.979}{\char49{}}%
+  \bookrun{cmmi10}{9.9626}{80.259}{2.979}{\char59{}}%
+  \bookrun{cmmi10}{9.9626}{94.659}{2.979}{ij}%
+  \bookrun{cmr10}{9.9626}{105.579}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{116.079}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{123.819}{2.979}{j}%
+  \bookrun{cmmi10}{9.9626}{128.499}{2.979}{i}%
+  \bookrun{cmr10}{9.9626}{134.679}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{145.239}{2.979}{k\char59{}}%
+  \bookrun{cmmi10}{9.9626}{165.100}{2.979}{j}%
+  \bookrun{cmmi10}{9.9626}{169.780}{2.979}{k}%
+  \bookrun{cmr10}{9.9626}{178.059}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{188.559}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{196.299}{2.979}{kj}%
+  \bookrun{cmr10}{9.9626}{209.259}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{219.759}{2.979}{i\char59{}}%
+  \bookrun{cmmi10}{9.9626}{237.579}{2.979}{ki}%
+  \bookrun{cmr10}{9.9626}{249.279}{2.979}{\char61{}}%
+  \bookrun{cmsy10}{9.9626}{259.778}{2.979}{\char0{}}%
+  \bookrun{cmmi10}{9.9626}{267.518}{2.979}{ik}%
+  \bookrun{cmr10}{9.9626}{279.278}{2.979}{\char61{}}%
+  \bookrun{cmmi10}{9.9626}{289.779}{2.979}{j\char58{}}%
+}
+\]
+
+Addition in $\mathbb{H}$ is defined componentwise, while multiplication is defined by imposing
+distributivity and applying the relations. For example,
+\[
+\bookbox{359.943}{10.624}{2.711}{%
+  \bookrun{cmr9}{8.9664}{0.700}{2.751}{\char40{}\char49{}}%
+  \bookrun{cmr9}{8.9664}{9.820}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{17.861}{2.751}{i}%
+  \bookrun{cmr9}{8.9664}{21.941}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{29.981}{2.751}{j}%
+  \bookrun{cmr9}{8.9664}{34.301}{2.751}{\char41{}}%
+  \bookrun{cmsy9}{8.9664}{38.801}{2.751}{\char1{}}%
+  \bookrun{cmr9}{8.9664}{42.281}{2.751}{\char40{}\char50{}}%
+  \bookrun{cmr9}{8.9664}{51.401}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{59.442}{2.751}{k}%
+  \bookrun{cmr9}{8.9664}{64.482}{2.751}{\char41{}}%
+  \bookrun{cmr9}{8.9664}{70.662}{2.751}{\char61{}}%
+  \bookrun{cmr9}{8.9664}{80.383}{2.751}{\char49{}}%
+  \bookrun{cmsy9}{8.9664}{85.902}{2.751}{\char1{}}%
+  \bookrun{cmr9}{8.9664}{89.382}{2.751}{\char50{}}%
+  \bookrun{cmr9}{8.9664}{94.902}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{102.943}{2.751}{i}%
+  \bookrun{cmsy9}{8.9664}{107.023}{2.751}{\char1{}}%
+  \bookrun{cmr9}{8.9664}{110.503}{2.751}{\char50{}}%
+  \bookrun{cmr9}{8.9664}{116.022}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{124.063}{2.751}{j}%
+  \bookrun{cmsy9}{8.9664}{129.284}{2.751}{\char1{}}%
+  \bookrun{cmr9}{8.9664}{132.763}{2.751}{\char50{}}%
+  \bookrun{cmr9}{8.9664}{138.262}{2.751}{\char43{}}%
+  \bookrun{cmr9}{8.9664}{146.324}{2.751}{\char49{}}%
+  \bookrun{cmsy9}{8.9664}{151.844}{2.751}{\char1{}}%
+  \bookrun{cmmi9}{8.9664}{155.324}{2.751}{k}%
+  \bookrun{cmr9}{8.9664}{161.324}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{169.364}{2.751}{i}%
+  \bookrun{cmsy9}{8.9664}{173.444}{2.751}{\char1{}}%
+  \bookrun{cmmi9}{8.9664}{176.924}{2.751}{k}%
+  \bookrun{cmr9}{8.9664}{182.924}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{190.964}{2.751}{j}%
+  \bookrun{cmsy9}{8.9664}{196.185}{2.751}{\char1{}}%
+  \bookrun{cmmi9}{8.9664}{199.664}{2.751}{k}%
+  \bookrun{cmr9}{8.9664}{207.344}{2.751}{\char61{}}%
+  \bookrun{cmr9}{8.9664}{217.065}{2.751}{\char50{}}%
+  \bookrun{cmr9}{8.9664}{222.584}{2.751}{\char43{}}%
+  \bookrun{cmr9}{8.9664}{230.625}{2.751}{\char50{}}%
+  \bookrun{cmmi9}{8.9664}{235.245}{2.751}{i}%
+  \bookrun{cmr9}{8.9664}{239.325}{2.751}{\char43{}}%
+  \bookrun{cmr9}{8.9664}{247.365}{2.751}{\char50{}}%
+  \bookrun{cmmi9}{8.9664}{251.985}{2.751}{j}%
+  \bookrun{cmr9}{8.9664}{257.205}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{265.246}{2.751}{k}%
+  \bookrun{cmsy9}{8.9664}{271.246}{2.751}{\char0{}}%
+  \bookrun{cmmi9}{8.9664}{279.286}{2.751}{j}%
+  \bookrun{cmr9}{8.9664}{284.506}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{292.546}{2.751}{i}%
+  \bookrun{cmr9}{8.9664}{298.367}{2.751}{\char61{}}%
+  \bookrun{cmr9}{8.9664}{308.087}{2.751}{\char50{}}%
+  \bookrun{cmr9}{8.9664}{313.607}{2.751}{\char43{}}%
+  \bookrun{cmr9}{8.9664}{321.647}{2.751}{\char51{}}%
+  \bookrun{cmmi9}{8.9664}{326.267}{2.751}{i}%
+  \bookrun{cmr9}{8.9664}{330.347}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{338.387}{2.751}{j}%
+  \bookrun{cmr9}{8.9664}{343.607}{2.751}{\char43{}}%
+  \bookrun{cmmi9}{8.9664}{351.648}{2.751}{k\char58{}}%
+}
+\]
+
+(i) Verify that this prescription does indeed define a ring.
+(ii) Compute $(a+bi+cj+dk)(a-bi-cj-dk),\allowbreak $ where $a,\allowbreak b,\allowbreak c,\allowbreak d\in \mathbb{R}.$
+(iii) Prove that $\mathbb{H}$ is a division ring.
+
+Elements of $\mathbb{H}$ are called \textit{quaternions.} Note that $Q_{8}:=\{\pm 1,\allowbreak \pm i,\allowbreak \pm j,\allowbreak \pm k\}$ forms a
+subgroup of the group of units of $\mathbb{H};$ it is a noncommutative group of order $8,\allowbreak $ called
+the \textit{quaternionic} \textit{group.}
+
+(iv) List all subgroups of $Q_{8},\allowbreak $ and prove that they are all normal.
+(v) Prove that $Q_{8},\allowbreak D_{8}$ are not isomorphic.
+(vi) Prove that $Q_{8}$ admits the presentation $(x,\allowbreak y\mid x^{2}y^{-2},\allowbreak y^{4},\allowbreak xyx^{-1}y).$
+
+$[\mathsection$II.7.1, $2.4,\allowbreak $ IV.1.12, IV.5.16, IV.5.17, V.6.19]
+
+% Source footnote 3.
+\[
+\bookbox{230.808}{10.652}{0.000}{%
+  \bookrun{cmr6}{5.9776}{0.700}{5.336}{\char51{}}%
+  \bookrun{cmr8}{7.9701}{4.900}{2.516}{The}%
+  \bookrun{cmr8}{7.9701}{22.328}{2.516}{letter}%
+  \bookrun{msbm10}{7.9701}{44.862}{2.516}{H}%
+  \bookrun{cmr8}{7.9701}{53.922}{2.516}{is}%
+  \bookrun{cmr8}{7.9701}{62.460}{2.516}{c}%
+  \bookrun{cmr8}{7.9701}{66.000}{2.516}{hosen}%
+  \bookrun{cmr8}{7.9701}{89.473}{2.516}{in}%
+  \bookrun{cmr8}{7.9701}{99.391}{2.516}{honor}%
+  \bookrun{cmr8}{7.9701}{123.406}{2.516}{of}%
+  \bookrun{cmr8}{7.9701}{133.066}{2.516}{William}%
+  \bookrun{cmr8}{7.9701}{165.336}{2.516}{Ro}%
+  \bookrun{cmr8}{7.9701}{175.596}{2.516}{w}%
+  \bookrun{cmr8}{7.9701}{181.477}{2.516}{an}%
+  \bookrun{cmr8}{7.9701}{193.155}{2.516}{Hamilton\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.13; book page(s) 128.
+\begin{exercise}[1.13]
+$\triangleright$ Verify that the multiplication defined in $R[x]$ is associative. $[\mathsection 1.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.14; book page(s) 129.
+\begin{exercise}[1.14]
+$\triangleright$ Let $R$ be a ring, and let $f(x),\allowbreak g(x)\in R[x]$ be nonzero polynomials. Prove
+that
+\[
+\bookbox{204.858}{11.649}{2.959}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{deg\char40{}}%
+  \bookrun{cmmi10}{9.9626}{19.660}{2.979}{f}%
+  \bookrun{cmr10}{9.9626}{25.600}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{29.500}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{35.199}{2.979}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{41.260}{2.979}{\char43{}}%
+  \bookrun{cmmi10}{9.9626}{51.219}{2.979}{g}%
+  \bookrun{cmr10}{9.9626}{56.319}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{60.220}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{65.919}{2.979}{\char41{}\char41{}}%
+  \bookrun{cmsy10}{9.9626}{76.419}{2.979}{\char20{}}%
+  \bookrun{cmr10}{9.9626}{86.918}{2.979}{max\char40{}deg\char40{}}%
+  \bookrun{cmmi10}{9.9626}{128.319}{2.979}{f}%
+  \bookrun{cmr10}{9.9626}{134.259}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{138.159}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{143.859}{2.979}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{151.658}{2.979}{\char59{}}%
+  \bookrun{cmr10}{9.9626}{156.099}{2.979}{deg\char40{}}%
+  \bookrun{cmmi10}{9.9626}{174.999}{2.979}{g}%
+  \bookrun{cmr10}{9.9626}{180.099}{2.979}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{183.999}{2.979}{x}%
+  \bookrun{cmr10}{9.9626}{189.699}{2.979}{\char41{}\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{201.399}{2.979}{\char58{}}%
+}
+\]
+Assuming that $R$ is an integral domain, prove that
+\[
+\bookbox{270.681}{29.469}{20.760}{%
+  \bookrun{cmr10}{9.9626}{90.101}{20.799}{deg\char40{}}%
+  \bookrun{cmmi10}{9.9626}{109.061}{20.799}{f}%
+  \bookrun{cmr10}{9.9626}{115.001}{20.799}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{118.901}{20.799}{x}%
+  \bookrun{cmr10}{9.9626}{124.601}{20.799}{\char41{}}%
+  \bookrun{cmsy10}{9.9626}{130.661}{20.799}{\char1{}}%
+  \bookrun{cmmi10}{9.9626}{135.641}{20.799}{g}%
+  \bookrun{cmr10}{9.9626}{140.741}{20.799}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{144.642}{20.799}{x}%
+  \bookrun{cmr10}{9.9626}{150.341}{20.799}{\char41{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{160.833}{20.799}{\char61{}}%
+  \bookrun{cmr10}{9.9626}{171.332}{20.799}{deg\char40{}}%
+  \bookrun{cmmi10}{9.9626}{190.362}{20.799}{f}%
+  \bookrun{cmr10}{9.9626}{196.302}{20.799}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{200.202}{20.799}{x}%
+  \bookrun{cmr10}{9.9626}{205.902}{20.799}{\char41{}\char41{}}%
+  \bookrun{cmr10}{9.9626}{215.794}{20.799}{\char43{}}%
+  \bookrun{cmr10}{9.9626}{225.753}{20.799}{deg\char40{}}%
+  \bookrun{cmmi10}{9.9626}{244.722}{20.799}{g}%
+  \bookrun{cmr10}{9.9626}{249.822}{20.799}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{253.722}{20.799}{x}%
+  \bookrun{cmr10}{9.9626}{259.422}{20.799}{\char41{}\char41{}}%
+  \bookrun{cmmi10}{9.9626}{267.221}{20.799}{\char58{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char49{}\char46{}\char51{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.15; book page(s) 129.
+\begin{exercise}[1.15]
+$\triangleright$ Prove that $R[x]$ is an integral domain if and only if $R$ is an integral domain.
+\[
+\bookbox{24.079}{11.649}{3.019}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char49{}\char46{}\char51{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.16; book page(s) 129.
+\begin{exercise}[1.16]
+Let $R$ be a ring, and consider the ring of power series $R[[x]]$ (cf. $\mathsection 1.3).$
+
+(i) Prove that a power series $a_{0}+a_{1}x+a_{2}x^{2}+\cdot \cdot \cdot$ is a unit in $R[[x]]$ if and only
+if $a_{0}$ is a unit in $R.$ What is the inverse of $1-x$ in $R[[x]]?$
+(ii) Prove that $R[[x]]$ is an integral domain if and only if $R$ is.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter III, Exercise 1.17; book page(s) 129.
+\begin{exercise}[1.17]
+$\triangleright$ Explain in what sense $R[x]$ agrees with the monoid ring $R[\mathbb{N}].[\mathsection 1.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

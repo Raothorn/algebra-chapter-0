@@ -1,0 +1,794 @@
+% !TeX root = ../../main.tex
+
+\subsection{(Un)necessary categorical preliminaries}
+
+% Source: Aluffi, Chapter IX, Exercise 1.1; book page(s) 574.
+\begin{exercise}[1.1]
+Prove that if $\psi _{\circ }\varphi$ is an epimorphism, then $\psi$ is an epimorphism. Prove that
+if $\psi _{\circ }\varphi$ is a monomorphism, then $\varphi$ is a monomorphism.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.2; book page(s) 574.
+\begin{exercise}[1.2]
+Let $\varphi :A\rightarrow B$ be a morphism in an additive category. Prove that $-\varphi$ is a
+monomorphism, resp., epimorphism, if and only if $\varphi$ is.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.3; book page(s) 574.
+\begin{exercise}[1.3]
+$\neg$ A \textit{preadditive} category is a category in which each Hom-set is endowed with
+an abelian group structure in such a way that composition maps are bilinear. Prove
+that a ring is `the same as' a preadditive category with a single object.
+Additive categories are preadditive categories with zero-objects and finite products and coproducts. Note that the notion of an `additive functor' between \textit{pre}additive categories makes sense. $[1.12]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.4; book page(s) 574.
+\begin{exercise}[1.4]
+Let $\mathsf{A}$ be an additive category (preadditive would suffice), and let $A$ be an
+object of $\mathsf{A}.$ Show that $\mathrm{En}\mathrm{d}_{\mathsf{A}}(A)$ has a natural ring structure.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.5; book page(s) 574.
+\begin{exercise}[1.5]
+Let $A,\allowbreak B$ be objects of an additive category $\mathsf{A},\allowbreak $ with zero-object $0.$ Since $0$
+is both final and initial, $\mathrm{Ho}\mathrm{m}_{\mathsf{A}}(A,\allowbreak 0)$ and $\mathrm{Ho}\mathrm{m}_{\mathsf{A}}(0,\allowbreak B)$ are both singletons, so the
+image of the composition
+\[
+\bookbox{52.393}{11.649}{2.999}{%
+  \bookrun{cmmi10}{9.9626}{0.700}{2.979}{A}%
+  \bookrun{cmsy10}{9.9626}{10.960}{2.979}{\char33{}}%
+  \bookrun{cmr10}{9.9626}{23.681}{2.979}{\char48{}}%
+  \bookrun{cmsy10}{9.9626}{31.421}{2.979}{\char33{}}%
+  \bookrun{cmmi10}{9.9626}{44.141}{2.979}{B}%
+}
+\]
+
+is a single element $e$ of $\mathrm{Ho}\mathrm{m}_{\mathsf{A}}(A,\allowbreak B).$ Prove that this is the identity element of the
+abelian group $\mathrm{Ho}\mathrm{m}_{\mathsf{A}}(A,\allowbreak B).$ (Hint: Prove $e+e=e.)$ In the text, this element is
+denoted $0,\allowbreak $ the `zero-morphism'.
+Prove that for every morphism $\varphi$ in $\mathsf{A},\allowbreak \varphi _{\circ }0=0_{\circ }\varphi =0.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.6; book page(s) 574.
+\begin{exercise}[1.6]
+$\triangleright$ Prove that an object $A$ of an additive category $\mathsf{A}$ is a zero-object if and only
+if $\mathrm{id}_{A}$ equals the zero-morphism $A\rightarrow A.[\mathsection 4.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.7; book page(s) 574.
+\begin{exercise}[1.7]
+Give a categorical definition of cokernel in the spirit of the definition for
+kernel given in Example VIII.1.11, and verify that the ordinary notion of cokernel
+in $R-\mathsf{Mo}\mathsf{d}$ satisfies this categorical requirement. Verify that your definition agrees
+with the one given in Definition $1.2.$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.8; book page(s) 574.
+\begin{exercise}[1.8]
+Let $\varphi :A\rightarrow B$ be a morphism in an additive category $\mathsf{A}.$ Prove that $\iota :K\rightarrow A$
+is a kernel for $\varphi$ if and only if for all objects $Z$ the induced sequence
+\[
+\bookbox{257.146}{12.182}{3.749}{%
+  \bookrun{xycmat10}{9.9626}{32.680}{6.308}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{32.680}{6.308}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{117.159}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{117.159}{6.309}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{200.020}{6.309}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{200.020}{6.309}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{3.788}{\char48{}}%
+  \bookrun{cmr10}{9.9626}{35.740}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{61.900}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{65.800}{3.789}{Z\char59{}}%
+  \bookrun{cmmi10}{9.9626}{77.200}{3.789}{K}%
+  \bookrun{cmr10}{9.9626}{86.380}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{120.220}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{146.440}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{150.340}{3.789}{Z\char59{}}%
+  \bookrun{cmmi10}{9.9626}{161.740}{3.789}{A}%
+  \bookrun{cmr10}{9.9626}{169.240}{3.789}{\char41{}}%
+  \bookrun{cmr10}{9.9626}{203.080}{3.789}{Hom}%
+  \bookrun{cmr10}{9.9626}{229.240}{3.789}{\char40{}}%
+  \bookrun{cmmi10}{9.9626}{233.140}{3.789}{Z\char59{}}%
+  \bookrun{cmmi10}{9.9626}{244.540}{3.789}{B}%
+  \bookrun{cmr10}{9.9626}{252.580}{3.789}{\char41{}}%
+  \bookrun{cmss8}{6.9739}{56.500}{2.289}{A}%
+  \bookrun{cmss8}{6.9739}{140.980}{2.289}{A}%
+  \bookrun{cmss8}{6.9739}{223.780}{2.289}{A}%
+  \bookpath{draw=none,fill=black!87.20}{(8.740,6.489) rectangle (32.680,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(93.280,6.489) rectangle (117.220,6.069);}%
+  \bookpath{draw=none,fill=black!87.20}{(176.080,6.489) rectangle (200.020,6.069);}%
+}
+\]
+
+is exact. Formulate an analogous result for cokernels.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.9; book page(s) 574, 575.
+\begin{exercise}[1.9]
+$\triangleright$ This exercise completes the proofs of results given in the text. The arguments
+should be constructed so as to mirror the proofs of the companion statements given
+in the quoted lemmas.
+Let $\mathsf{A}$ be an additive category.
+
+$\bullet$ Let $\iota :K\rightarrow A$ be a kernel in $\mathsf{A};$ prove that $\iota$ is a monomorphism. (Cf. Lemma $1.4.)$
+
+$\bullet$ Let $\varphi :A\rightarrow B$ be a morphism in $\mathsf{A}.$ If $\varphi$ has a cokernel, prove that $\varphi$ is an
+epimorphism if and only if $B\rightarrow 0$ is its cokernel. (Cf. Lemma $1.5.)$
+
+$\bullet$ If $\mathsf{A}$ is abelian, prove that every kernel in $\mathsf{A}$ is the kernel of its cokernel.
+(Cf. Lemma $1.8.)$
+\[
+\bookbox{24.079}{11.649}{2.999}{%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{\char91{}}%
+  \bookrun{cmsy10}{9.9626}{3.460}{2.979}{\char120{}}%
+  \bookrun{cmr10}{9.9626}{7.900}{2.979}{\char49{}\char46{}\char51{}\char93{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.10; book page(s) 575.
+\begin{exercise}[1.10]
+$\triangleright$ Prove that the opposite $\mathsf{A}^{op}$ (cf. Exercise I.3.1) of an abelian category is
+an abelian category. $[\mathsection 5.3]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.11; book page(s) 575.
+\begin{exercise}[1.11]
+$\neg$ Let $\mathsf{A}$ be an abelian category, and let $\mathsf{C}$ be any small category. Prove that
+the functor category $\mathsf{A}^{\mathsf{C}}$ (cf. Exercise VIII.1.9) is an abelian category.
+For every object $X$ of $\mathsf{C},\allowbreak $ prove that the assignment $\mathscr{F}\mapstochar \rightarrow \mathscr{F}(X)$ (with evident action on morphisms of $\mathsf{A}^{\mathsf{C}},\allowbreak $ i.e., natural transformations) determines an \textit{exact}
+functor $\mathscr{X}:\mathsf{A}^{\mathsf{C}}\rightarrow \mathsf{A}.[1.12,\allowbreak 1.14,\allowbreak 1.15,\allowbreak 2.15,\allowbreak 5.7]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.12; book page(s) 575.
+\begin{exercise}[1.12]
+For a ring $R,\allowbreak $ let $\mathsf{R}$ denote the preadditive category with a single object
+determined by $R$ (Exercise $1.3).$ Prove that the category $R-\mathsf{Mo}\mathsf{d}$ of left-$R$-modules
+is equivalent to the full subcategory consisting of \textit{additive} functors in the functor
+category $\mathsf{Ab}^{\mathsf{R}}$ (cf. Exercise $1.11).$ What about the category of \textit{right}$-R$-modules?
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.13; book page(s) 575.
+\begin{exercise}[1.13]
+Let $R$ be a commutative ring, and let $R-\mathsf{Mo}\mathsf{d}^{f}$ denote the category of \textit{finitely}
+\textit{generated} $R$-modules. Show that $R-\mathsf{Mo}\mathsf{d}^{f}$ need not be an abelian category; prove
+that it is, provided $R$ is Noetherian.
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.14; book page(s) 575.
+\begin{exercise}[1.14]
+Let $T$ be a topological space. Recall that a \textit{presheaf} on $T$ with values in
+a category $\mathsf{A}$ is a contravariant functor from a certain category associated with $T$
+to $\mathsf{A}$ (Example VIII.1.5). Define the \textit{category} of $\mathsf{A}$-valued presheaves on $T.$ Prove
+that presheaves on $T$ with values in an abelian category form an abelian category.
+(Hint: Exercise $1.11.)$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.15; book page(s) 575.
+\begin{exercise}[1.15]
+Consider the presheaf of continuous complex-valued functions $\mathscr{C}$ on a circle $S^{1}$
+(cf. Exercise VIII.1.6) and the presheaf $\mathscr{C}^{\ast }$ of continuous complex-valued functions
+that do not vanish anywhere along the circle; the first is a sheaf of abelian groups
+(under $+),\allowbreak $ and so is the second (under $\cdot ).$ Use the exponential map to define a
+morphism $\mathrm{ex}\mathrm{p}:\mathscr{C}\rightarrow \mathscr{C}^{\ast }.$
+Prove that $\mathrm{ex}\mathrm{p}$ is \textit{not} an epimorphism of presheaves\bookbox{8.720}{12.664}{2.979}{%
+  \bookrun{cmr7}{6.9739}{0.700}{6.579}{\char52{}}%
+  \bookrun{cmr10}{9.9626}{5.260}{2.979}{\char58{}}%
+} show that its cokernel
+has value $0$ over every proper open set of $S^{1}$ but is nonzero over $S^{1}.$
+
+% Source footnote 4.
+\[
+\bookbox{360.131}{90.499}{0.000}{%
+  \bookrun{cmr6}{5.9776}{18.581}{85.017}{\char52{}}%
+  \bookrun{cmsy6}{5.9776}{146.561}{85.017}{\char3{}}%
+  \bookrun{cmti8}{7.9701}{22.781}{82.197}{Watch}%
+  \bookrun{cmti8}{7.9701}{49.005}{82.197}{out\char33{}}%
+  \bookrun{cmr8}{7.9701}{67.843}{82.197}{Both}%
+  \bookrun{cmr8}{7.9701}{87.980}{82.197}{preshea}%
+  \bookrun{cmr8}{7.9701}{115.613}{82.197}{v}%
+  \bookrun{cmr8}{7.9701}{119.813}{82.197}{es}%
+  \bookrun{rsfs10}{7.9701}{128.806}{82.197}{C}%
+  \bookrun{cmr8}{7.9701}{135.467}{82.197}{\char44{}}%
+  \bookrun{rsfs10}{7.9701}{139.907}{82.197}{C}%
+  \bookrun{cmr8}{7.9701}{152.801}{82.197}{satisfy}%
+  \bookrun{cmr8}{7.9701}{178.304}{82.197}{the}%
+  \bookrun{cmti8}{7.9701}{191.982}{82.197}{she}%
+  \bookrun{cmti8}{7.9701}{203.384}{82.197}{af}%
+  \bookrun{cmr8}{7.9701}{213.943}{82.197}{condition\char59{}}%
+  \bookrun{cmr8}{7.9701}{252.860}{82.197}{cf\char46{}}%
+  \bookrun{cmr8}{7.9701}{263.433}{82.197}{Exercise}%
+  \bookrun{cmr8}{7.9701}{295.891}{82.197}{VIII\char46{}\char49{}\char46{}\char54{}\char46{}}%
+  \bookrun{cmr8}{7.9701}{330.819}{82.197}{Shea}%
+  \bookrun{cmr8}{7.9701}{347.980}{82.197}{v}%
+  \bookrun{cmr8}{7.9701}{352.180}{82.197}{es}%
+  \bookrun{cmr8}{7.9701}{0.700}{72.237}{of}%
+  \bookrun{cmr8}{7.9701}{10.409}{72.237}{abelian}%
+  \bookrun{cmr8}{7.9701}{39.902}{72.237}{groups}%
+  \bookrun{cmr8}{7.9701}{67.328}{72.237}{form}%
+  \bookrun{cmr8}{7.9701}{87.452}{72.237}{a}%
+  \bookrun{cmr8}{7.9701}{94.593}{72.237}{full}%
+  \bookrun{cmr8}{7.9701}{109.533}{72.237}{subcategory}%
+  \bookrun{cmr8}{7.9701}{156.681}{72.237}{of}%
+  \bookrun{cmr8}{7.9701}{166.461}{72.237}{the}%
+  \bookrun{cmr8}{7.9701}{181.102}{72.237}{category}%
+  \bookrun{cmr8}{7.9701}{215.291}{72.237}{of}%
+  \bookrun{cmr8}{7.9701}{225.011}{72.237}{preshea}%
+  \bookrun{cmr8}{7.9701}{252.621}{72.237}{v}%
+  \bookrun{cmr8}{7.9701}{256.822}{72.237}{es\char44{}}%
+  \bookrun{cmr8}{7.9701}{269.238}{72.237}{and}%
+  \bookrun{cmr8}{7.9701}{285.787}{72.237}{this}%
+  \bookrun{cmr8}{7.9701}{302.408}{72.237}{category}%
+  \bookrun{cmr8}{7.9701}{336.598}{72.237}{is}%
+  \bookrun{cmr8}{7.9701}{345.179}{72.237}{also}%
+  \bookrun{cmr8}{7.9701}{0.700}{62.277}{abelian\char44{}}%
+  \bookrun{cmr8}{7.9701}{33.702}{62.277}{but}%
+  \bookrun{cmr8}{7.9701}{50.218}{62.277}{the}%
+  \bookrun{cmr8}{7.9701}{65.804}{62.277}{inclusion}%
+  \bookrun{cmr8}{7.9701}{102.178}{62.277}{functor}%
+  \bookrun{cmr8}{7.9701}{132.580}{62.277}{is}%
+  \bookrun{cmr8}{7.9701}{142.060}{62.277}{in}%
+  \bookrun{cmr8}{7.9701}{152.981}{62.277}{general}%
+  \bookrun{cmti8}{7.9701}{183.169}{62.277}{not}%
+  \bookrun{cmr8}{7.9701}{199.730}{62.277}{exact\char46{}}%
+  \bookrun{cmr8}{7.9701}{228.405}{62.277}{F}%
+  \bookrun{cmr8}{7.9701}{233.205}{62.277}{or}%
+  \bookrun{cmr8}{7.9701}{244.545}{62.277}{example\char44{}}%
+  \bookrun{cmr8}{7.9701}{281.342}{62.277}{the}%
+  \bookrun{cmr8}{7.9701}{296.943}{62.277}{exponen}%
+  \bookrun{cmr8}{7.9701}{327.242}{62.277}{tial}%
+  \bookrun{cmr8}{7.9701}{343.399}{62.277}{map}%
+  \bookrun{cmsy6}{5.9776}{27.161}{55.137}{\char3{}}%
+  \bookrun{rsfs10}{7.9701}{0.700}{52.317}{C}%
+  \bookrun{cmsy8}{7.9701}{9.701}{52.317}{\char33{}}%
+  \bookrun{rsfs10}{7.9701}{20.501}{52.317}{C}%
+  \bookrun{cmr8}{7.9701}{34.301}{52.317}{considered}%
+  \bookrun{cmr8}{7.9701}{75.771}{52.317}{abo}%
+  \bookrun{cmr8}{7.9701}{88.957}{52.317}{v}%
+  \bookrun{cmr8}{7.9701}{93.157}{52.317}{e}%
+  \bookrun{cmti8}{7.9701}{99.765}{52.317}{is}%
+  \bookrun{cmr8}{7.9701}{109.365}{52.317}{an}%
+  \bookrun{cmr8}{7.9701}{121.117}{52.317}{epimorphism}%
+  \bookrun{cmr8}{7.9701}{171.496}{52.317}{of}%
+  \bookrun{cmti8}{7.9701}{181.128}{52.317}{she}%
+  \bookrun{cmti8}{7.9701}{192.529}{52.317}{aves\char46{}}%
+  \bookrun{cmr8}{7.9701}{18.580}{42.357}{Also\char44{}}%
+  \bookrun{cmr8}{7.9701}{40.610}{42.357}{for}%
+  \bookrun{cmr8}{7.9701}{53.920}{42.357}{ev}%
+  \bookrun{cmr8}{7.9701}{61.899}{42.357}{ery}%
+  \bookrun{cmr8}{7.9701}{76.737}{42.357}{open}%
+  \bookrun{cmr8}{7.9701}{97.617}{42.357}{set}%
+  \bookrun{cmmi8}{7.9701}{111.285}{42.357}{U}%
+  \bookrun{cmr8}{7.9701}{121.065}{42.357}{of}%
+  \bookrun{cmmi8}{7.9701}{131.145}{42.357}{T}%
+  \bookrun{cmr8}{7.9701}{137.266}{42.357}{\char44{}}%
+  \bookrun{cmr8}{7.9701}{142.966}{42.357}{the}%
+  \bookrun{cmr8}{7.9701}{157.966}{42.357}{assignmen}%
+  \bookrun{cmr8}{7.9701}{195.536}{42.357}{t}%
+  \bookrun{rsfs10}{7.9701}{202.009}{42.357}{F}%
+  \bookrun{cmsy8}{7.9701}{213.289}{42.357}{\char55{}\char33{}}%
+  \bookrun{rsfs10}{7.9701}{224.810}{42.357}{F}%
+  \bookrun{cmr8}{7.9701}{233.030}{42.357}{\char40{}}%
+  \bookrun{cmmi8}{7.9701}{236.331}{42.357}{U}%
+  \bookrun{cmr8}{7.9701}{242.871}{42.357}{\char41{}}%
+  \bookrun{cmr8}{7.9701}{249.411}{42.357}{de\char12{}nes}%
+  \bookrun{cmr8}{7.9701}{277.686}{42.357}{a}%
+  \bookrun{cmr8}{7.9701}{285.187}{42.357}{functor}%
+  \bookrun{cmr8}{7.9701}{314.985}{42.357}{both}%
+  \bookrun{cmr8}{7.9701}{335.386}{42.357}{on}%
+  \bookrun{cmr8}{7.9701}{347.567}{42.357}{the}%
+  \bookrun{cmr8}{7.9701}{0.700}{32.397}{category}%
+  \bookrun{cmr8}{7.9701}{35.009}{32.397}{of}%
+  \bookrun{cmr8}{7.9701}{44.910}{32.397}{preshea}%
+  \bookrun{cmr8}{7.9701}{72.520}{32.397}{v}%
+  \bookrun{cmr8}{7.9701}{76.720}{32.397}{es}%
+  \bookrun{cmr8}{7.9701}{86.860}{32.397}{of}%
+  \bookrun{cmr8}{7.9701}{96.761}{32.397}{abelian}%
+  \bookrun{cmr8}{7.9701}{126.446}{32.397}{groups}%
+  \bookrun{cmr8}{7.9701}{154.051}{32.397}{and}%
+  \bookrun{cmr8}{7.9701}{170.721}{32.397}{on}%
+  \bookrun{cmr8}{7.9701}{182.721}{32.397}{the}%
+  \bookrun{cmr8}{7.9701}{197.542}{32.397}{category}%
+  \bookrun{cmr8}{7.9701}{231.910}{32.397}{of}%
+  \bookrun{cmr8}{7.9701}{241.750}{32.397}{shea}%
+  \bookrun{cmr8}{7.9701}{257.591}{32.397}{v}%
+  \bookrun{cmr8}{7.9701}{261.791}{32.397}{es}%
+  \bookrun{cmr8}{7.9701}{271.990}{32.397}{of}%
+  \bookrun{cmr8}{7.9701}{281.818}{32.397}{abelian}%
+  \bookrun{cmr8}{7.9701}{311.551}{32.397}{groups\char46{}}%
+  \bookrun{cmr8}{7.9701}{342.877}{32.397}{This}%
+  \bookrun{cmr8}{7.9701}{0.700}{22.437}{functor}%
+  \bookrun{cmr8}{7.9701}{30.273}{22.437}{is}%
+  \bookrun{cmr8}{7.9701}{39.033}{22.437}{exact}%
+  \bookrun{cmr8}{7.9701}{61.585}{22.437}{on}%
+  \bookrun{cmr8}{7.9701}{73.505}{22.437}{preshea}%
+  \bookrun{cmr8}{7.9701}{101.085}{22.437}{v}%
+  \bookrun{cmr8}{7.9701}{105.285}{22.437}{es}%
+  \bookrun{cmr8}{7.9701}{115.416}{22.437}{\char40{}this}%
+  \bookrun{cmr8}{7.9701}{135.477}{22.437}{is}%
+  \bookrun{cmr8}{7.9701}{144.257}{22.437}{a}%
+  \bookrun{cmr8}{7.9701}{151.517}{22.437}{particular}%
+  \bookrun{cmr8}{7.9701}{190.790}{22.437}{case}%
+  \bookrun{cmr8}{7.9701}{208.921}{22.437}{of}%
+  \bookrun{cmr8}{7.9701}{218.761}{22.437}{Exercise}%
+  \bookrun{cmr8}{7.9701}{252.260}{22.437}{\char49{}\char46{}\char49{}\char49{}\char41{}\char44{}}%
+  \bookrun{cmr8}{7.9701}{276.024}{22.437}{but}%
+  \bookrun{cmr8}{7.9701}{291.847}{22.437}{the}%
+  \bookrun{cmr8}{7.9701}{306.620}{22.437}{example}%
+  \bookrun{cmr8}{7.9701}{340.038}{22.437}{giv}%
+  \bookrun{cmr8}{7.9701}{350.820}{22.437}{en}%
+  \bookrun{cmr8}{7.9701}{0.700}{12.476}{abo}%
+  \bookrun{cmr8}{7.9701}{13.900}{12.476}{v}%
+  \bookrun{cmr8}{7.9701}{18.101}{12.476}{e}%
+  \bookrun{cmr8}{7.9701}{25.061}{12.476}{sho}%
+  \bookrun{cmr8}{7.9701}{37.130}{12.476}{ws}%
+  \bookrun{cmr8}{7.9701}{49.770}{12.476}{that}%
+  \bookrun{cmr8}{7.9701}{68.477}{12.476}{it}%
+  \bookrun{cmr8}{7.9701}{77.355}{12.476}{is}%
+  \bookrun{cmr8}{7.9701}{86.233}{12.476}{not}%
+  \bookrun{cmr8}{7.9701}{101.662}{12.476}{exact}%
+  \bookrun{cmr8}{7.9701}{124.413}{12.476}{in}%
+  \bookrun{cmr8}{7.9701}{134.731}{12.476}{general}%
+  \bookrun{cmr8}{7.9701}{164.247}{12.476}{on}%
+  \bookrun{cmr8}{7.9701}{176.427}{12.476}{shea}%
+  \bookrun{cmr8}{7.9701}{192.277}{12.476}{v}%
+  \bookrun{cmr8}{7.9701}{196.477}{12.476}{es\char46{}}%
+  \bookrun{cmr8}{7.9701}{210.877}{12.476}{This}%
+  \bookrun{cmr8}{7.9701}{230.564}{12.476}{lac}%
+  \bookrun{cmr8}{7.9701}{240.705}{12.476}{k}%
+  \bookrun{cmr8}{7.9701}{248.385}{12.476}{of}%
+  \bookrun{cmr8}{7.9701}{258.405}{12.476}{exactness}%
+  \bookrun{cmr8}{7.9701}{296.345}{12.476}{is}%
+  \bookrun{cmr8}{7.9701}{305.223}{12.476}{responsible}%
+  \bookrun{cmr8}{7.9701}{349.196}{12.476}{for}%
+  \bookrun{cmr8}{7.9701}{0.700}{2.516}{the}%
+  \bookrun{cmr8}{7.9701}{15.290}{2.516}{existence}%
+  \bookrun{cmr8}{7.9701}{51.295}{2.516}{of}%
+  \bookrun{cmti8}{7.9701}{60.943}{2.516}{she}%
+  \bookrun{cmti8}{7.9701}{72.350}{2.516}{af}%
+  \bookrun{cmti8}{7.9701}{82.371}{2.516}{c}%
+  \bookrun{cmti8}{7.9701}{85.911}{2.516}{ohomolo}%
+  \bookrun{cmti8}{7.9701}{116.539}{2.516}{gy\char46{}}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.16; book page(s) 576.
+\begin{exercise}[1.16]
+$\triangleright$ Consider the pull-back diagram
+\[
+\bookbox{78.126}{58.028}{43.463}{%
+  \bookrun{cmsy5}{4.9813}{51.341}{53.343}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{46.121}{50.343}{\char39{}}%
+  \bookrun{xycmat10}{9.9626}{62.021}{45.903}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{62.021}{45.903}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{43.444}{A}%
+  \bookrun{cmsy10}{9.9626}{10.360}{43.444}{\char2{}}%
+  \bookrun{cmmi10}{9.9626}{27.041}{43.443}{B}%
+  \bookrun{cmmi10}{9.9626}{65.081}{43.443}{B}%
+  \bookrun{cmmi7}{6.9739}{18.101}{41.943}{C}%
+  \bookrun{cmsy5}{4.9813}{12.101}{27.903}{\char48{}}%
+  \bookrun{cmmi7}{6.9739}{72.161}{25.383}{\char32{}}%
+  \bookrun{cmmi7}{6.9739}{6.581}{24.903}{\char32{}}%
+  \bookrun{xycmat10}{9.9626}{17.861}{15.723}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{17.861}{15.723}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{69.101}{15.723}{\char15{}}%
+  \bookrun{xycmbt10}{9.9626}{69.101}{15.723}{\char15{}}%
+  \bookrun{xycmat10}{9.9626}{62.141}{8.343}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{62.141}{8.343}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{14.141}{5.823}{A}%
+  \bookrun{cmmi10}{9.9626}{65.201}{5.823}{C}%
+  \bookrun{cmmi7}{6.9739}{40.901}{2.283}{\char39{}}%
+  \bookpath{draw=none,fill=black!87.20}{(38.141,46.143) rectangle (62.081,45.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.921,40.383) rectangle (69.341,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.681,38.943) rectangle (18.101,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.121,30.543) rectangle (46.901,30.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.121,30.123) rectangle (40.541,24.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.481,30.123) rectangle (46.901,24.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.121,24.123) rectangle (46.901,23.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.641,8.583) rectangle (62.141,8.163);}%
+}
+\]
+
+in an abelian category; prove that the induced morphism from the source of $\mathrm{ke}\mathrm{r}\varphi ^{\prime }$
+to the source of $\mathrm{ke}\mathrm{r}\varphi$ is an isomorphism.
+State and prove an analogous result for push-outs. $[\mathsection 1.4,\allowbreak \mathsection 2.2,\allowbreak \mathsection 6.2]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.17; book page(s) 576.
+\begin{exercise}[1.17]
+$\triangleright$ Prove that the morphism $A\amalg B\rightarrow A\times B$ defined for objects $A,\allowbreak B$ of an
+abelian category is an epimorphism. $[\mathsection 1.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.18; book page(s) 576.
+\begin{exercise}[1.18]
+Formulate a notion of `intersection' of two monomorphisms with a common
+\[
+\bookbox{359.988}{25.291}{16.859}{%
+  \bookrun{xycmat10}{9.9626}{47.141}{19.357}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{47.141}{19.357}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{59.081}{19.357}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{59.081}{19.357}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{96.520}{19.359}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{96.520}{19.359}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{108.460}{19.359}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{108.460}{19.359}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{16.898}{target}%
+  \bookrun{cmmi10}{9.9626}{33.281}{16.898}{A}%
+  \bookrun{cmmi10}{9.9626}{62.140}{16.899}{Z}%
+  \bookrun{cmr10}{9.9626}{72.700}{16.899}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{82.120}{16.899}{B}%
+  \bookrun{cmmi10}{9.9626}{111.520}{16.899}{Z}%
+  \bookrun{cmr10}{9.9626}{125.620}{16.899}{in}%
+  \bookrun{cmr10}{9.9626}{137.445}{16.899}{an}%
+  \bookrun{cmr10}{9.9626}{151.491}{16.899}{abelian}%
+  \bookrun{cmr10}{9.9626}{186.301}{16.899}{category}%
+  \bookrun{cmr10}{9.9626}{222.340}{16.899}{\char46{}}%
+  \bookrun{cmr10}{9.9626}{230.140}{16.899}{Pro}%
+  \bookrun{cmr10}{9.9626}{245.500}{16.899}{v}%
+  \bookrun{cmr10}{9.9626}{250.480}{16.899}{e}%
+  \bookrun{cmr10}{9.9626}{258.460}{16.899}{that}%
+  \bookrun{cmr10}{9.9626}{280.261}{16.899}{the}%
+  \bookrun{cmr10}{9.9626}{297.616}{16.899}{in}%
+  \bookrun{cmr10}{9.9626}{305.601}{16.899}{tersection}%
+  \bookrun{cmr10}{9.9626}{351.269}{16.899}{of}%
+  \bookrun{xycmat10}{9.9626}{143.919}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{143.919}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{155.860}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{155.860}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{213.280}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{213.280}{5.439}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{225.220}{5.439}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{225.220}{5.439}{\char47{}}%
+  \bookrun{cmr10}{9.9626}{0.700}{2.979}{the}%
+  \bookrun{cmr10}{9.9626}{17.829}{2.979}{natural}%
+  \bookrun{cmr10}{9.9626}{52.647}{2.979}{monomorphisms}%
+  \bookrun{cmmi10}{9.9626}{130.061}{2.979}{A}%
+  \bookrun{cmmi10}{9.9626}{158.920}{2.979}{A}%
+  \bookrun{cmsy10}{9.9626}{168.640}{2.979}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{178.600}{2.979}{B}%
+  \bookrun{cmr10}{9.9626}{189.700}{2.979}{\char44{}}%
+  \bookrun{cmmi10}{9.9626}{198.820}{2.979}{B}%
+  \bookrun{cmmi10}{9.9626}{228.280}{2.979}{A}%
+  \bookrun{cmsy10}{9.9626}{237.940}{2.979}{\char8{}}%
+  \bookrun{cmmi10}{9.9626}{247.899}{2.979}{B}%
+  \bookrun{cmr10}{9.9626}{262.359}{2.979}{is}%
+  \bookrun{cmr10}{9.9626}{272.377}{2.979}{\char48{}\char46{}}%
+  \bookpath{draw=none,fill=black!87.20}{(47.140,19.599) rectangle (59.140,19.179);}%
+  \bookpath{draw=none,fill=black!87.20}{(96.520,19.599) rectangle (108.520,19.179);}%
+  \bookpath{draw=none,fill=black!87.20}{(143.920,5.679) rectangle (155.920,5.259);}%
+  \bookpath{draw=none,fill=black!87.20}{(213.280,5.679) rectangle (225.280,5.259);}%
+}
+\]
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.19; book page(s) 576.
+\begin{exercise}[1.19]
+$\triangleright$ Formulate the universal property satisfied by the coimage of a morphism
+in an abelian category. $[\mathsection 1.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.20; book page(s) 576.
+\begin{exercise}[1.20]
+$\triangleright$ Let $A\rightarrow B$ be a morphism in an abelian category, with coimage $A\rightarrow C,\allowbreak $
+and let $C\rightarrow B$ be the induced morphism. Prove that $C\rightarrow B$ is a monomorphism.
+(Cf. Lemma $1.16;$ you should not use Theorem $1.13,\allowbreak $ since Lemma $1.16$ was used in
+its proof.) $[\mathsection 1.5]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.21; book page(s) 576.
+\begin{exercise}[1.21]
+$\neg$ Let $\varphi :A\rightarrow B$ be a morphism in an abelian category, and assume $\varphi$
+decomposes as an epimorphism $\pi$ followed by a monomorphism $i:$
+\[
+\bookbox{93.918}{29.434}{20.303}{%
+  \bookrun{cmmi7}{6.9739}{21.638}{23.343}{\char25{}}%
+  \bookrun{cmmi7}{6.9739}{62.138}{23.343}{i}%
+  \bookrun{xycmat10}{9.9626}{33.098}{20.283}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{33.098}{20.283}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{35.138}{20.283}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{35.138}{20.283}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{52.358}{20.283}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{52.358}{20.283}{\char47{}}%
+  \bookrun{xycmat10}{9.9626}{76.298}{20.283}{\char47{}}%
+  \bookrun{xycmbt10}{9.9626}{76.298}{20.283}{\char47{}}%
+  \bookrun{cmmi10}{9.9626}{0.700}{17.762}{A}%
+  \bookrun{cmmi10}{9.9626}{38.138}{17.763}{C}%
+  \bookrun{cmmi10}{9.9626}{79.358}{17.763}{B}%
+  \bookrun{cmmi10}{9.9626}{90.458}{17.763}{\char58{}}%
+  \bookrun{xycmat10}{9.9626}{76.298}{16.323}{\char55{}}%
+  \bookrun{xycmbt10}{9.9626}{76.298}{16.323}{\char55{}}%
+  \bookrun{cmmi7}{6.9739}{41.258}{2.283}{\char39{}}%
+  \bookpath{draw=none,fill=black!87.20}{(52.358,20.103) -- (76.298,20.103)  -- (76.298,20.523)  -- (52.358,20.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.198,20.523) rectangle (35.138,20.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.018,16.743) rectangle (11.438,16.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.318,16.563) rectangle (11.738,16.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(76.058,16.563) rectangle (76.478,16.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.618,16.383) rectangle (12.038,15.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.758,16.383) rectangle (76.178,15.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(11.918,16.263) rectangle (12.338,15.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.458,16.263) rectangle (75.878,15.843);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.218,16.143) rectangle (12.638,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(75.158,16.143) rectangle (75.578,15.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.518,15.963) rectangle (12.938,15.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.858,15.963) rectangle (75.278,15.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(12.878,15.843) rectangle (13.298,15.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.498,15.843) rectangle (74.918,15.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.178,15.723) rectangle (13.598,15.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(74.198,15.723) rectangle (74.618,15.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.478,15.543) rectangle (13.898,15.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.898,15.543) rectangle (74.318,15.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(13.778,15.423) rectangle (14.198,15.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.598,15.423) rectangle (74.018,15.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.078,15.243) rectangle (14.498,14.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(73.298,15.243) rectangle (73.718,14.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.378,15.123) rectangle (14.798,14.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.998,15.123) rectangle (73.418,14.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(14.678,15.003) rectangle (15.098,14.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.698,15.003) rectangle (73.118,14.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.038,14.883) rectangle (15.458,14.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.398,14.883) rectangle (72.818,14.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.338,14.703) rectangle (15.758,14.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(72.038,14.703) rectangle (72.458,14.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.638,14.583) rectangle (16.058,14.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.738,14.583) rectangle (72.158,14.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(15.938,14.463) rectangle (16.358,14.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.438,14.463) rectangle (71.858,14.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.238,14.343) rectangle (16.658,13.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(71.138,14.343) rectangle (71.558,13.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.538,14.223) rectangle (16.958,13.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.838,14.223) rectangle (71.258,13.803);}%
+  \bookpath{draw=none,fill=black!87.20}{(16.838,14.043) rectangle (17.258,13.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.538,14.043) rectangle (70.958,13.623);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.198,13.923) rectangle (17.618,13.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(70.238,13.923) rectangle (70.658,13.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.498,13.803) rectangle (17.918,13.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.878,13.803) rectangle (70.298,13.383);}%
+  \bookpath{draw=none,fill=black!87.20}{(17.798,13.683) rectangle (18.218,13.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.578,13.683) rectangle (69.998,13.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.098,13.563) rectangle (18.518,13.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(69.278,13.563) rectangle (69.698,13.143);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.398,13.443) rectangle (18.818,13.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.978,13.443) rectangle (69.398,13.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.698,13.323) rectangle (19.118,12.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.678,13.323) rectangle (69.098,12.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(18.998,13.203) rectangle (19.418,12.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.378,13.203) rectangle (68.798,12.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.358,13.083) rectangle (19.778,12.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(68.078,13.083) rectangle (68.498,12.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.658,12.963) rectangle (20.078,12.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.718,12.963) rectangle (68.138,12.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(19.958,12.903) rectangle (20.378,12.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.418,12.903) rectangle (67.838,12.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.258,12.783) rectangle (20.678,12.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(67.118,12.783) rectangle (67.538,12.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.558,12.663) rectangle (20.978,12.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.818,12.663) rectangle (67.238,12.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(20.858,12.543) rectangle (21.278,12.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.518,12.543) rectangle (66.938,12.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.158,12.423) rectangle (21.578,12.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(66.218,12.423) rectangle (66.638,12.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.458,12.303) rectangle (21.878,11.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.918,12.303) rectangle (66.338,11.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(21.818,12.243) rectangle (22.238,11.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.558,12.243) rectangle (65.978,11.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.118,12.123) rectangle (22.538,11.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(65.258,12.123) rectangle (65.678,11.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.418,12.003) rectangle (22.838,11.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.958,12.003) rectangle (65.378,11.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(22.718,11.943) rectangle (23.138,11.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.658,11.943) rectangle (65.078,11.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.018,11.823) rectangle (23.438,11.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.358,11.823) rectangle (64.778,11.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.318,11.703) rectangle (23.738,11.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(64.058,11.703) rectangle (64.478,11.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.618,11.643) rectangle (24.038,11.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.758,11.643) rectangle (64.178,11.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(23.978,11.523) rectangle (24.398,11.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.398,11.523) rectangle (63.818,11.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.278,11.463) rectangle (24.698,11.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(63.098,11.463) rectangle (63.518,11.043);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.578,11.343) rectangle (24.998,10.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.798,11.343) rectangle (63.218,10.923);}%
+  \bookpath{draw=none,fill=black!87.20}{(24.878,11.283) rectangle (25.298,10.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.498,11.283) rectangle (62.918,10.863);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.178,11.163) rectangle (25.598,10.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(62.198,11.163) rectangle (62.618,10.743);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.478,11.103) rectangle (25.898,10.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.898,11.103) rectangle (62.318,10.683);}%
+  \bookpath{draw=none,fill=black!87.20}{(25.778,10.983) rectangle (26.198,10.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.598,10.983) rectangle (62.018,10.563);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.138,10.923) rectangle (26.558,10.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(61.238,10.923) rectangle (61.658,10.503);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.438,10.863) rectangle (26.858,10.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.938,10.863) rectangle (61.358,10.443);}%
+  \bookpath{draw=none,fill=black!87.20}{(26.738,10.743) rectangle (27.158,10.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.638,10.743) rectangle (61.058,10.323);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.038,10.683) rectangle (27.458,10.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.338,10.683) rectangle (60.758,10.263);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.338,10.623) rectangle (27.758,10.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(60.038,10.623) rectangle (60.458,10.203);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.638,10.503) rectangle (28.058,10.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.738,10.503) rectangle (60.158,10.083);}%
+  \bookpath{draw=none,fill=black!87.20}{(27.938,10.443) rectangle (28.358,10.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.438,10.443) rectangle (59.858,10.023);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.298,10.383) rectangle (28.718,9.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(59.138,10.383) rectangle (59.558,9.963);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.598,10.323) rectangle (29.018,9.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.778,10.323) rectangle (59.198,9.903);}%
+  \bookpath{draw=none,fill=black!87.20}{(28.898,10.203) rectangle (29.318,9.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.478,10.203) rectangle (58.898,9.783);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.198,10.143) rectangle (29.618,9.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(58.178,10.143) rectangle (58.598,9.723);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.498,10.083) rectangle (29.918,9.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.878,10.083) rectangle (58.298,9.663);}%
+  \bookpath{draw=none,fill=black!87.20}{(29.798,10.023) rectangle (30.218,9.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.578,10.023) rectangle (57.998,9.603);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.098,9.963) rectangle (30.518,9.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(57.278,9.963) rectangle (57.698,9.543);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.458,9.903) rectangle (30.878,9.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.978,9.903) rectangle (57.398,9.483);}%
+  \bookpath{draw=none,fill=black!87.20}{(30.758,9.843) rectangle (31.178,9.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.618,9.843) rectangle (57.038,9.423);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.058,9.783) rectangle (31.478,9.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.318,9.783) rectangle (56.738,9.363);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.358,9.723) rectangle (31.778,9.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(56.018,9.723) rectangle (56.438,9.303);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.658,9.663) rectangle (32.078,9.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.718,9.663) rectangle (56.138,9.243);}%
+  \bookpath{draw=none,fill=black!87.20}{(31.958,9.603) rectangle (32.378,9.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.418,9.603) rectangle (55.838,9.183);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.258,9.543) rectangle (32.678,9.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(55.118,9.543) rectangle (55.538,9.123);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.618,9.483) rectangle (33.038,9.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.818,9.483) rectangle (55.238,9.063);}%
+  \bookpath{draw=none,fill=black!87.20}{(32.918,9.423) rectangle (33.338,9.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.458,9.423) rectangle (54.878,9.003);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.218,9.363) rectangle (33.638,8.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.518,9.363) rectangle (33.938,8.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.858,9.363) rectangle (54.278,8.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(54.158,9.363) rectangle (54.578,8.943);}%
+  \bookpath{draw=none,fill=black!87.20}{(33.818,9.303) rectangle (34.238,8.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.558,9.303) rectangle (53.978,8.883);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.118,9.243) rectangle (34.538,8.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(53.258,9.243) rectangle (53.678,8.823);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.418,9.183) rectangle (34.838,8.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(34.718,9.183) rectangle (35.138,8.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.658,9.183) rectangle (53.078,8.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.958,9.183) rectangle (53.378,8.763);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.078,9.123) rectangle (35.498,8.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(52.298,9.123) rectangle (52.718,8.703);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.378,9.063) rectangle (35.798,8.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.678,9.063) rectangle (36.098,8.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.698,9.063) rectangle (52.118,8.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.998,9.063) rectangle (52.418,8.643);}%
+  \bookpath{draw=none,fill=black!87.20}{(35.978,9.003) rectangle (36.398,8.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.398,9.003) rectangle (51.818,8.583);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.278,8.943) rectangle (36.698,8.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.578,8.943) rectangle (36.998,8.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.798,8.943) rectangle (51.218,8.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(51.098,8.943) rectangle (51.518,8.523);}%
+  \bookpath{draw=none,fill=black!87.20}{(36.878,8.883) rectangle (37.298,8.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.238,8.883) rectangle (37.658,8.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.138,8.883) rectangle (50.558,8.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(50.498,8.883) rectangle (50.918,8.463);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.538,8.823) rectangle (37.958,8.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(37.838,8.823) rectangle (38.258,8.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.538,8.823) rectangle (49.958,8.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.838,8.823) rectangle (50.258,8.403);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.138,8.763) rectangle (38.558,8.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.438,8.763) rectangle (38.858,8.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(38.738,8.763) rectangle (39.158,8.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.638,8.763) rectangle (49.058,8.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.938,8.763) rectangle (49.358,8.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(49.238,8.763) rectangle (49.658,8.343);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.038,8.703) rectangle (39.458,8.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.398,8.703) rectangle (39.818,8.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.978,8.703) rectangle (48.398,8.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(48.338,8.703) rectangle (48.758,8.283);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.698,8.643) rectangle (40.118,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(39.998,8.643) rectangle (40.418,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.298,8.643) rectangle (40.718,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.598,8.643) rectangle (41.018,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.778,8.643) rectangle (47.198,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.078,8.643) rectangle (47.498,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.378,8.643) rectangle (47.798,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(47.678,8.643) rectangle (48.098,8.223);}%
+  \bookpath{draw=none,fill=black!87.20}{(40.898,8.583) rectangle (41.318,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.198,8.583) rectangle (41.618,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.558,8.583) rectangle (41.978,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(41.858,8.583) rectangle (42.278,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.158,8.583) rectangle (42.578,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.458,8.583) rectangle (42.878,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(42.758,8.583) rectangle (43.178,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.618,8.583) rectangle (45.038,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.918,8.583) rectangle (45.338,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.218,8.583) rectangle (45.638,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.518,8.583) rectangle (45.938,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(45.878,8.583) rectangle (46.298,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.178,8.583) rectangle (46.598,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(46.478,8.583) rectangle (46.898,8.163);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.058,8.523) rectangle (43.478,8.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.358,8.523) rectangle (43.778,8.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(43.718,8.523) rectangle (44.138,8.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.018,8.523) rectangle (44.438,8.103);}%
+  \bookpath{draw=none,fill=black!87.20}{(44.318,8.523) rectangle (44.738,8.103);}%
+}
+\]
+
+Prove that necessarily $\pi =$ coim $\varphi$ and $i=\mathrm{im}\varphi .[\mathsection 7.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}
+
+% Source: Aluffi, Chapter IX, Exercise 1.22; book page(s) 576.
+\begin{exercise}[1.22]
+$\triangleright$ Prove that finite products and coproducts coincide in any \textit{additive} category.
+(Hint: To show that $A\amalg B$ satisfies the universal property for $A\times B,\allowbreak $ let $\alpha :C\rightarrow A$
+and $\beta :C\rightarrow B$ be two morphisms, and define $C\rightarrow A\amalg B$ by $i_{A}\circ \alpha +i_{B}\circ \beta .)[\mathsection 1.4]$
+\end{exercise}
+
+% \begin{solution}
+% \end{solution}

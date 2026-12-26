@@ -1,0 +1,25 @@
+% !TeX root = main.tex
+% Editable TeX fallback for expressions whose 2-D layout is ambiguous in PDF text.
+% There are no image or PDF inclusions: every run is text in a standard TeX font,
+% and every rule/curve is a TikZ path. Normal prose and simple math use plain TeX.
+\newcommand{\bookglyph}[2]{\hbox{\font\bookfont=#1 at 10.95pt\bookfont\char#2}}
+\newcommand{\bookbox}[4]{%
+  \begingroup
+  \setlength{\unitlength}{1bp}%
+  \raisebox{-#3bp}[\dimexpr#2bp-#3bp\relax][#3bp]{%
+    \begin{picture}(#1,#2)%
+      #4%
+    \end{picture}%
+  }%
+  \endgroup
+}
+\newcommand{\bookrun}[5]{%
+  \put(#3,#4){\makebox[0pt][l]{\font\bookfont=#1 at #2bp\bookfont #5}}%
+}
+\newcommand{\bookpath}[2]{%
+  \put(0,0){\makebox[0pt][l]{%
+    \begin{tikzpicture}[x=1bp,y=1bp,overlay]
+      \path[#1] #2
+    \end{tikzpicture}%
+  }}%
+}
